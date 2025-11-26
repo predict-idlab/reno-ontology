@@ -17,7 +17,7 @@
 
 
 <!-- SCHEMA.ORG METADATA -->
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"https://w3id.org/reno#","image":"http://vowl.visualdataweb.org/webvowl/#iri=https://w3id.org/reno#","name":"Renovation and ENergy Optimization (RENO)", "headline":"This ontology was developed as part of the RE-ENNOVATE project. It aims to capture concepts that are relevant when designing energy renovation suggestions.", "dateReleased":"Fri Sep 12 15:54:41 CEST 2025", "dateModified":"2025-07-14", "version":"1.1.0", "license":"https://creativecommons.org/licenses/by/4.0/", "author":[{"@type":"Person","name":"Emma Nuyts"},{"@type":"Person","name":"Femke Ongenae"},{"@type":"Person","name":"Mathias De Brouwer"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"https://w3id.org/reno#","image":"http://vowl.visualdataweb.org/webvowl/#iri=https://w3id.org/reno#","name":"Renovation and ENergy Optimization (RENO)", "headline":"This ontology was developed as part of the RE-ENNOVATE project. It aims to capture concepts that are relevant when designing energy renovation suggestions.", "dateReleased":"Wed Nov 26 16:46:20 CET 2025", "dateModified":"2025-11-26", "version":"1.2.0", "license":"https://creativecommons.org/licenses/by/4.0/", "author":[{"@type":"Person","name":"Emma Nuyts"},{"@type":"Person","name":"Femke Ongenae"},{"@type":"Person","name":"Mathias De Brouwer"}]}</script>
 
 <script src="resources/jquery.js"></script> 
 <script src="resources/marked.min.js"></script> 
@@ -69,17 +69,20 @@ $(function(){
 
 
 <dl>
-<dt>Modified on: 2025-09-12</dt>
+<dt>Modified on: 2025-11-26</dt>
 <dt>Latest version:</dt>
 <dd><a href="https://w3id.org/reno#">https://w3id.org/reno#</a></dd>
 <dt>Revision:</dt>
-<dd>1.1.0</dd>
+<dd>1.2.0</dd>
 <dt>Authors:</dt>
 <dd>Emma Nuyts</dd><dd>Mathias De Brouwer</dd><dd>Femke Ongenae</dd>
 
+<dt>Imported Ontologies:</dt>
+<dd><a href="http://bimerr.iot.linkeddata.es/def/material-properties#">material-properties#</a></dd><dd><a href="http://qudt.org/schema/facade/qudt">qudt</a></dd><dd><a href="http://qudt.org/vocab/dimensionvector">dimensionvector</a></dd><dd><a href="http://qudt.org/vocab/prefix">prefix</a></dd><dd><a href="http://qudt.org/vocab/prefix">prefix</a></dd><dd><a href="http://qudt.org/vocab/sou">sou</a></dd><dd><a href="http://www.daml.org/services/owl-s/1.1/Process.owl">Process.owl</a></dd><dd><a href="http://www.daml.org/services/owl-s/1.1/Service.owl">Service.owl</a></dd><dd><a href="http://www.daml.org/services/owl-s/1.1/generic/Expression.owl">Expression.owl</a></dd><dd><a href="http://www.daml.org/services/owl-s/1.1/generic/ObjectList.owl">ObjectList.owl</a></dd><dd><a href="https://pi.pauwel.be/voc/buildingelement">buildingelement</a></dd><dd><a href="https://saref.etsi.org/core/">&lt;https://saref.etsi.org/core/&gt;</a></dd><dd><a href="https://saref.etsi.org/saref4bldg/">&lt;https://saref.etsi.org/saref4bldg/&gt;</a></dd><dd><a href="https://w3id.org/bot#">bot#</a></dd>
+
 <dt>Download serialization:</dt><dd><span><a href="ontology.jsonld" target="_blank"><img src="https://img.shields.io/badge/Format-JSON_LD-blue.svg" alt="JSON-LD" /></a> </span><span><a href="ontology.owl" target="_blank"><img src="https://img.shields.io/badge/Format-RDF/XML-blue.svg" alt="RDF/XML" /></a> </span><span><a href="ontology.nt" target="_blank"><img src="https://img.shields.io/badge/Format-N_Triples-blue.svg" alt="N-Triples" /></a> </span><span><a href="ontology.ttl" target="_blank"><img src="https://img.shields.io/badge/Format-TTL-blue.svg" alt="TTL" /></a> </span></dd><dt>License:</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/" target="_blank"><img src="https://img.shields.io/badge/License-https://creativecommons.org/licenses/by/4.0/-blue.svg" alt="https://creativecommons.org/licenses/by/4.0/" /></a>
 </dd><!-- <dt>Evaluation:</dt><dd><a href="OOPSevaluation/oopsEval.html#" target="_blank"><img src="https://img.shields.io/badge/Evaluate_with-OOPS! (OntOlogy Pitfall Scanner!)-blue.svg" alt="Evaluate with OOPS!" /></a></dd> --><dt>Cite as:</dt>
-<dd>Emma Nuyts, Mathias De Brouwer, Femke Ongenae. Renovation and ENergy Optimization (RENO). Revision: 1.1.0.</dd>
+<dd>Emma Nuyts, Mathias De Brouwer, Femke Ongenae. Renovation and ENergy Optimization (RENO). Revision: 1.2.0.</dd>
 </dl>
 
 <hr/>
@@ -770,6 +773,9 @@ This ontology has the following classes and properties.</span>
       <a href="#hasNetFloorArea" title="https://w3id.org/reno#hasNetFloorArea">has net floor area</a>
    </li>
    <li>
+      <a href="#hasFootprintArea" title="https://w3id.org/reno#hasFootprintArea">has net footprint area</a>
+   </li>
+   <li>
       <a href="#hasNuisanceScore" title="https://w3id.org/reno#hasNuisanceScore">has nuisance score</a>
    </li>
    <li>
@@ -893,6 +899,9 @@ This ontology has the following classes and properties.</span>
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     class="hlist">
    <li>
+      <a href="#hasFixedPrice" title="https://w3id.org/reno#hasFixedPrice">has fixed price</a>
+   </li>
+   <li>
       <a href="#hasNuisanceLevel" title="https://w3id.org/reno#hasNuisanceLevel">has nuisance level</a>
    </li>
    <li>
@@ -915,7 +924,6 @@ This ontology has the following classes and properties.</span>
    </li>
 </ul>
 </div>
-  
    
 
 <!--CROSSREF SECTION-->
@@ -1320,7 +1328,7 @@ This section provides details for each class and property defined by Renovation 
     has super-classes
    </dt>
    <dd>
-    <a href="https://pi.pauwel.be/voc/buildingelement#Wall" target="_blank" title="https://pi.pauwel.be/voc/buildingelement#Wall">wall</a> <sup class="type-c" title="class">c</sup>
+    <a href="https://pi.pauwel.be/voc/buildingelement#Wall" target="_blank" title="https://pi.pauwel.be/voc/buildingelement#Wall">Wall</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
@@ -1771,7 +1779,7 @@ This section provides details for each class and property defined by Renovation 
     has super-classes
    </dt>
    <dd>
-    <a href="https://pi.pauwel.be/voc/buildingelement#Wall" target="_blank" title="https://pi.pauwel.be/voc/buildingelement#Wall">wall</a> <sup class="type-c" title="class">c</sup>
+    <a href="https://pi.pauwel.be/voc/buildingelement#Wall" target="_blank" title="https://pi.pauwel.be/voc/buildingelement#Wall">Wall</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
@@ -2620,7 +2628,7 @@ This section provides details for each class and property defined by Renovation 
     is in domain of
    </dt>
    <dd>
-    <a href="hasNuisanceLevel" title="https://w3id.org/reno#hasNuisanceLevel">has nuisance level</a> <sup class="type-ap" title="annotation property">ap</sup>, <a href="hasPointOfAttention" title="https://w3id.org/reno#hasPointOfAttention">has point of attention</a> <sup class="type-ap" title="annotation property">ap</sup>, <a href="hasPriceUnit" title="https://w3id.org/reno#hasPriceUnit">has price unit</a> <sup class="type-ap" title="annotation property">ap</sup>, <a href="hasUnitPrice" title="https://w3id.org/reno#hasUnitPrice">has unit price</a> <sup class="type-ap" title="annotation property">ap</sup>, <a href="ordering" title="https://w3id.org/reno#ordering">ordering</a> <sup class="type-ap" title="annotation property">ap</sup>, <a href="permitNeeded" title="https://w3id.org/reno#permitNeeded">permit needed</a> <sup class="type-ap" title="annotation property">ap</sup>, <a href="requiresMultiPhase" title="https://w3id.org/reno#requiresMultiPhase">requires multi-phase</a> <sup class="type-ap" title="annotation property">ap</sup>
+    <a href="hasFixedPrice" title="https://w3id.org/reno#hasFixedPrice">has fixed price</a> <sup class="type-ap" title="annotation property">ap</sup>, <a href="hasNuisanceLevel" title="https://w3id.org/reno#hasNuisanceLevel">has nuisance level</a> <sup class="type-ap" title="annotation property">ap</sup>, <a href="hasPointOfAttention" title="https://w3id.org/reno#hasPointOfAttention">has point of attention</a> <sup class="type-ap" title="annotation property">ap</sup>, <a href="hasPriceUnit" title="https://w3id.org/reno#hasPriceUnit">has price unit</a> <sup class="type-ap" title="annotation property">ap</sup>, <a href="hasUnitPrice" title="https://w3id.org/reno#hasUnitPrice">has unit price</a> <sup class="type-ap" title="annotation property">ap</sup>, <a href="ordering" title="https://w3id.org/reno#ordering">ordering</a> <sup class="type-ap" title="annotation property">ap</sup>, <a href="permitNeeded" title="https://w3id.org/reno#permitNeeded">permit needed</a> <sup class="type-ap" title="annotation property">ap</sup>, <a href="requiresMultiPhase" title="https://w3id.org/reno#requiresMultiPhase">requires multi-phase</a> <sup class="type-ap" title="annotation property">ap</sup>
    </dd>
    <dt>
     is in range of
@@ -4420,6 +4428,7 @@ This section provides details for each class and property defined by Renovation 
   <li><a href="#hasHistoricalProtection" title="https://w3id.org/reno#hasHistoricalProtection">has historical protection</a></li>
   <li><a href="#hasHouseNumber" title="https://w3id.org/reno#hasHouseNumber">has house number</a></li>
   <li><a href="#hasNetFloorArea" title="https://w3id.org/reno#hasNetFloorArea">has net floor area</a></li>
+  <li><a href="#hasFootprintArea" title="https://w3id.org/reno#hasFootprintArea">has net footprint area</a></li>
   <li><a href="#hasNuisanceScore" title="https://w3id.org/reno#hasNuisanceScore">has nuisance score</a></li>
   <li><a href="#hasPostalCode" title="https://w3id.org/reno#hasPostalCode">has postal code</a></li>
   <li><a href="#hasPotentialForPV" title="https://w3id.org/reno#hasPotentialForPV">has potential for PV</a></li>
@@ -4903,6 +4912,30 @@ This section provides details for each class and property defined by Renovation 
     </dt>
     <dd>
      <a href="https://w3id.org/bot#Zone" target="_blank" title="https://w3id.org/bot#Zone">Zone</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#decimal" target="_blank" title="http://www.w3.org/2001/XMLSchema#decimal">decimal</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="hasFootprintArea">
+  <h3>has net footprint area<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/reno#hasFootprintArea</p>
+  <div class="comment">
+   <span class="markdown">Links a building to their footprint area.</span>
+  </div>
+  <div class="description">
+   <p><strong>has characteristics: </strong> functional</p>
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="https://w3id.org/bot#Building" target="_blank" title="https://w3id.org/bot#Building">Building</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -5816,6 +5849,7 @@ This section provides details for each class and property defined by Renovation 
 </div><div xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="annotationproperties">
  <h3 id="annotationproperties" class="list">Annotation Properties</h3>
  <ul class="hlist">
+  <li><a href="#hasFixedPrice" title="https://w3id.org/reno#hasFixedPrice">has fixed price</a></li>
   <li><a href="#hasNuisanceLevel" title="https://w3id.org/reno#hasNuisanceLevel">has nuisance level</a></li>
   <li><a href="#hasPointOfAttention" title="https://w3id.org/reno#hasPointOfAttention">has point of attention</a></li>
   <li><a href="#hasPriceUnit" title="https://w3id.org/reno#hasPriceUnit">has price unit</a></li>
@@ -5824,6 +5858,29 @@ This section provides details for each class and property defined by Renovation 
   <li><a href="#permitNeeded" title="https://w3id.org/reno#permitNeeded">permit needed</a></li>
   <li><a href="#requiresMultiPhase" title="https://w3id.org/reno#requiresMultiPhase">requires multi-phase</a></li>
  </ul>
+ <div class="entity" id="hasFixedPrice">
+  <h3>has fixed price<sup class="type-ap" title="annotation property">ap</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#annotationproperties">Annotation Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/reno#hasFixedPrice</p>
+  <div class="comment">
+   <span class="markdown">Indicates the fixed price for the renovation suggestion. This often is an installation cost, which is increased per sqm of e.g. used floor area.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#RenovationSuggestion" title="https://w3id.org/reno#RenovationSuggestion">renovation suggestion</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://qudt.org/schema/qudt/Unit" target="_blank" title="http://qudt.org/schema/qudt/Unit">Unit</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
  <div class="entity" id="hasNuisanceLevel">
   <h3>has nuisance level<sup class="type-ap" title="annotation property">ap</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#annotationproperties">Annotation Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/reno#hasNuisanceLevel</p>
@@ -5916,12 +5973,6 @@ This section provides details for each class and property defined by Renovation 
    </dl>
   </div>
  </div>
- <div class="entity" id="ordering">
-  <h3>ordering<sup class="type-ap" title="annotation property">ap</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#annotationproperties">Annotation Property ToC</a> </span></h3>
-  <p><strong>IRI:</strong> https://w3id.org/reno#ordering</p>
-  <div class="comment">
-   <span class="markdown">Indicates the ordering of the renovation suggestions, where a lower ordering should be executed first.</span>
-  </div>
   <div class="description">
    <dl>
     <dt>

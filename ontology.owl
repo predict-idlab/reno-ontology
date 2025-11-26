@@ -6,10 +6,8 @@
      xmlns:ns1="http://www.w3.org/2006/vcard/ns#"
      xmlns:owl="http://www.w3.org/2002/07/owl#"
      xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-     xmlns:wot="http://xmlns.com/wot/0.1/"
      xmlns:xml="http://www.w3.org/XML/1998/namespace"
      xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
-     xmlns:foaf="http://xmlns.com/foaf/0.1/"
      xmlns:prov="http://www.w3.org/ns/prov#"
      xmlns:qudt="http://qudt.org/schema/qudt/"
      xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
@@ -33,12 +31,12 @@
         <terms:creator>Femke Ongenae</terms:creator>
         <terms:creator>Mathias De Brouwer</terms:creator>
         <terms:license>https://creativecommons.org/licenses/by/4.0/</terms:license>
-        <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-07-14</terms:modified>
+        <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-11-26</terms:modified>
         <terms:title xml:lang="nl">Renovatie en ENergie Optimalisatie (RENO)</terms:title>
         <terms:title xml:lang="en">Renovation and ENergy Optimization (RENO)</terms:title>
         <vann:preferredNamespacePrefix>reno</vann:preferredNamespacePrefix>
         <vann:preferredNamespaceUri>https://w3id.org/reno#</vann:preferredNamespaceUri>
-        <owl:versionInfo>1.1.0</owl:versionInfo>
+        <owl:versionInfo>1.2.0</owl:versionInfo>
     </owl:Ontology>
     
 
@@ -101,6 +99,20 @@
 
 
     <owl:AnnotationProperty rdf:about="http://purl.org/vocab/vann/preferredNamespaceUri"/>
+    
+
+
+    <!-- https://w3id.org/reno#hasFixedPrice -->
+
+
+    <owl:AnnotationProperty rdf:about="https://w3id.org/reno#hasFixedPrice">
+        <rdfs:comment xml:lang="nl">Geeft de vaste prijs aan voor de renovatiesuggestie. Dit zijn vaak installatiekosten, die worden verhoogd per vierkante meter van bijvoorbeeld het gebruikte vloeroppervlak.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Indicates the fixed price for the renovation suggestion. This often is an installation cost, which is increased per sqm of e.g. used floor area.</rdfs:comment>
+        <rdfs:label xml:lang="en">has fixed price</rdfs:label>
+        <rdfs:label xml:lang="nl">heeft vaste prijs</rdfs:label>
+        <rdfs:range rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+        <rdfs:domain rdf:resource="https://w3id.org/reno#RenovationSuggestion"/>
+    </owl:AnnotationProperty>
     
 
 
@@ -1077,6 +1089,21 @@
         <rdfs:comment xml:lang="nl">Linkt het energieprestatiecertificaat aan de bijhorende score</rdfs:comment>
         <rdfs:label xml:lang="en">has energy score</rdfs:label>
         <rdfs:label xml:lang="nl">heeft energie score</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/reno#hasFootprintArea -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/reno#hasFootprintArea">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="https://w3id.org/bot#Building"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:comment xml:lang="en">Links a building to their footprint area.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">Linkt een zone aan zijn grondoppervlakte.</rdfs:comment>
+        <rdfs:label xml:lang="en">has net footprint area</rdfs:label>
+        <rdfs:label xml:lang="nl">heeft grondoppervlakte</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2291,13 +2318,13 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/reno#RenovationSuggestion"/>
         <rdfs:label xml:lang="en">connect to heatgrid</rdfs:label>
         <rdfs:label xml:lang="nl">sluit aan op warmtenet</rdfs:label>
+        <hasFixedPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">7000</hasFixedPrice>
         <hasNuisanceLevel xml:lang="nl">laag</hasNuisanceLevel>
         <hasNuisanceLevel xml:lang="en">low</hasNuisanceLevel>
         <hasPointOfAttention xml:lang="en">Check that your emission system corresponds to the supply and return temperatures of the heat grid.</hasPointOfAttention>
         <hasPointOfAttention xml:lang="en">Contact your municipality or grid operator for more information.</hasPointOfAttention>
         <hasPointOfAttention xml:lang="nl">Contacteer uw gemeente of netbeheerder voor meer informatie.</hasPointOfAttention>
         <hasPointOfAttention xml:lang="nl">Controleer of uw afgiftesysteem correspondeert met de aanvoer- en retourtemperatuur van het warmtenet.</hasPointOfAttention>
-        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">7000</hasUnitPrice>
         <ordering rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">55</ordering>
         <permitNeeded xml:lang="nl">niet nodig (Vlaanderen)</permitNeeded>
         <permitNeeded xml:lang="en">not necessary (Flanders)</permitNeeded>
@@ -2864,7 +2891,7 @@
         <hasPointOfAttention xml:lang="nl">Niet elk type isolatie is beloopbaar. Afhankelijk van uw situatie, kan beloopbare isolatie de voorkeur krijgen.</hasPointOfAttention>
         <hasPointOfAttention xml:lang="en">Not every type of insulation is walkable. Depending on your situation, walkable insulation may be preferred.</hasPointOfAttention>
         <hasPriceUnit rdf:resource="http://qudt.org/vocab/unit/PER-M2"/>
-        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">55</hasUnitPrice>
+        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">60</hasUnitPrice>
         <ordering rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">31</ordering>
         <permitNeeded xml:lang="nl">niet nodig (Vlaanderen)</permitNeeded>
         <permitNeeded xml:lang="en">not necessary (Flanders)</permitNeeded>
@@ -3297,9 +3324,11 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/reno#RenovationSuggestion"/>
         <rdfs:label xml:lang="nl">plaats lucht-lucht warmtepomp</rdfs:label>
         <rdfs:label xml:lang="en">place air-air heatpump</rdfs:label>
+        <hasFixedPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2000</hasFixedPrice>
         <hasNuisanceLevel xml:lang="nl">matig</hasNuisanceLevel>
         <hasNuisanceLevel xml:lang="en">moderate</hasNuisanceLevel>
-        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2500</hasUnitPrice>
+        <hasPriceUnit rdf:resource="http://qudt.org/schema/qudt/PER-M2"/>
+        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">35</hasUnitPrice>
         <ordering rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">58</ordering>
         <permitNeeded xml:lang="nl">niet nodig indien de bovengrondse onderdelen minstens 2m verwijderd zijn van de perceelsgrens (Vlaanderen)</permitNeeded>
         <permitNeeded xml:lang="en">not necessary if the above-ground parts are at least 2m away from the parcel boundary (Flanders)</permitNeeded>
@@ -3316,9 +3345,11 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/reno#RenovationSuggestion"/>
         <rdfs:label xml:lang="nl">plaats lucht-water warmtepomp</rdfs:label>
         <rdfs:label xml:lang="en">place air-water heatpump</rdfs:label>
+        <hasFixedPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">8000</hasFixedPrice>
         <hasNuisanceLevel xml:lang="nl">matig</hasNuisanceLevel>
         <hasNuisanceLevel xml:lang="en">moderate</hasNuisanceLevel>
-        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">11500</hasUnitPrice>
+        <hasPriceUnit rdf:resource="http://qudt.org/schema/qudt/PER-M2"/>
+        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">35</hasUnitPrice>
         <ordering rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">67</ordering>
         <permitNeeded xml:lang="nl">niet nodig indien de bovengrondse onderdelen minstens 2m verwijderd zijn van de perceelsgrens (Vlaanderen)</permitNeeded>
         <permitNeeded xml:lang="en">not necessary if the above-ground parts are at least 2m away from the parcel boundary (Flanders)</permitNeeded>
@@ -3335,9 +3366,11 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/reno#RenovationSuggestion"/>
         <rdfs:label xml:lang="nl">plaats lucht-water warmtepomp met koeling</rdfs:label>
         <rdfs:label xml:lang="en">place air-water heatpump with cooling</rdfs:label>
+        <hasFixedPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">9000</hasFixedPrice>
         <hasNuisanceLevel xml:lang="nl">matig</hasNuisanceLevel>
         <hasNuisanceLevel xml:lang="en">moderate</hasNuisanceLevel>
-        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">12500</hasUnitPrice>
+        <hasPriceUnit rdf:resource="http://qudt.org/schema/qudt/PER-M2"/>
+        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">35</hasUnitPrice>
         <ordering rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">73</ordering>
         <permitNeeded xml:lang="nl">niet nodig indien de bovengrondse onderdelen minstens 2m verwijderd zijn van de perceelsgrens (Vlaanderen)</permitNeeded>
         <permitNeeded xml:lang="en">not necessary if the above-ground parts are at least 2m away from the parcel boundary (Flanders)</permitNeeded>
@@ -3354,9 +3387,9 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/reno#RenovationSuggestion"/>
         <rdfs:label xml:lang="nl">plaats airconditioning</rdfs:label>
         <rdfs:label xml:lang="en">place airconditioning</rdfs:label>
+        <hasFixedPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1000</hasFixedPrice>
         <hasNuisanceLevel xml:lang="nl">laag</hasNuisanceLevel>
         <hasNuisanceLevel xml:lang="en">low</hasNuisanceLevel>
-        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1000</hasUnitPrice>
         <ordering rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">82</ordering>
         <permitNeeded xml:lang="nl">niet nodig (Vlaanderen)</permitNeeded>
         <permitNeeded xml:lang="en">not necessary (Flanders)</permitNeeded>
@@ -3373,9 +3406,11 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/reno#RenovationSuggestion"/>
         <rdfs:label xml:lang="nl">plaats horizontale geothermische warmtepomp</rdfs:label>
         <rdfs:label xml:lang="en">place horizontal geothermal heatpump</rdfs:label>
+        <hasFixedPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">14000</hasFixedPrice>
         <hasNuisanceLevel xml:lang="nl">matig</hasNuisanceLevel>
         <hasNuisanceLevel xml:lang="en">moderate</hasNuisanceLevel>
-        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">14500</hasUnitPrice>
+        <hasPriceUnit rdf:resource="http://qudt.org/schema/qudt/PER-M2"/>
+        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">50</hasUnitPrice>
         <ordering rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">64</ordering>
         <permitNeeded xml:lang="nl">niet nodig (Vlaanderen)</permitNeeded>
         <permitNeeded xml:lang="en">not necessary (Flanders)</permitNeeded>
@@ -3392,9 +3427,11 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/reno#RenovationSuggestion"/>
         <rdfs:label xml:lang="nl">plaats verticale geothermische warmtepomp</rdfs:label>
         <rdfs:label xml:lang="en">place vertical geothermal heatpump</rdfs:label>
+        <hasFixedPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">15000</hasFixedPrice>
         <hasNuisanceLevel xml:lang="nl">matig</hasNuisanceLevel>
         <hasNuisanceLevel xml:lang="en">moderate</hasNuisanceLevel>
-        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">15500</hasUnitPrice>
+        <hasPriceUnit rdf:resource="http://qudt.org/schema/qudt/PER-M2"/>
+        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">50</hasUnitPrice>
         <ordering rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">61</ordering>
         <permitNeeded xml:lang="nl">meldings- of vergunningsplicht is afhankelijk van diepte boring, bodemkenmerken en grondwater(Vlaanderen)</permitNeeded>
         <permitNeeded xml:lang="en">reporting or permit requirement depends on depth of drilling, soil characteristics and groundwater(Flanders)</permitNeeded>
@@ -3411,9 +3448,9 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/reno#RenovationSuggestion"/>
         <rdfs:label xml:lang="nl">plaats warmtepompboiler</rdfs:label>
         <rdfs:label xml:lang="en">place heatpumpboiler</rdfs:label>
+        <hasFixedPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4000</hasFixedPrice>
         <hasNuisanceLevel xml:lang="nl">matig</hasNuisanceLevel>
         <hasNuisanceLevel xml:lang="en">moderate</hasNuisanceLevel>
-        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4000</hasUnitPrice>
         <ordering rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">76</ordering>
         <permitNeeded xml:lang="nl">niet nodig (Vlaanderen)</permitNeeded>
         <permitNeeded xml:lang="en">not necessary (Flanders)</permitNeeded>
@@ -3516,11 +3553,11 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/reno#RenovationSuggestion"/>
         <rdfs:label xml:lang="nl">plaats zonnewering</rdfs:label>
         <rdfs:label xml:lang="en">place sunshade</rdfs:label>
+        <hasFixedPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">750</hasFixedPrice>
         <hasNuisanceLevel xml:lang="nl">laag</hasNuisanceLevel>
         <hasNuisanceLevel xml:lang="en">low</hasNuisanceLevel>
         <hasPointOfAttention xml:lang="nl">Buitenzonwering is over het algemeen efficiënter dan binnenzonwering.</hasPointOfAttention>
         <hasPointOfAttention xml:lang="en">Outdoor blinds are generally more efficient than indoor blinds.</hasPointOfAttention>
-        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">750</hasUnitPrice>
         <ordering rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">79</ordering>
         <permitNeeded xml:lang="nl">niet nodig (Vlaanderen)</permitNeeded>
         <permitNeeded xml:lang="en">not necessary (Flanders)</permitNeeded>
@@ -3537,6 +3574,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/reno#RenovationSuggestion"/>
         <rdfs:label xml:lang="nl">plaats plug and play PV-panelen</rdfs:label>
         <rdfs:label xml:lang="en">place plug and play PV-panels</rdfs:label>
+        <hasFixedPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">550</hasFixedPrice>
         <hasNuisanceLevel xml:lang="nl">laag</hasNuisanceLevel>
         <hasNuisanceLevel xml:lang="en">low</hasNuisanceLevel>
         <hasPointOfAttention xml:lang="en">At the creation of this tool, these panels are only in their infancy on the Belgian commercial market. So be sure to check current recommendations and regulations yourself.</hasPointOfAttention>
@@ -3547,7 +3585,6 @@
         <hasPointOfAttention xml:lang="nl">In Vlaanderen mogen er maximaal twee zonnepanelen per gezin geïnstalleerd worden. Verder mag de omvormer van een plug-and-play zonnepaneel maximaal 800W bedragen.</hasPointOfAttention>
         <hasPointOfAttention xml:lang="nl">Niet alle toestellen op de (Belgische) markt zijn gehomologeerd, controleer steeds de officiële lijst van Synergrid vooraleer u een paneel aankoopt. </hasPointOfAttention>
         <hasPointOfAttention xml:lang="en">Not all devices on the (Belgian) market are homologated, always check Synergrid&apos;s official list before purchasing a panel.</hasPointOfAttention>
-        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">550</hasUnitPrice>
         <ordering rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">91</ordering>
         <permitNeeded xml:lang="nl">niet nodig (Vlaanderen)</permitNeeded>
         <permitNeeded xml:lang="en">not necessary (Flanders)</permitNeeded>
@@ -3887,13 +3924,15 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/reno#RenovationSuggestion"/>
         <rdfs:label xml:lang="en">replace ventilation system</rdfs:label>
         <rdfs:label xml:lang="nl">vervang ventilatiesysteem</rdfs:label>
+        <hasFixedPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3500</hasFixedPrice>
         <hasNuisanceLevel xml:lang="nl">matig</hasNuisanceLevel>
         <hasNuisanceLevel xml:lang="en">moderate</hasNuisanceLevel>
         <hasPointOfAttention xml:lang="en">A ventilation system D will have slightly more impact on your home, as it requires ductwork for both supply and return.</hasPointOfAttention>
         <hasPointOfAttention xml:lang="nl">Een ventilatiesysteem D zal iets meer impact hebben op je woning, aangezien er kanalen nodig zijn voor zowel toe- als afvoer.</hasPointOfAttention>
         <hasPointOfAttention xml:lang="en">For a ventilation system C, you need grilles in your window frames.</hasPointOfAttention>
         <hasPointOfAttention xml:lang="nl">Voor een ventilatiesysteem C heb je roosters in je raamkaders nodig.</hasPointOfAttention>
-        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3500</hasUnitPrice>
+        <hasPriceUnit rdf:resource="http://qudt.org/vocab/unit/PER-M2"/>
+        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">17</hasUnitPrice>
         <ordering rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">52</ordering>
         <permitNeeded xml:lang="nl">niet nodig indien de bovengrondse onderdelen minstens 2m verwijderd zijn van de perceelsgrens (Vlaanderen)</permitNeeded>
         <permitNeeded xml:lang="en">not necessary if the above-ground parts are at least 2m away from the parcel boundary (Flanders)</permitNeeded>

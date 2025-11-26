@@ -1038,7 +1038,7 @@
   } ],
   "http://purl.org/dc/terms/modified" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
-    "@value" : "2025-07-14"
+    "@value" : "2025-11-26"
   } ],
   "http://purl.org/dc/terms/title" : [ {
     "@language" : "nl",
@@ -1069,7 +1069,7 @@
     "@id" : "https://w3id.org/bot"
   } ],
   "http://www.w3.org/2002/07/owl#versionInfo" : [ {
-    "@value" : "1.1.0"
+    "@value" : "1.2.0"
   } ]
 }, {
   "@id" : "https://w3id.org/reno#AALabel",
@@ -1505,6 +1505,10 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/reno#RenovationSuggestion"
   } ],
+  "https://w3id.org/reno#hasFixedPrice" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@value" : "7000"
+  } ],
   "https://w3id.org/reno#hasNuisanceLevel" : [ {
     "@language" : "nl",
     "@value" : "laag"
@@ -1524,10 +1528,6 @@
   }, {
     "@language" : "nl",
     "@value" : "Controleer of uw afgiftesysteem correspondeert met de aanvoer- en retourtemperatuur van het warmtenet."
-  } ],
-  "https://w3id.org/reno#hasUnitPrice" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
-    "@value" : "7000"
   } ],
   "https://w3id.org/reno#ordering" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#integer",
@@ -2306,7 +2306,7 @@
   } ],
   "https://w3id.org/reno#hasUnitPrice" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
-    "@value" : "55"
+    "@value" : "60"
   } ],
   "https://w3id.org/reno#ordering" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#integer",
@@ -3015,6 +3015,10 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/reno#RenovationSuggestion"
   } ],
+  "https://w3id.org/reno#hasFixedPrice" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@value" : "2000"
+  } ],
   "https://w3id.org/reno#hasNuisanceLevel" : [ {
     "@language" : "nl",
     "@value" : "matig"
@@ -3022,9 +3026,12 @@
     "@language" : "en",
     "@value" : "moderate"
   } ],
+  "https://w3id.org/reno#hasPriceUnit" : [ {
+    "@id" : "http://qudt.org/schema/qudt/PER-M2"
+  } ],
   "https://w3id.org/reno#hasUnitPrice" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
-    "@value" : "2500"
+    "@value" : "35"
   } ],
   "https://w3id.org/reno#ordering" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#integer",
@@ -3057,6 +3064,10 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/reno#RenovationSuggestion"
   } ],
+  "https://w3id.org/reno#hasFixedPrice" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@value" : "8000"
+  } ],
   "https://w3id.org/reno#hasNuisanceLevel" : [ {
     "@language" : "nl",
     "@value" : "matig"
@@ -3064,9 +3075,12 @@
     "@language" : "en",
     "@value" : "moderate"
   } ],
+  "https://w3id.org/reno#hasPriceUnit" : [ {
+    "@id" : "http://qudt.org/schema/qudt/PER-M2"
+  } ],
   "https://w3id.org/reno#hasUnitPrice" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
-    "@value" : "11500"
+    "@value" : "35"
   } ],
   "https://w3id.org/reno#ordering" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#integer",
@@ -3099,6 +3113,10 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/reno#RenovationSuggestion"
   } ],
+  "https://w3id.org/reno#hasFixedPrice" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@value" : "9000"
+  } ],
   "https://w3id.org/reno#hasNuisanceLevel" : [ {
     "@language" : "nl",
     "@value" : "matig"
@@ -3106,9 +3124,12 @@
     "@language" : "en",
     "@value" : "moderate"
   } ],
+  "https://w3id.org/reno#hasPriceUnit" : [ {
+    "@id" : "http://qudt.org/schema/qudt/PER-M2"
+  } ],
   "https://w3id.org/reno#hasUnitPrice" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
-    "@value" : "12500"
+    "@value" : "35"
   } ],
   "https://w3id.org/reno#ordering" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#integer",
@@ -3141,16 +3162,16 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/reno#RenovationSuggestion"
   } ],
+  "https://w3id.org/reno#hasFixedPrice" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@value" : "1000"
+  } ],
   "https://w3id.org/reno#hasNuisanceLevel" : [ {
     "@language" : "nl",
     "@value" : "laag"
   }, {
     "@language" : "en",
     "@value" : "low"
-  } ],
-  "https://w3id.org/reno#hasUnitPrice" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
-    "@value" : "1000"
   } ],
   "https://w3id.org/reno#ordering" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#integer",
@@ -3183,6 +3204,10 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/reno#RenovationSuggestion"
   } ],
+  "https://w3id.org/reno#hasFixedPrice" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@value" : "14000"
+  } ],
   "https://w3id.org/reno#hasNuisanceLevel" : [ {
     "@language" : "nl",
     "@value" : "matig"
@@ -3190,9 +3215,12 @@
     "@language" : "en",
     "@value" : "moderate"
   } ],
+  "https://w3id.org/reno#hasPriceUnit" : [ {
+    "@id" : "http://qudt.org/schema/qudt/PER-M2"
+  } ],
   "https://w3id.org/reno#hasUnitPrice" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
-    "@value" : "14500"
+    "@value" : "50"
   } ],
   "https://w3id.org/reno#ordering" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#integer",
@@ -3225,6 +3253,10 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/reno#RenovationSuggestion"
   } ],
+  "https://w3id.org/reno#hasFixedPrice" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@value" : "15000"
+  } ],
   "https://w3id.org/reno#hasNuisanceLevel" : [ {
     "@language" : "nl",
     "@value" : "matig"
@@ -3232,9 +3264,12 @@
     "@language" : "en",
     "@value" : "moderate"
   } ],
+  "https://w3id.org/reno#hasPriceUnit" : [ {
+    "@id" : "http://qudt.org/schema/qudt/PER-M2"
+  } ],
   "https://w3id.org/reno#hasUnitPrice" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
-    "@value" : "15500"
+    "@value" : "50"
   } ],
   "https://w3id.org/reno#ordering" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#integer",
@@ -3267,16 +3302,16 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/reno#RenovationSuggestion"
   } ],
+  "https://w3id.org/reno#hasFixedPrice" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@value" : "4000"
+  } ],
   "https://w3id.org/reno#hasNuisanceLevel" : [ {
     "@language" : "nl",
     "@value" : "matig"
   }, {
     "@language" : "en",
     "@value" : "moderate"
-  } ],
-  "https://w3id.org/reno#hasUnitPrice" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
-    "@value" : "4000"
   } ],
   "https://w3id.org/reno#ordering" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#integer",
@@ -3509,6 +3544,10 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/reno#RenovationSuggestion"
   } ],
+  "https://w3id.org/reno#hasFixedPrice" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@value" : "750"
+  } ],
   "https://w3id.org/reno#hasNuisanceLevel" : [ {
     "@language" : "nl",
     "@value" : "laag"
@@ -3522,10 +3561,6 @@
   }, {
     "@language" : "en",
     "@value" : "Outdoor blinds are generally more efficient than indoor blinds."
-  } ],
-  "https://w3id.org/reno#hasUnitPrice" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
-    "@value" : "750"
   } ],
   "https://w3id.org/reno#ordering" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#integer",
@@ -3558,6 +3593,10 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/reno#RenovationSuggestion"
   } ],
+  "https://w3id.org/reno#hasFixedPrice" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@value" : "550"
+  } ],
   "https://w3id.org/reno#hasNuisanceLevel" : [ {
     "@language" : "nl",
     "@value" : "laag"
@@ -3589,10 +3628,6 @@
   }, {
     "@language" : "en",
     "@value" : "Not all devices on the (Belgian) market are homologated, always check Synergrid's official list before purchasing a panel."
-  } ],
-  "https://w3id.org/reno#hasUnitPrice" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
-    "@value" : "550"
   } ],
   "https://w3id.org/reno#ordering" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#integer",
@@ -4106,6 +4141,10 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/reno#RenovationSuggestion"
   } ],
+  "https://w3id.org/reno#hasFixedPrice" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@value" : "3500"
+  } ],
   "https://w3id.org/reno#hasNuisanceLevel" : [ {
     "@language" : "nl",
     "@value" : "matig"
@@ -4126,9 +4165,12 @@
     "@language" : "nl",
     "@value" : "Voor een ventilatiesysteem C heb je roosters in je raamkaders nodig."
   } ],
+  "https://w3id.org/reno#hasPriceUnit" : [ {
+    "@id" : "http://qudt.org/vocab/unit/PER-M2"
+  } ],
   "https://w3id.org/reno#hasUnitPrice" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
-    "@value" : "3500"
+    "@value" : "17"
   } ],
   "https://w3id.org/reno#ordering" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#integer",
@@ -5592,6 +5634,52 @@
   }, {
     "@language" : "nl",
     "@value" : "heeft energie score"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
+  } ]
+}, {
+  "@id" : "https://w3id.org/reno#hasFixedPrice",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "nl",
+    "@value" : "Geeft de vaste prijs aan voor de renovatiesuggestie. Dit zijn vaak installatiekosten, die worden verhoogd per vierkante meter van bijvoorbeeld het gebruikte vloeroppervlak."
+  }, {
+    "@language" : "en",
+    "@value" : "Indicates the fixed price for the renovation suggestion. This often is an installation cost, which is increased per sqm of e.g. used floor area."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://w3id.org/reno#RenovationSuggestion"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "has fixed price"
+  }, {
+    "@language" : "nl",
+    "@value" : "heeft vaste prijs"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://qudt.org/schema/qudt/Unit"
+  } ]
+}, {
+  "@id" : "https://w3id.org/reno#hasFootprintArea",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Links a building to their footprint area."
+  }, {
+    "@language" : "nl",
+    "@value" : "Linkt een zone aan zijn grondoppervlakte."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://w3id.org/bot#Building"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "has net footprint area"
+  }, {
+    "@language" : "nl",
+    "@value" : "heeft grondoppervlakte"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#decimal"

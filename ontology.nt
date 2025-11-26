@@ -12,12 +12,12 @@
 <https://w3id.org/reno#> <http://purl.org/dc/terms/creator> "Femke Ongenae" .
 <https://w3id.org/reno#> <http://purl.org/dc/terms/creator> "Mathias De Brouwer" .
 <https://w3id.org/reno#> <http://purl.org/dc/terms/license> "https://creativecommons.org/licenses/by/4.0/" .
-<https://w3id.org/reno#> <http://purl.org/dc/terms/modified> "2025-07-14"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://w3id.org/reno#> <http://purl.org/dc/terms/modified> "2025-11-26"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://w3id.org/reno#> <http://purl.org/dc/terms/title> "Renovatie en ENergie Optimalisatie (RENO)"@nl .
 <https://w3id.org/reno#> <http://purl.org/dc/terms/title> "Renovation and ENergy Optimization (RENO)"@en .
 <https://w3id.org/reno#> <http://purl.org/vocab/vann/preferredNamespacePrefix> "reno" .
 <https://w3id.org/reno#> <http://purl.org/vocab/vann/preferredNamespaceUri> "https://w3id.org/reno#" .
-<https://w3id.org/reno#> <http://www.w3.org/2002/07/owl#versionInfo> "1.1.0" .
+<https://w3id.org/reno#> <http://www.w3.org/2002/07/owl#versionInfo> "1.2.0" .
 # 
 # 
 # #################################################################
@@ -47,6 +47,15 @@
 # 
 # http://purl.org/vocab/vann/preferredNamespaceUri
 <http://purl.org/vocab/vann/preferredNamespaceUri> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# https://w3id.org/reno#hasFixedPrice
+<https://w3id.org/reno#hasFixedPrice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+<https://w3id.org/reno#hasFixedPrice> <http://www.w3.org/2000/01/rdf-schema#comment> "Geeft de vaste prijs aan voor de renovatiesuggestie. Dit zijn vaak installatiekosten, die worden verhoogd per vierkante meter van bijvoorbeeld het gebruikte vloeroppervlak."@nl .
+<https://w3id.org/reno#hasFixedPrice> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates the fixed price for the renovation suggestion. This often is an installation cost, which is increased per sqm of e.g. used floor area."@en .
+<https://w3id.org/reno#hasFixedPrice> <http://www.w3.org/2000/01/rdf-schema#label> "has fixed price"@en .
+<https://w3id.org/reno#hasFixedPrice> <http://www.w3.org/2000/01/rdf-schema#label> "heeft vaste prijs"@nl .
+<https://w3id.org/reno#hasFixedPrice> <http://www.w3.org/2000/01/rdf-schema#range> <http://qudt.org/schema/qudt/Unit> .
+<https://w3id.org/reno#hasFixedPrice> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/reno#RenovationSuggestion> .
 # 
 # https://w3id.org/reno#hasNuisanceLevel
 <https://w3id.org/reno#hasNuisanceLevel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
@@ -701,6 +710,16 @@ _:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://w3id.org/reno#hasEnergyScore> <http://www.w3.org/2000/01/rdf-schema#comment> "Linkt het energieprestatiecertificaat aan de bijhorende score"@nl .
 <https://w3id.org/reno#hasEnergyScore> <http://www.w3.org/2000/01/rdf-schema#label> "has energy score"@en .
 <https://w3id.org/reno#hasEnergyScore> <http://www.w3.org/2000/01/rdf-schema#label> "heeft energie score"@nl .
+# 
+# https://w3id.org/reno#hasFootprintArea
+<https://w3id.org/reno#hasFootprintArea> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/reno#hasFootprintArea> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<https://w3id.org/reno#hasFootprintArea> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/bot#Building> .
+<https://w3id.org/reno#hasFootprintArea> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
+<https://w3id.org/reno#hasFootprintArea> <http://www.w3.org/2000/01/rdf-schema#comment> "Links a building to their footprint area."@en .
+<https://w3id.org/reno#hasFootprintArea> <http://www.w3.org/2000/01/rdf-schema#comment> "Linkt een zone aan zijn grondoppervlakte."@nl .
+<https://w3id.org/reno#hasFootprintArea> <http://www.w3.org/2000/01/rdf-schema#label> "has net footprint area"@en .
+<https://w3id.org/reno#hasFootprintArea> <http://www.w3.org/2000/01/rdf-schema#label> "heeft grondoppervlakte"@nl .
 # 
 # https://w3id.org/reno#hasFrameThickness
 <https://w3id.org/reno#hasFrameThickness> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -1500,13 +1519,13 @@ _:genid89 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1
 <https://w3id.org/reno#ConnectToHeatGrid> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/reno#RenovationSuggestion> .
 <https://w3id.org/reno#ConnectToHeatGrid> <http://www.w3.org/2000/01/rdf-schema#label> "connect to heatgrid"@en .
 <https://w3id.org/reno#ConnectToHeatGrid> <http://www.w3.org/2000/01/rdf-schema#label> "sluit aan op warmtenet"@nl .
+<https://w3id.org/reno#ConnectToHeatGrid> <https://w3id.org/reno#hasFixedPrice> "7000"^^<http://www.w3.org/2001/XMLSchema#decimal> .
 <https://w3id.org/reno#ConnectToHeatGrid> <https://w3id.org/reno#hasNuisanceLevel> "laag"@nl .
 <https://w3id.org/reno#ConnectToHeatGrid> <https://w3id.org/reno#hasNuisanceLevel> "low"@en .
 <https://w3id.org/reno#ConnectToHeatGrid> <https://w3id.org/reno#hasPointOfAttention> "Check that your emission system corresponds to the supply and return temperatures of the heat grid."@en .
 <https://w3id.org/reno#ConnectToHeatGrid> <https://w3id.org/reno#hasPointOfAttention> "Contact your municipality or grid operator for more information."@en .
 <https://w3id.org/reno#ConnectToHeatGrid> <https://w3id.org/reno#hasPointOfAttention> "Contacteer uw gemeente of netbeheerder voor meer informatie."@nl .
 <https://w3id.org/reno#ConnectToHeatGrid> <https://w3id.org/reno#hasPointOfAttention> "Controleer of uw afgiftesysteem correspondeert met de aanvoer- en retourtemperatuur van het warmtenet."@nl .
-<https://w3id.org/reno#ConnectToHeatGrid> <https://w3id.org/reno#hasUnitPrice> "7000"^^<http://www.w3.org/2001/XMLSchema#decimal> .
 <https://w3id.org/reno#ConnectToHeatGrid> <https://w3id.org/reno#ordering> "55"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://w3id.org/reno#ConnectToHeatGrid> <https://w3id.org/reno#permitNeeded> "niet nodig (Vlaanderen)"@nl .
 <https://w3id.org/reno#ConnectToHeatGrid> <https://w3id.org/reno#permitNeeded> "not necessary (Flanders)"@en .
@@ -1894,7 +1913,7 @@ _:genid123 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://w3id.org/reno#InsulateAtticFloor> <https://w3id.org/reno#hasPointOfAttention> "Niet elk type isolatie is beloopbaar. Afhankelijk van uw situatie, kan beloopbare isolatie de voorkeur krijgen."@nl .
 <https://w3id.org/reno#InsulateAtticFloor> <https://w3id.org/reno#hasPointOfAttention> "Not every type of insulation is walkable. Depending on your situation, walkable insulation may be preferred."@en .
 <https://w3id.org/reno#InsulateAtticFloor> <https://w3id.org/reno#hasPriceUnit> <http://qudt.org/vocab/unit/PER-M2> .
-<https://w3id.org/reno#InsulateAtticFloor> <https://w3id.org/reno#hasUnitPrice> "55"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://w3id.org/reno#InsulateAtticFloor> <https://w3id.org/reno#hasUnitPrice> "60"^^<http://www.w3.org/2001/XMLSchema#decimal> .
 <https://w3id.org/reno#InsulateAtticFloor> <https://w3id.org/reno#ordering> "31"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://w3id.org/reno#InsulateAtticFloor> <https://w3id.org/reno#permitNeeded> "niet nodig (Vlaanderen)"@nl .
 <https://w3id.org/reno#InsulateAtticFloor> <https://w3id.org/reno#permitNeeded> "not necessary (Flanders)"@en .
@@ -2193,9 +2212,11 @@ _:genid137 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://w3id.org/reno#PlaceAirAirHeatpump> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/reno#RenovationSuggestion> .
 <https://w3id.org/reno#PlaceAirAirHeatpump> <http://www.w3.org/2000/01/rdf-schema#label> "plaats lucht-lucht warmtepomp"@nl .
 <https://w3id.org/reno#PlaceAirAirHeatpump> <http://www.w3.org/2000/01/rdf-schema#label> "place air-air heatpump"@en .
+<https://w3id.org/reno#PlaceAirAirHeatpump> <https://w3id.org/reno#hasFixedPrice> "2000"^^<http://www.w3.org/2001/XMLSchema#decimal> .
 <https://w3id.org/reno#PlaceAirAirHeatpump> <https://w3id.org/reno#hasNuisanceLevel> "matig"@nl .
 <https://w3id.org/reno#PlaceAirAirHeatpump> <https://w3id.org/reno#hasNuisanceLevel> "moderate"@en .
-<https://w3id.org/reno#PlaceAirAirHeatpump> <https://w3id.org/reno#hasUnitPrice> "2500"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://w3id.org/reno#PlaceAirAirHeatpump> <https://w3id.org/reno#hasPriceUnit> <http://qudt.org/schema/qudt/PER-M2> .
+<https://w3id.org/reno#PlaceAirAirHeatpump> <https://w3id.org/reno#hasUnitPrice> "35"^^<http://www.w3.org/2001/XMLSchema#decimal> .
 <https://w3id.org/reno#PlaceAirAirHeatpump> <https://w3id.org/reno#ordering> "58"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://w3id.org/reno#PlaceAirAirHeatpump> <https://w3id.org/reno#permitNeeded> "niet nodig indien de bovengrondse onderdelen minstens 2m verwijderd zijn van de perceelsgrens (Vlaanderen)"@nl .
 <https://w3id.org/reno#PlaceAirAirHeatpump> <https://w3id.org/reno#permitNeeded> "not necessary if the above-ground parts are at least 2m away from the parcel boundary (Flanders)"@en .
@@ -2207,9 +2228,11 @@ _:genid137 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://w3id.org/reno#PlaceAirWaterHeatpump> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/reno#RenovationSuggestion> .
 <https://w3id.org/reno#PlaceAirWaterHeatpump> <http://www.w3.org/2000/01/rdf-schema#label> "plaats lucht-water warmtepomp"@nl .
 <https://w3id.org/reno#PlaceAirWaterHeatpump> <http://www.w3.org/2000/01/rdf-schema#label> "place air-water heatpump"@en .
+<https://w3id.org/reno#PlaceAirWaterHeatpump> <https://w3id.org/reno#hasFixedPrice> "8000"^^<http://www.w3.org/2001/XMLSchema#decimal> .
 <https://w3id.org/reno#PlaceAirWaterHeatpump> <https://w3id.org/reno#hasNuisanceLevel> "matig"@nl .
 <https://w3id.org/reno#PlaceAirWaterHeatpump> <https://w3id.org/reno#hasNuisanceLevel> "moderate"@en .
-<https://w3id.org/reno#PlaceAirWaterHeatpump> <https://w3id.org/reno#hasUnitPrice> "11500"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://w3id.org/reno#PlaceAirWaterHeatpump> <https://w3id.org/reno#hasPriceUnit> <http://qudt.org/schema/qudt/PER-M2> .
+<https://w3id.org/reno#PlaceAirWaterHeatpump> <https://w3id.org/reno#hasUnitPrice> "35"^^<http://www.w3.org/2001/XMLSchema#decimal> .
 <https://w3id.org/reno#PlaceAirWaterHeatpump> <https://w3id.org/reno#ordering> "67"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://w3id.org/reno#PlaceAirWaterHeatpump> <https://w3id.org/reno#permitNeeded> "niet nodig indien de bovengrondse onderdelen minstens 2m verwijderd zijn van de perceelsgrens (Vlaanderen)"@nl .
 <https://w3id.org/reno#PlaceAirWaterHeatpump> <https://w3id.org/reno#permitNeeded> "not necessary if the above-ground parts are at least 2m away from the parcel boundary (Flanders)"@en .
@@ -2221,9 +2244,11 @@ _:genid137 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://w3id.org/reno#PlaceAirWaterHeatpumpWithCooling> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/reno#RenovationSuggestion> .
 <https://w3id.org/reno#PlaceAirWaterHeatpumpWithCooling> <http://www.w3.org/2000/01/rdf-schema#label> "plaats lucht-water warmtepomp met koeling"@nl .
 <https://w3id.org/reno#PlaceAirWaterHeatpumpWithCooling> <http://www.w3.org/2000/01/rdf-schema#label> "place air-water heatpump with cooling"@en .
+<https://w3id.org/reno#PlaceAirWaterHeatpumpWithCooling> <https://w3id.org/reno#hasFixedPrice> "9000"^^<http://www.w3.org/2001/XMLSchema#decimal> .
 <https://w3id.org/reno#PlaceAirWaterHeatpumpWithCooling> <https://w3id.org/reno#hasNuisanceLevel> "matig"@nl .
 <https://w3id.org/reno#PlaceAirWaterHeatpumpWithCooling> <https://w3id.org/reno#hasNuisanceLevel> "moderate"@en .
-<https://w3id.org/reno#PlaceAirWaterHeatpumpWithCooling> <https://w3id.org/reno#hasUnitPrice> "12500"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://w3id.org/reno#PlaceAirWaterHeatpumpWithCooling> <https://w3id.org/reno#hasPriceUnit> <http://qudt.org/schema/qudt/PER-M2> .
+<https://w3id.org/reno#PlaceAirWaterHeatpumpWithCooling> <https://w3id.org/reno#hasUnitPrice> "35"^^<http://www.w3.org/2001/XMLSchema#decimal> .
 <https://w3id.org/reno#PlaceAirWaterHeatpumpWithCooling> <https://w3id.org/reno#ordering> "73"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://w3id.org/reno#PlaceAirWaterHeatpumpWithCooling> <https://w3id.org/reno#permitNeeded> "niet nodig indien de bovengrondse onderdelen minstens 2m verwijderd zijn van de perceelsgrens (Vlaanderen)"@nl .
 <https://w3id.org/reno#PlaceAirWaterHeatpumpWithCooling> <https://w3id.org/reno#permitNeeded> "not necessary if the above-ground parts are at least 2m away from the parcel boundary (Flanders)"@en .
@@ -2235,9 +2260,9 @@ _:genid137 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://w3id.org/reno#PlaceAirconditioning> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/reno#RenovationSuggestion> .
 <https://w3id.org/reno#PlaceAirconditioning> <http://www.w3.org/2000/01/rdf-schema#label> "plaats airconditioning"@nl .
 <https://w3id.org/reno#PlaceAirconditioning> <http://www.w3.org/2000/01/rdf-schema#label> "place airconditioning"@en .
+<https://w3id.org/reno#PlaceAirconditioning> <https://w3id.org/reno#hasFixedPrice> "1000"^^<http://www.w3.org/2001/XMLSchema#decimal> .
 <https://w3id.org/reno#PlaceAirconditioning> <https://w3id.org/reno#hasNuisanceLevel> "laag"@nl .
 <https://w3id.org/reno#PlaceAirconditioning> <https://w3id.org/reno#hasNuisanceLevel> "low"@en .
-<https://w3id.org/reno#PlaceAirconditioning> <https://w3id.org/reno#hasUnitPrice> "1000"^^<http://www.w3.org/2001/XMLSchema#decimal> .
 <https://w3id.org/reno#PlaceAirconditioning> <https://w3id.org/reno#ordering> "82"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://w3id.org/reno#PlaceAirconditioning> <https://w3id.org/reno#permitNeeded> "niet nodig (Vlaanderen)"@nl .
 <https://w3id.org/reno#PlaceAirconditioning> <https://w3id.org/reno#permitNeeded> "not necessary (Flanders)"@en .
@@ -2249,9 +2274,11 @@ _:genid137 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://w3id.org/reno#PlaceGeothermalHeatpumpHorizontal> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/reno#RenovationSuggestion> .
 <https://w3id.org/reno#PlaceGeothermalHeatpumpHorizontal> <http://www.w3.org/2000/01/rdf-schema#label> "plaats horizontale geothermische warmtepomp"@nl .
 <https://w3id.org/reno#PlaceGeothermalHeatpumpHorizontal> <http://www.w3.org/2000/01/rdf-schema#label> "place horizontal geothermal heatpump"@en .
+<https://w3id.org/reno#PlaceGeothermalHeatpumpHorizontal> <https://w3id.org/reno#hasFixedPrice> "14000"^^<http://www.w3.org/2001/XMLSchema#decimal> .
 <https://w3id.org/reno#PlaceGeothermalHeatpumpHorizontal> <https://w3id.org/reno#hasNuisanceLevel> "matig"@nl .
 <https://w3id.org/reno#PlaceGeothermalHeatpumpHorizontal> <https://w3id.org/reno#hasNuisanceLevel> "moderate"@en .
-<https://w3id.org/reno#PlaceGeothermalHeatpumpHorizontal> <https://w3id.org/reno#hasUnitPrice> "14500"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://w3id.org/reno#PlaceGeothermalHeatpumpHorizontal> <https://w3id.org/reno#hasPriceUnit> <http://qudt.org/schema/qudt/PER-M2> .
+<https://w3id.org/reno#PlaceGeothermalHeatpumpHorizontal> <https://w3id.org/reno#hasUnitPrice> "50"^^<http://www.w3.org/2001/XMLSchema#decimal> .
 <https://w3id.org/reno#PlaceGeothermalHeatpumpHorizontal> <https://w3id.org/reno#ordering> "64"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://w3id.org/reno#PlaceGeothermalHeatpumpHorizontal> <https://w3id.org/reno#permitNeeded> "niet nodig (Vlaanderen)"@nl .
 <https://w3id.org/reno#PlaceGeothermalHeatpumpHorizontal> <https://w3id.org/reno#permitNeeded> "not necessary (Flanders)"@en .
@@ -2263,9 +2290,11 @@ _:genid137 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://w3id.org/reno#PlaceGeothermalHeatpumpVertical> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/reno#RenovationSuggestion> .
 <https://w3id.org/reno#PlaceGeothermalHeatpumpVertical> <http://www.w3.org/2000/01/rdf-schema#label> "plaats verticale geothermische warmtepomp"@nl .
 <https://w3id.org/reno#PlaceGeothermalHeatpumpVertical> <http://www.w3.org/2000/01/rdf-schema#label> "place vertical geothermal heatpump"@en .
+<https://w3id.org/reno#PlaceGeothermalHeatpumpVertical> <https://w3id.org/reno#hasFixedPrice> "15000"^^<http://www.w3.org/2001/XMLSchema#decimal> .
 <https://w3id.org/reno#PlaceGeothermalHeatpumpVertical> <https://w3id.org/reno#hasNuisanceLevel> "matig"@nl .
 <https://w3id.org/reno#PlaceGeothermalHeatpumpVertical> <https://w3id.org/reno#hasNuisanceLevel> "moderate"@en .
-<https://w3id.org/reno#PlaceGeothermalHeatpumpVertical> <https://w3id.org/reno#hasUnitPrice> "15500"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://w3id.org/reno#PlaceGeothermalHeatpumpVertical> <https://w3id.org/reno#hasPriceUnit> <http://qudt.org/schema/qudt/PER-M2> .
+<https://w3id.org/reno#PlaceGeothermalHeatpumpVertical> <https://w3id.org/reno#hasUnitPrice> "50"^^<http://www.w3.org/2001/XMLSchema#decimal> .
 <https://w3id.org/reno#PlaceGeothermalHeatpumpVertical> <https://w3id.org/reno#ordering> "61"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://w3id.org/reno#PlaceGeothermalHeatpumpVertical> <https://w3id.org/reno#permitNeeded> "meldings- of vergunningsplicht is afhankelijk van diepte boring, bodemkenmerken en grondwater(Vlaanderen)"@nl .
 <https://w3id.org/reno#PlaceGeothermalHeatpumpVertical> <https://w3id.org/reno#permitNeeded> "reporting or permit requirement depends on depth of drilling, soil characteristics and groundwater(Flanders)"@en .
@@ -2277,9 +2306,9 @@ _:genid137 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://w3id.org/reno#PlaceHeatPumpBoiler> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/reno#RenovationSuggestion> .
 <https://w3id.org/reno#PlaceHeatPumpBoiler> <http://www.w3.org/2000/01/rdf-schema#label> "plaats warmtepompboiler"@nl .
 <https://w3id.org/reno#PlaceHeatPumpBoiler> <http://www.w3.org/2000/01/rdf-schema#label> "place heatpumpboiler"@en .
+<https://w3id.org/reno#PlaceHeatPumpBoiler> <https://w3id.org/reno#hasFixedPrice> "4000"^^<http://www.w3.org/2001/XMLSchema#decimal> .
 <https://w3id.org/reno#PlaceHeatPumpBoiler> <https://w3id.org/reno#hasNuisanceLevel> "matig"@nl .
 <https://w3id.org/reno#PlaceHeatPumpBoiler> <https://w3id.org/reno#hasNuisanceLevel> "moderate"@en .
-<https://w3id.org/reno#PlaceHeatPumpBoiler> <https://w3id.org/reno#hasUnitPrice> "4000"^^<http://www.w3.org/2001/XMLSchema#decimal> .
 <https://w3id.org/reno#PlaceHeatPumpBoiler> <https://w3id.org/reno#ordering> "76"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://w3id.org/reno#PlaceHeatPumpBoiler> <https://w3id.org/reno#permitNeeded> "niet nodig (Vlaanderen)"@nl .
 <https://w3id.org/reno#PlaceHeatPumpBoiler> <https://w3id.org/reno#permitNeeded> "not necessary (Flanders)"@en .
@@ -2357,11 +2386,11 @@ _:genid137 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://w3id.org/reno#PlaceSunShade> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/reno#RenovationSuggestion> .
 <https://w3id.org/reno#PlaceSunShade> <http://www.w3.org/2000/01/rdf-schema#label> "plaats zonnewering"@nl .
 <https://w3id.org/reno#PlaceSunShade> <http://www.w3.org/2000/01/rdf-schema#label> "place sunshade"@en .
+<https://w3id.org/reno#PlaceSunShade> <https://w3id.org/reno#hasFixedPrice> "750"^^<http://www.w3.org/2001/XMLSchema#decimal> .
 <https://w3id.org/reno#PlaceSunShade> <https://w3id.org/reno#hasNuisanceLevel> "laag"@nl .
 <https://w3id.org/reno#PlaceSunShade> <https://w3id.org/reno#hasNuisanceLevel> "low"@en .
 <https://w3id.org/reno#PlaceSunShade> <https://w3id.org/reno#hasPointOfAttention> "Buitenzonwering is over het algemeen efficiënter dan binnenzonwering."@nl .
 <https://w3id.org/reno#PlaceSunShade> <https://w3id.org/reno#hasPointOfAttention> "Outdoor blinds are generally more efficient than indoor blinds."@en .
-<https://w3id.org/reno#PlaceSunShade> <https://w3id.org/reno#hasUnitPrice> "750"^^<http://www.w3.org/2001/XMLSchema#decimal> .
 <https://w3id.org/reno#PlaceSunShade> <https://w3id.org/reno#ordering> "79"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://w3id.org/reno#PlaceSunShade> <https://w3id.org/reno#permitNeeded> "niet nodig (Vlaanderen)"@nl .
 <https://w3id.org/reno#PlaceSunShade> <https://w3id.org/reno#permitNeeded> "not necessary (Flanders)"@en .
@@ -2373,6 +2402,7 @@ _:genid137 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://w3id.org/reno#PlugAndPlayPanels> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/reno#RenovationSuggestion> .
 <https://w3id.org/reno#PlugAndPlayPanels> <http://www.w3.org/2000/01/rdf-schema#label> "plaats plug and play PV-panelen"@nl .
 <https://w3id.org/reno#PlugAndPlayPanels> <http://www.w3.org/2000/01/rdf-schema#label> "place plug and play PV-panels"@en .
+<https://w3id.org/reno#PlugAndPlayPanels> <https://w3id.org/reno#hasFixedPrice> "550"^^<http://www.w3.org/2001/XMLSchema#decimal> .
 <https://w3id.org/reno#PlugAndPlayPanels> <https://w3id.org/reno#hasNuisanceLevel> "laag"@nl .
 <https://w3id.org/reno#PlugAndPlayPanels> <https://w3id.org/reno#hasNuisanceLevel> "low"@en .
 <https://w3id.org/reno#PlugAndPlayPanels> <https://w3id.org/reno#hasPointOfAttention> "At the creation of this tool, these panels are only in their infancy on the Belgian commercial market. So be sure to check current recommendations and regulations yourself."@en .
@@ -2383,7 +2413,6 @@ _:genid137 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://w3id.org/reno#PlugAndPlayPanels> <https://w3id.org/reno#hasPointOfAttention> "In Vlaanderen mogen er maximaal twee zonnepanelen per gezin geïnstalleerd worden. Verder mag de omvormer van een plug-and-play zonnepaneel maximaal 800W bedragen."@nl .
 <https://w3id.org/reno#PlugAndPlayPanels> <https://w3id.org/reno#hasPointOfAttention> "Niet alle toestellen op de (Belgische) markt zijn gehomologeerd, controleer steeds de officiële lijst van Synergrid vooraleer u een paneel aankoopt. "@nl .
 <https://w3id.org/reno#PlugAndPlayPanels> <https://w3id.org/reno#hasPointOfAttention> "Not all devices on the (Belgian) market are homologated, always check Synergrid's official list before purchasing a panel."@en .
-<https://w3id.org/reno#PlugAndPlayPanels> <https://w3id.org/reno#hasUnitPrice> "550"^^<http://www.w3.org/2001/XMLSchema#decimal> .
 <https://w3id.org/reno#PlugAndPlayPanels> <https://w3id.org/reno#ordering> "91"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://w3id.org/reno#PlugAndPlayPanels> <https://w3id.org/reno#permitNeeded> "niet nodig (Vlaanderen)"@nl .
 <https://w3id.org/reno#PlugAndPlayPanels> <https://w3id.org/reno#permitNeeded> "not necessary (Flanders)"@en .
@@ -2656,13 +2685,15 @@ _:genid168 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://w3id.org/reno#ReplaceVentilationSystem> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/reno#RenovationSuggestion> .
 <https://w3id.org/reno#ReplaceVentilationSystem> <http://www.w3.org/2000/01/rdf-schema#label> "replace ventilation system"@en .
 <https://w3id.org/reno#ReplaceVentilationSystem> <http://www.w3.org/2000/01/rdf-schema#label> "vervang ventilatiesysteem"@nl .
+<https://w3id.org/reno#ReplaceVentilationSystem> <https://w3id.org/reno#hasFixedPrice> "3500"^^<http://www.w3.org/2001/XMLSchema#decimal> .
 <https://w3id.org/reno#ReplaceVentilationSystem> <https://w3id.org/reno#hasNuisanceLevel> "matig"@nl .
 <https://w3id.org/reno#ReplaceVentilationSystem> <https://w3id.org/reno#hasNuisanceLevel> "moderate"@en .
 <https://w3id.org/reno#ReplaceVentilationSystem> <https://w3id.org/reno#hasPointOfAttention> "A ventilation system D will have slightly more impact on your home, as it requires ductwork for both supply and return."@en .
 <https://w3id.org/reno#ReplaceVentilationSystem> <https://w3id.org/reno#hasPointOfAttention> "Een ventilatiesysteem D zal iets meer impact hebben op je woning, aangezien er kanalen nodig zijn voor zowel toe- als afvoer."@nl .
 <https://w3id.org/reno#ReplaceVentilationSystem> <https://w3id.org/reno#hasPointOfAttention> "For a ventilation system C, you need grilles in your window frames."@en .
 <https://w3id.org/reno#ReplaceVentilationSystem> <https://w3id.org/reno#hasPointOfAttention> "Voor een ventilatiesysteem C heb je roosters in je raamkaders nodig."@nl .
-<https://w3id.org/reno#ReplaceVentilationSystem> <https://w3id.org/reno#hasUnitPrice> "3500"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://w3id.org/reno#ReplaceVentilationSystem> <https://w3id.org/reno#hasPriceUnit> <http://qudt.org/vocab/unit/PER-M2> .
+<https://w3id.org/reno#ReplaceVentilationSystem> <https://w3id.org/reno#hasUnitPrice> "17"^^<http://www.w3.org/2001/XMLSchema#decimal> .
 <https://w3id.org/reno#ReplaceVentilationSystem> <https://w3id.org/reno#ordering> "52"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://w3id.org/reno#ReplaceVentilationSystem> <https://w3id.org/reno#permitNeeded> "niet nodig indien de bovengrondse onderdelen minstens 2m verwijderd zijn van de perceelsgrens (Vlaanderen)"@nl .
 <https://w3id.org/reno#ReplaceVentilationSystem> <https://w3id.org/reno#permitNeeded> "not necessary if the above-ground parts are at least 2m away from the parcel boundary (Flanders)"@en .
