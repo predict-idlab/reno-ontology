@@ -98,6 +98,6 @@ div.fssyntax pre, div.rdfxml pre, div.owlxml pre, div.turtle pre, div.manchester
 
 /* And text inside, don't confuse fonts as it breaks em above */
 .status div span {
-    font-family: "Tauri";
+    font-family: "Tahoma";
     font-size: larger;
 }
