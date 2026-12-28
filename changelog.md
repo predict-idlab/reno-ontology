@@ -1,5 +1,5 @@
 # V1.3.0
-## Changes since V1.2.1:
+## Changes since V1.2.0:
 - `NotAsbestosContaining` now requires all materials in all layers to be free of asbestos, instead of at least one
 - `hasHistoricalProtection` is no longer a subproperty of `hasProtection`; instead, a general axiom states that historical protection implies protection
 - the domain of `hasAddress` is extended from `Resident` to `Resident` or `bot:Zone`
