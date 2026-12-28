@@ -13,7 +13,7 @@
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix vann: <http://purl.org/vocab/vann/> .
 
-<https://w3id.org/reno/alignments/reno-dul-alignment> a owl:Ontology ;
+<https://w3id.org/reno/alignments/RENO-DUL-alignment> a owl:Ontology ;
  dcterms:title "Alignment of the RENO ontology (V1.3.0) to DOLCE+DnS Ultralite (4.6)"@en ;
  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
  vann:preferredNamespacePrefix "reno-dul" ;
