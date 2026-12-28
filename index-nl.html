@@ -11,13 +11,12 @@
    <link rel="stylesheet" href="resources/light.css" media="(prefers-color-scheme: light)" />
    <link rel="stylesheet" href="resources/slider.css" media="screen" />
    <meta name="color-scheme" content="dark light">
-   </div>
    <title>RENO</title>
 
 
    <!-- SCHEMA.ORG METADATA -->
    <script
-      type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"https://w3id.org/reno#","image":"http://vowl.visualdataweb.org/webvowl/#iri=https://w3id.org/reno#","name":"Renovatie en ENergie Optimalisatie (RENO)", "headline":"Deze ontologie werd ontwikkeld als onderdeel van het RE-ENNOVATE project. Het doel is om concepten vast te leggen, die relevant zijn bij het ontwerpen van energetische renovatie suggesties.", "dateReleased":"Wed Nov 26 16:47:42 CET 2025", "dateModified":"2025-11-26", "version":"1.2.0", "license":"https://creativecommons.org/licenses/by/4.0/", "author":[{"@type":"Person","name":"Emma Nuyts"},{"@type":"Person","name":"Femke Ongenae"},{"@type":"Person","name":"Mathias De Brouwer"}]}</script>
+      type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"https://w3id.org/reno#","image":"http://vowl.visualdataweb.org/webvowl/#iri=https://w3id.org/reno#","name":"Renovatie en ENergie Optimalisatie (RENO)", "headline":"Deze ontologie werd ontwikkeld als onderdeel van het RE-ENNOVATE project. Het doel is om concepten vast te leggen, die relevant zijn bij het ontwerpen van energetische renovatiesuggesties.", "dateReleased":"Mon Dec 28 13:36:38 CET 2026", "dateModified":"2026-12-28", "version":"1.3.0", "license":"https://creativecommons.org/licenses/by/4.0/", "author":[{"@type":"Person","name":"Emma Nuyts"},{"@type":"Person","name":"Femke Ongenae"},{"@type":"Person","name":"Mathias De Brouwer"}]}</script>
 
    <script src="resources/jquery.js"></script>
    <script src="resources/marked.min.js"></script>
@@ -70,11 +69,15 @@
 
 
          <dl>
-            <dt>Datum gewijzigd: 2025-11-26</dt>
+            <dt>Datum gewijzigd: 2026-12-28</dt>
+            <dt>Deze versie:</dt>
+            <dd><a href="https://w3id.org/reno/1.3.0">https://w3id.org/reno/1.3.0</a></dd>
             <dt>Laatste versie:</dt>
             <dd><a href="https://w3id.org/reno#">https://w3id.org/reno#</a></dd>
+            <dt>Vorige versie:</dt>
+            <dd><a href="https://w3id.org/reno/1.2.0">https://w3id.org/reno/1.2.0</a></dd>
             <dt>Revisie:</dt>
-            <dd>1.2.0</dd>
+            <dd>1.3.0</dd>
             <dt>Auteurs:</dt>
             <dd>Emma Nuyts</dd>
             <dd>Mathias De Brouwer</dd>
@@ -93,21 +96,10 @@
                      src="https://img.shields.io/badge/License-https://creativecommons.org/licenses/by/4.0/-328637.svg"
                      alt="https://creativecommons.org/licenses/by/4.0/" /></a>
             </dd>
-            <!-- <dt>Evaluation:</dt><dd><a href="OOPSevaluation/oopsEval.html#" target="_blank"><img src="https://img.shields.io/badge/Evaluate_with-OOPS! (OntOlogy Pitfall Scanner!)-blue.svg" alt="Evaluate with OOPS!" /></a></dd> -->
+            <!-- <dt>Evaluation:</dt><dd><a href="OOPSevaluation/oopsEval.html#" target="_blank"><img src="https://img.shields.io/badge/Evaluate_with-OOPS! (OntOlogy Pitfall Scanner!)-328637.svg" alt="Evaluate with OOPS!" /></a></dd> -->
             <dt>Citeren als:</dt>
-            <dd>
-               <div class="bibtex">
-<pre>
-@article{nuyts2026codesign,
-   title = {Co-Design of a Renovation Suggestion Ontology},
-   author = {Nuyts, Emma and De Brouwer, Mathias and Van Hoecke, Sofie and Ongenae, Femke},
-   year = 2026,
-   journal = {Applied Ontology},
-   publisher = {Sage Journals},
-   annotation = {In preparation for submission}
-}</pre>
-               </div>
-             </dd>
+            <dd>Emma Nuyts, Mathias De Brouwer, Femke Ongenae. Renovatie en ENergie Optimalisatie (RENO). Revision:
+               1.3.0. Retrieved from: https://w3id.org/reno/1.3.0</dd>
          </dl>
 
          <hr />
@@ -118,21 +110,21 @@
          </div>
       </div>
       <div id="abstract">
-         <h2>Samenvatting</h2><span class="markdown">
+<h2>Samenvatting</h2><span class="markdown">
    <p>Deze ontologie werd ontwikkeld als onderdeel van het RE-ENNOVATE project. Het doel is om concepten vast
       te leggen, die relevant zijn bij het ontwerpen van energetische renovatie suggesties en werd samen met
       domeinexperts gecreëerd. <br> </p>
    <p>Alle eerdere versies van de ontologie en de bijbehorende documentatie zijn beschikbaar op
       [GitHub](https://github.com/predict-idlab/reno-ontology). <br> </p>
-<div>
-   <p>De naamruimte voor RENO termen is `https://w3id.org/reno#` <br> </p>
-   <p>De gesuggereerde prefix voor de RENO naamruimte is `reno`  </p>
-</div>
-         </span>
+   <div>
+<p>De naamruimte voor RENO termen is `https://w3id.org/reno#` <br> </p>
+<p>De gesuggereerde prefix voor de RENO naamruimte is `reno` </p>
+   </div>
+</span>
       </div>
       <div id="toc"></div>
 
-      <!--INTRODUCTION SECTION-->
+<!--INTRODUCTION SECTION-->
       <div id="introduction">
          <h2 id="intro" class="list">Inleiding <span class="backlink"> terug naar <a href="#toc">Index</a></span></h2>
          <div id="namespacedeclarations">
@@ -237,7 +229,7 @@
                </table>
             </div>
          </div>
-         <h3 id="intro" class="list">Figuren <span class="backlink"> back to <a href="#toc">ToC</a></span></h3>
+                           <h3 id="intro" class="list">Figuren <span class="backlink"> back to <a href="#toc">ToC</a></span></h3>
          <div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center;">
             <figure style="flex: 1 1 calc(25% - 10px); max-width: 25%; box-sizing: border-box;">
                <figcaption>Figuur 1: Concepten met betrekking tot personen en documenten</figcaption>
@@ -262,6 +254,15 @@
          </div>
       </div>
 
+      <!--ALIGNMENTS SECTION-->
+      <div id="alignments">
+         <h2 id="align" class="list">Alignering <span class="backlink"> terug naar <a href="#toc">Index</a></span></h2>
+         <p>RENO is gealigneerd met de fundamentele ontologie <a href="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl" target="_blank">DOLCE+DnS
+            Ultralite (DUL)</a>. De alignering is gepubliceerd als een
+            <a href="https://predict-idlab.github.io/reno-ontology/alignments/RENO-DUL-alignment.ttl" target="_blank">apart Turtle-bestand</a>,
+            zodat RENO zowel met als zonder de alignering gebruikt kan worden.</p>
+      </div>
+
 
       <!--OVERVIEW SECTION-->
       <div id="overview">
@@ -271,10 +272,10 @@
          <ul xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
             class="hlist">
             <li>
-               <a href="#ALabel" title="https://w3id.org/reno#ALabel">A label</a>
+               <a href="#AALabel" title="https://w3id.org/reno#AALabel">A+-label</a>
             </li>
             <li>
-               <a href="#AALabel" title="https://w3id.org/reno#AALabel">A+ label</a>
+               <a href="#ALabel" title="https://w3id.org/reno#ALabel">A-label</a>
             </li>
             <li>
                <a href="#Address" title="https://w3id.org/reno#Address">adres</a>
@@ -292,7 +293,7 @@
                <a href="#AsbestosContaining" title="https://w3id.org/reno#AsbestosContaining">asbesthoudend</a>
             </li>
             <li>
-               <a href="#BLabel" title="https://w3id.org/reno#BLabel">B label</a>
+               <a href="#BLabel" title="https://w3id.org/reno#BLabel">B-label</a>
             </li>
             <li>
                <a href="#Bathing" title="https://w3id.org/reno#Bathing">baden</a>
@@ -304,20 +305,16 @@
                <a href="#Biomass" title="https://w3id.org/reno#Biomass">biomassa</a>
             </li>
             <li>
-               <a href="#CLabel" title="https://w3id.org/reno#CLabel">C label</a>
+               <a href="#CLabel" title="https://w3id.org/reno#CLabel">C-label</a>
             </li>
             <li>
                <a href="#Carlos" title="https://w3id.org/reno#Carlos">Carlos</a>
             </li>
             <li>
-               <a href="#DLabel" title="https://w3id.org/reno#DLabel">D label</a>
+               <a href="#DLabel" title="https://w3id.org/reno#DLabel">D-label</a>
             </li>
             <li>
                <a href="#Daniel" title="https://w3id.org/reno#Daniel">Daniel</a>
-            </li>
-            <li>
-               <a href="#ToLowerEnergyCost" title="https://w3id.org/reno#ToLowerEnergyCost">de energiekost te
-                  verlagen</a>
             </li>
             <li>
                <a href="#Showering" title="https://w3id.org/reno#Showering">douchen</a>
@@ -333,7 +330,7 @@
                   verbeteren</a>
             </li>
             <li>
-               <a href="#ELabel" title="https://w3id.org/reno#ELabel">E label</a>
+               <a href="#ELabel" title="https://w3id.org/reno#ELabel">E-label</a>
             </li>
             <li>
                <a href="#TakingASauna" title="https://w3id.org/reno#TakingASauna">een sauna nemen</a>
@@ -357,15 +354,22 @@
                <a href="#ElectricConvector" title="https://w3id.org/reno#ElectricConvector">elektrische convector</a>
             </li>
             <li>
-               <a href="#EnergyReductionMotivation" title="https://w3id.org/reno#EnergyReductionMotivation">energie
-                  vermindering motivatie</a>
+               <a href="#EnergyExpert" title="https://w3id.org/reno#EnergyExpert">energiedeskundige</a>
             </li>
             <li>
-               <a href="#EnergyExpert" title="https://w3id.org/reno#EnergyExpert">energiedeskundige</a>
+               <a href="#ToLowerEnergyCost" title="https://w3id.org/reno#ToLowerEnergyCost">energiekost verlagen</a>
             </li>
             <li>
                <a href="#EnergyPerformanceCertificate"
                   title="https://w3id.org/reno#EnergyPerformanceCertificate">energieprestatiecertificaat</a>
+            </li>
+            <li>
+               <a href="#ToLowerEnergyConsumption"
+                  title="https://w3id.org/reno#ToLowerEnergyConsumption">energieverbruik verlagen</a>
+            </li>
+            <li>
+               <a href="#EnergyReductionMotivation"
+                  title="https://w3id.org/reno#EnergyReductionMotivation">energieverminderingsmotivatie</a>
             </li>
             <li>
                <a href="#https://saref.etsi.org/core/EnergyCommodity"
@@ -380,7 +384,7 @@
                <a href="#ToImproveEPC" title="https://w3id.org/reno#ToImproveEPC">EPC verbeteren</a>
             </li>
             <li>
-               <a href="#FLabel" title="https://w3id.org/reno#FLabel">F label</a>
+               <a href="#FLabel" title="https://w3id.org/reno#FLabel">F-label</a>
             </li>
             <li>
                <a href="#FinancialConsideration" title="https://w3id.org/reno#FinancialConsideration">financiële
@@ -412,10 +416,6 @@
             </li>
             <li>
                <a href="#HotWater" title="https://w3id.org/reno#HotWater">heet water</a>
-            </li>
-            <li>
-               <a href="#ToLowerEnergyConsumption" title="https://w3id.org/reno#ToLowerEnergyConsumption">het
-                  energieverbruik te verlagen</a>
             </li>
             <li>
                <a href="#Wood" title="https://w3id.org/reno#Wood">hout</a>
@@ -586,7 +586,7 @@
                <a href="#PVC" title="https://w3id.org/reno#PVC">PVC</a>
             </li>
             <li>
-               <a href="#WindowGlazing" title="https://w3id.org/reno#WindowGlazing">raam beglazing</a>
+               <a href="#WindowGlazing" title="https://w3id.org/reno#WindowGlazing">raambeglazing</a>
             </li>
             <li>
                <a href="#WindowGlazingType" title="https://w3id.org/reno#WindowGlazingType">raambeglazingstype</a>
@@ -595,7 +595,7 @@
                <a href="#WindowFrame" title="https://w3id.org/reno#WindowFrame">raamkader</a>
             </li>
             <li>
-               <a href="#WindowFrameMaterial" title="https://w3id.org/reno#WindowFrameMaterial">raamkader materiaal</a>
+               <a href="#WindowFrameMaterial" title="https://w3id.org/reno#WindowFrameMaterial">raamkadermateriaal</a>
             </li>
             <li>
                <a href="#Radiator" title="https://w3id.org/reno#Radiator">radiator</a>
@@ -604,12 +604,11 @@
                <a href="#Renovation" title="https://w3id.org/reno#Renovation">renovatie</a>
             </li>
             <li>
-               <a href="#RenovationIntervention" title="https://w3id.org/reno#RenovationIntervention">renovatie
-                  interventie</a>
+               <a href="#RenovationIntervention"
+                  title="https://w3id.org/reno#RenovationIntervention">renovatie-interventie</a>
             </li>
             <li>
-               <a href="#RenovationMotivation" title="https://w3id.org/reno#RenovationMotivation">renovatie
-                  motivatie</a>
+               <a href="#RenovationMotivation" title="https://w3id.org/reno#RenovationMotivation">renovatiemotivatie</a>
             </li>
             <li>
                <a href="#RenovationSuggestion" title="https://w3id.org/reno#RenovationSuggestion">renovatiesuggestie</a>
@@ -808,7 +807,7 @@
             </li>
             <li>
                <a href="#hasRenovationIntervention" title="https://w3id.org/reno#hasRenovationIntervention">heeft
-                  renovatie interventie</a>
+                  renovatie-interventie</a>
             </li>
             <li>
                <a href="#hasSpaceUsage" title="https://w3id.org/reno#hasSpaceUsage">heeft ruimtegebruik</a>
@@ -848,7 +847,7 @@
             </li>
             <li>
                <a href="#isRenovationInterventionOf" title="https://w3id.org/reno#isRenovationInterventionOf">is
-                  renovatie interventie van</a>
+                  renovatie-interventie van</a>
             </li>
             <li>
                <a href="#isStateOf" title="https://w3id.org/reno#isStateOf">is staat van</a>
@@ -858,7 +857,7 @@
                   van</a>
             </li>
             <li>
-               <a href="#hasFrameMaterial" title="https://w3id.org/reno#hasFrameMaterial">kader materiaal</a>
+               <a href="#hasFrameMaterial" title="https://w3id.org/reno#hasFrameMaterial">kadermateriaal</a>
             </li>
             <li>
                <a href="#hasOrientation" title="https://w3id.org/reno#hasOrientation">oriëntatie</a>
@@ -871,10 +870,10 @@
             </li>
             <li>
                <a href="#forRenovationIntervention" title="https://w3id.org/reno#forRenovationIntervention">voor
-                  renovatie interventie</a>
+                  renovatie-interventie</a>
             </li>
             <li>
-               <a href="#wantsToExecute" title="https://w3id.org/reno#wantsToExecute">wilt uitvoeren</a>
+               <a href="#wantsToExecute" title="https://w3id.org/reno#wantsToExecute">wil uitvoeren</a>
             </li>
             <li>
                <a href="#isAffectedBy" title="https://w3id.org/reno#isAffectedBy">wordt beïnvloed door</a>
@@ -891,13 +890,17 @@
                <a href="#containsAsbestos" title="https://w3id.org/reno#containsAsbestos">bevat asbest</a>
             </li>
             <li>
-               <a href="#residentSince" title="https://w3id.org/reno#residentSince">bewoner sinds</a>
+               <a href="#residentSince" title="https://w3id.org/reno#residentSince">
+                  <span>bewoner sinds</span>
+               </a>
             </li>
             <li>
                <a href="#residentUntil" title="https://w3id.org/reno#residentUntil">bewoner tot</a>
             </li>
             <li>
-               <a href="#ownerSince" title="https://w3id.org/reno#ownerSince">eigenaar sinds</a>
+               <a href="#ownerSince" title="https://w3id.org/reno#ownerSince">
+                  <span>eigenaar sinds</span>
+               </a>
             </li>
             <li>
                <a href="#ownerUntil" title="https://w3id.org/reno#ownerUntil">eigenaar tot</a>
@@ -908,13 +911,12 @@
                   eerdere renovaties</a>
             </li>
             <li>
-               <a href="#hasGlazingPercentage" title="https://w3id.org/reno#hasGlazingPercentage">
-                  <span>has Glazing Percentage</span>
-               </a>
-            </li>
-            <li>
                <a href="#hasAmountOfStories" title="https://w3id.org/reno#hasAmountOfStories">heeft aantal
                   verdiepingen</a>
+            </li>
+            <li>
+               <a href="#hasGlazingPercentage" title="https://w3id.org/reno#hasGlazingPercentage">heeft
+                  beglazingspercentage</a>
             </li>
             <li>
                <a href="#hasProtection" title="https://w3id.org/reno#hasProtection">heeft bescherming</a>
@@ -923,28 +925,34 @@
                <a href="#hasWidth" title="https://w3id.org/reno#hasWidth">heeft breedte</a>
             </li>
             <li>
-               <a href="#hasCertificateNumber" title="https://w3id.org/reno#hasCertificateNumber">heeft certificaat
-                  nummer</a>
+               <a href="#hasCertificateNumber" title="https://w3id.org/reno#hasCertificateNumber">
+                  <span>heeft certificaatnummer</span>
+               </a>
             </li>
             <li>
                <a href="#hasConstructionYear" title="https://w3id.org/reno#hasConstructionYear">heeft
                   constructiejaar</a>
             </li>
             <li>
-               <a href="#hasCreationDate" title="https://w3id.org/reno#hasCreationDate">heeft creatie datum</a>
+               <a href="#hasCreationDate" title="https://w3id.org/reno#hasCreationDate">
+                  <span>heeft creatiedatum</span>
+               </a>
             </li>
             <li>
-               <a href="#hasEndDate" title="https://w3id.org/reno#hasEndDate">heeft einddatum</a>
+               <a href="#hasEndDate" title="https://w3id.org/reno#hasEndDate">
+                  <span>heeft einddatum</span>
+               </a>
             </li>
             <li>
                <a href="#hasEndTime" title="https://w3id.org/reno#hasEndTime">heeft eindtijd</a>
             </li>
             <li>
-               <a href="#hasEnergyScore" title="https://w3id.org/reno#hasEnergyScore">heeft energie score</a>
+               <a href="#hasEnergyScore" title="https://w3id.org/reno#hasEnergyScore">heeft energiescore</a>
             </li>
             <li>
-               <a href="#hasDesiredEPCLabel" title="https://w3id.org/reno#hasDesiredEPCLabel">heeft gewenst EPC
-                  label</a>
+               <a href="#hasDesiredEPCLabel" title="https://w3id.org/reno#hasDesiredEPCLabel">
+                  <span>heeft gewenst EPC-label</span>
+               </a>
             </li>
             <li>
                <a href="#hasFootprintArea" title="https://w3id.org/reno#hasFootprintArea">heeft grondoppervlakte</a>
@@ -963,21 +971,25 @@
                <a href="#hasHighConsumption" title="https://w3id.org/reno#hasHighConsumption">heeft hoog verbruik</a>
             </li>
             <li>
-               <a href="#hasHouseNumber" title="https://w3id.org/reno#hasHouseNumber">heeft huisnummer</a>
+               <a href="#hasHouseNumber" title="https://w3id.org/reno#hasHouseNumber">
+                  <span>heeft huisnummer</span>
+               </a>
             </li>
             <li>
                <a href="#hasYearlyConsumption" title="https://w3id.org/reno#hasYearlyConsumption">heeft jaarlijks
                   verbruik</a>
             </li>
             <li>
+               <a href="#hasYearlyCost" title="https://w3id.org/reno#hasYearlyCost">heeft jaarlijkse kost</a>
+            </li>
+            <li>
                <a href="#hasYearlyProduction" title="https://w3id.org/reno#hasYearlyProduction">heeft jaarlijkse
                   productie</a>
             </li>
             <li>
-               <a href="#hasYearlyCost" title="https://w3id.org/reno#hasYearlyCost">heeft jaarlijkste kost</a>
-            </li>
-            <li>
-               <a href="#hasCountry" title="https://w3id.org/reno#hasCountry">heeft land</a>
+               <a href="#hasCountry" title="https://w3id.org/reno#hasCountry">
+                  <span>heeft land</span>
+               </a>
             </li>
             <li>
                <a href="#hasNetFloorArea" title="https://w3id.org/reno#hasNetFloorArea">heeft netto vloeroppervlakte</a>
@@ -992,13 +1004,15 @@
                <a href="#hasNuisanceScore" title="https://w3id.org/reno#hasNuisanceScore">heeft overlastscore</a>
             </li>
             <li>
-               <a href="#hasPostalCode" title="https://w3id.org/reno#hasPostalCode">heeft postcode</a>
+               <a href="#hasPostalCode" title="https://w3id.org/reno#hasPostalCode">
+                  <span>heeft postcode</span>
+               </a>
             </li>
             <li>
                <a href="#hasPotentialForPV" title="https://w3id.org/reno#hasPotentialForPV">heeft potentieel voor PV</a>
             </li>
             <li>
-               <a href="#hasFrameThickness" title="https://w3id.org/reno#hasFrameThickness">heeft raamkader dikte</a>
+               <a href="#hasFrameThickness" title="https://w3id.org/reno#hasFrameThickness">heeft raamkaderdikte</a>
             </li>
             <li>
                <a href="#hasReasonToChangeEmissionSystem"
@@ -1017,26 +1031,34 @@
                   hitteprobleem</a>
             </li>
             <li>
-               <a href="#hasStateDate" title="https://w3id.org/reno#hasStateDate">heeft staat datum</a>
+               <a href="#hasStateDate" title="https://w3id.org/reno#hasStateDate">
+                  <span>heeft staatdatum</span>
+               </a>
             </li>
             <li>
-               <a href="#hasStateValue" title="https://w3id.org/reno#hasStateValue">heeft staat waarde</a>
+               <a href="#hasStateValue" title="https://w3id.org/reno#hasStateValue">heeft staatwaarde</a>
             </li>
             <li>
-               <a href="#hasCity" title="https://w3id.org/reno#hasCity">heeft stad</a>
+               <a href="#hasCity" title="https://w3id.org/reno#hasCity">
+                  <span>heeft stad</span>
+               </a>
             </li>
             <li>
-               <a href="#hasStartDate" title="https://w3id.org/reno#hasStartDate">heeft startdatum</a>
+               <a href="#hasStartDate" title="https://w3id.org/reno#hasStartDate">
+                  <span>heeft startdatum</span>
+               </a>
             </li>
             <li>
                <a href="#hasStartTime" title="https://w3id.org/reno#hasStartTime">heeft starttijd</a>
             </li>
             <li>
-               <a href="#hasStreet" title="https://w3id.org/reno#hasStreet">heeft straat</a>
+               <a href="#hasStreet" title="https://w3id.org/reno#hasStreet">
+                  <span>heeft straat</span>
+               </a>
             </li>
             <li>
-               <a href="#hasTemperatureSetPoint" title="https://w3id.org/reno#hasTemperatureSetPoint">heeft temperatuur
-                  instelpunt</a>
+               <a href="#hasTemperatureSetPoint" title="https://w3id.org/reno#hasTemperatureSetPoint">heeft
+                  temperatuurinstelpunt</a>
             </li>
             <li>
                <a href="#hasThermalBreak" title="https://w3id.org/reno#hasThermalBreak">heeft thermische
@@ -1054,7 +1076,9 @@
                   veroorzaakt</a>
             </li>
             <li>
-               <a href="#isValidUntil" title="https://w3id.org/reno#isValidUntil">is geldig tot</a>
+               <a href="#isValidUntil" title="https://w3id.org/reno#isValidUntil">
+                  <span>is geldig tot</span>
+               </a>
             </li>
             <li>
                <a href="#isUnsureAboutSavingsOfRenovation"
@@ -1074,7 +1098,7 @@
             <li>
                <a href="#potentialForVerticalGeothermalDrilling"
                   title="https://w3id.org/reno#potentialForVerticalGeothermalDrilling">potentieel voor verticale
-                  geothermisch boring</a>
+                  geothermische boring</a>
             </li>
             <li>
                <a href="#satisfiedWithRevenuePV" title="https://w3id.org/reno#satisfiedWithRevenuePV">tevreden met
@@ -1128,29 +1152,27 @@
             id="classes">
             <h3 id="classes-headline" class="list">Klassen</h3>
             <ul class="hlist">
-               <li><a href="#ALabel" title="https://w3id.org/reno#ALabel">A label</a></li>
-               <li><a href="#AALabel" title="https://w3id.org/reno#AALabel">A+ label</a></li>
+               <li><a href="#AALabel" title="https://w3id.org/reno#AALabel">A+-label</a></li>
+               <li><a href="#ALabel" title="https://w3id.org/reno#ALabel">A-label</a></li>
                <li><a href="#Address" title="https://w3id.org/reno#Address">adres</a></li>
                <li><a href="#AsRoom" title="https://w3id.org/reno#AsRoom">als ruimte</a></li>
                <li><a href="#Aluminium" title="https://w3id.org/reno#Aluminium">aluminium</a></li>
                <li><a href="#OtherMotivation" title="https://w3id.org/reno#OtherMotivation">andere motivatie</a></li>
                <li><a href="#AsbestosContaining" title="https://w3id.org/reno#AsbestosContaining">asbesthoudend</a></li>
-               <li><a href="#BLabel" title="https://w3id.org/reno#BLabel">B label</a></li>
+               <li><a href="#BLabel" title="https://w3id.org/reno#BLabel">B-label</a></li>
                <li><a href="#Bathing" title="https://w3id.org/reno#Bathing">baden</a></li>
                <li><a href="#Resident" title="https://w3id.org/reno#Resident">bewoner</a></li>
                <li><a href="#Biomass" title="https://w3id.org/reno#Biomass">biomassa</a></li>
-               <li><a href="#CLabel" title="https://w3id.org/reno#CLabel">C label</a></li>
+               <li><a href="#CLabel" title="https://w3id.org/reno#CLabel">C-label</a></li>
                <li><a href="#Carlos" title="https://w3id.org/reno#Carlos">Carlos</a></li>
-               <li><a href="#DLabel" title="https://w3id.org/reno#DLabel">D label</a></li>
+               <li><a href="#DLabel" title="https://w3id.org/reno#DLabel">D-label</a></li>
                <li><a href="#Daniel" title="https://w3id.org/reno#Daniel">Daniel</a></li>
-               <li><a href="#ToLowerEnergyCost" title="https://w3id.org/reno#ToLowerEnergyCost">de energiekost te
-                     verlagen</a></li>
                <li><a href="#Showering" title="https://w3id.org/reno#Showering">douchen</a></li>
                <li><a href="#TripleGlazing" title="https://w3id.org/reno#TripleGlazing">driedubbel glas</a></li>
                <li><a href="#DoubleGlazing" title="https://w3id.org/reno#DoubleGlazing">dubbel glas</a></li>
                <li><a href="#ToImproveSustainability" title="https://w3id.org/reno#ToImproveSustainability">duurzaamheid
                      verbeteren</a></li>
-               <li><a href="#ELabel" title="https://w3id.org/reno#ELabel">E label</a></li>
+               <li><a href="#ELabel" title="https://w3id.org/reno#ELabel">E-label</a></li>
                <li><a href="#TakingASauna" title="https://w3id.org/reno#TakingASauna">een sauna nemen</a></li>
                <li><a href="#PriorState" title="https://w3id.org/reno#PriorState">eerdere toestand</a></li>
                <li><a href="#Owner" title="https://w3id.org/reno#Owner">eigenaar</a></li>
@@ -1160,16 +1182,20 @@
                <li><a href="#ElectricBoiler" title="https://w3id.org/reno#ElectricBoiler">elektrische boiler</a></li>
                <li><a href="#ElectricConvector" title="https://w3id.org/reno#ElectricConvector">elektrische
                      convector</a></li>
-               <li><a href="#EnergyReductionMotivation" title="https://w3id.org/reno#EnergyReductionMotivation">energie
-                     vermindering motivatie</a></li>
                <li><a href="#EnergyExpert" title="https://w3id.org/reno#EnergyExpert">energiedeskundige</a></li>
+               <li><a href="#ToLowerEnergyCost" title="https://w3id.org/reno#ToLowerEnergyCost">energiekost verlagen</a>
+               </li>
                <li><a href="#EnergyPerformanceCertificate"
                      title="https://w3id.org/reno#EnergyPerformanceCertificate">energieprestatiecertificaat</a></li>
+               <li><a href="#ToLowerEnergyConsumption"
+                     title="https://w3id.org/reno#ToLowerEnergyConsumption">energieverbruik verlagen</a></li>
+               <li><a href="#EnergyReductionMotivation"
+                     title="https://w3id.org/reno#EnergyReductionMotivation">energieverminderingsmotivatie</a></li>
                <li><a href="#https://saref.etsi.org/core/EnergyCommodity"
                      title="https://saref.etsi.org/core/EnergyCommodity"> <span>Energy Commodity</span> </a></li>
                <li><a href="#SingleGlazing" title="https://w3id.org/reno#SingleGlazing">enkel glas</a></li>
                <li><a href="#ToImproveEPC" title="https://w3id.org/reno#ToImproveEPC">EPC verbeteren</a></li>
-               <li><a href="#FLabel" title="https://w3id.org/reno#FLabel">F label</a></li>
+               <li><a href="#FLabel" title="https://w3id.org/reno#FLabel">F-label</a></li>
                <li><a href="#FinancialConsideration" title="https://w3id.org/reno#FinancialConsideration">financiële
                      overweging</a></li>
                <li><a href="#Gas" title="https://w3id.org/reno#Gas">gas</a></li>
@@ -1184,8 +1210,6 @@
                      bebouwing</a></li>
                <li><a href="#VeryQuiet" title="https://w3id.org/reno#VeryQuiet">heel stil</a></li>
                <li><a href="#HotWater" title="https://w3id.org/reno#HotWater">heet water</a></li>
-               <li><a href="#ToLowerEnergyConsumption" title="https://w3id.org/reno#ToLowerEnergyConsumption">het
-                     energieverbruik te verlagen</a></li>
                <li><a href="#Wood" title="https://w3id.org/reno#Wood">hout</a></li>
                <li><a href="#InsulationGrade" title="https://w3id.org/reno#InsulationGrade">isolatiegraad</a></li>
                <li><a href="#InsulateGableRoof" title="https://w3id.org/reno#InsulateGableRoof">isoleer hellend dak</a>
@@ -1263,18 +1287,18 @@
                      warmtepompboiler</a></li>
                <li><a href="#PlaceSunShade" title="https://w3id.org/reno#PlaceSunShade">plaats zonnewering</a></li>
                <li><a href="#PVC" title="https://w3id.org/reno#PVC">PVC</a></li>
-               <li><a href="#WindowGlazing" title="https://w3id.org/reno#WindowGlazing">raam beglazing</a></li>
+               <li><a href="#WindowGlazing" title="https://w3id.org/reno#WindowGlazing">raambeglazing</a></li>
                <li><a href="#WindowGlazingType" title="https://w3id.org/reno#WindowGlazingType">raambeglazingstype</a>
                </li>
                <li><a href="#WindowFrame" title="https://w3id.org/reno#WindowFrame">raamkader</a></li>
-               <li><a href="#WindowFrameMaterial" title="https://w3id.org/reno#WindowFrameMaterial">raamkader
-                     materiaal</a></li>
+               <li><a href="#WindowFrameMaterial"
+                     title="https://w3id.org/reno#WindowFrameMaterial">raamkadermateriaal</a></li>
                <li><a href="#Radiator" title="https://w3id.org/reno#Radiator">radiator</a></li>
                <li><a href="#Renovation" title="https://w3id.org/reno#Renovation">renovatie</a></li>
-               <li><a href="#RenovationIntervention" title="https://w3id.org/reno#RenovationIntervention">renovatie
-                     interventie</a></li>
-               <li><a href="#RenovationMotivation" title="https://w3id.org/reno#RenovationMotivation">renovatie
-                     motivatie</a></li>
+               <li><a href="#RenovationIntervention"
+                     title="https://w3id.org/reno#RenovationIntervention">renovatie-interventie</a></li>
+               <li><a href="#RenovationMotivation"
+                     title="https://w3id.org/reno#RenovationMotivation">renovatiemotivatie</a></li>
                <li><a href="#RenovationSuggestion"
                      title="https://w3id.org/reno#RenovationSuggestion">renovatiesuggestie</a></li>
                <li><a href="#SpaceUsage" title="https://w3id.org/reno#SpaceUsage">ruimtegebruik</a></li>
@@ -1331,12 +1355,33 @@
                <li><a href="#South" title="https://w3id.org/reno#South">zuiden</a></li>
                <li><a href="#FillingPool" title="https://w3id.org/reno#FillingPool">zwembad vullen</a></li>
             </ul>
+            <div class="entity" id="AALabel">
+               <h3>A+-label<sup class="type-c" title="klasse">c</sup> <span class="backlink"> terug naar <a
+                        href="#toc">Index</a> of <a href="#classes">Index van klassen</a> </span></h3>
+               <p><strong>IRI:</strong> https://w3id.org/reno#AALabel</p>
+               <div class="comment">
+                  <span class="markdown">Het A+-label geeft energieprestatiecertificaten aan met een energiescore lager
+                     dan 0 kWh/m²jaar.</span>
+               </div>
+               <dl class="description">
+                  <dt>
+                     is een equivalent van
+                  </dt>
+                  <dd>
+                     <a href="#EnergyPerformanceCertificate"
+                        title="https://w3id.org/reno#EnergyPerformanceCertificate">energieprestatiecertificaat</a> <sup
+                        class="type-c" title="klasse">c</sup> <span class="logic">and</span> (<a href="#hasEnergyScore"
+                        title="https://w3id.org/reno#hasEnergyScore">heeft energiescore</a> <sup class="type-dp"
+                        title="data-eigenschap">dp</sup> <span class="logic">some</span> )
+                  </dd>
+               </dl>
+            </div>
             <div class="entity" id="ALabel">
-               <h3>A label<sup class="type-c" title="klasse">c</sup> <span class="backlink"> terug naar <a
+               <h3>A-label<sup class="type-c" title="klasse">c</sup> <span class="backlink"> terug naar <a
                         href="#toc">Index</a> of <a href="#classes">Index van klassen</a> </span></h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#ALabel</p>
                <div class="comment">
-                  <span class="markdown">Het A label geeft energieprestatiecertificaten aan met een energiescore tussen
+                  <span class="markdown">Het A-label geeft energieprestatiecertificaten aan met een energiescore tussen
                      0 en 100 kWh/m²year.</span>
                </div>
                <dl class="description">
@@ -1347,28 +1392,7 @@
                      <a href="#EnergyPerformanceCertificate"
                         title="https://w3id.org/reno#EnergyPerformanceCertificate">energieprestatiecertificaat</a> <sup
                         class="type-c" title="klasse">c</sup> <span class="logic">and</span> (<a href="#hasEnergyScore"
-                        title="https://w3id.org/reno#hasEnergyScore">heeft energie score</a> <sup class="type-dp"
-                        title="data-eigenschap">dp</sup> <span class="logic">some</span> )
-                  </dd>
-               </dl>
-            </div>
-            <div class="entity" id="AALabel">
-               <h3>A+ label<sup class="type-c" title="klasse">c</sup> <span class="backlink"> terug naar <a
-                        href="#toc">Index</a> of <a href="#classes">Index van klassen</a> </span></h3>
-               <p><strong>IRI:</strong> https://w3id.org/reno#AALabel</p>
-               <div class="comment">
-                  <span class="markdown">Het A+ label geeft energieprestatiecertificaten aan met een energiescore lager
-                     dan 100 kWh/m²year.</span>
-               </div>
-               <dl class="description">
-                  <dt>
-                     is een equivalent van
-                  </dt>
-                  <dd>
-                     <a href="#EnergyPerformanceCertificate"
-                        title="https://w3id.org/reno#EnergyPerformanceCertificate">energieprestatiecertificaat</a> <sup
-                        class="type-c" title="klasse">c</sup> <span class="logic">and</span> (<a href="#hasEnergyScore"
-                        title="https://w3id.org/reno#hasEnergyScore">heeft energie score</a> <sup class="type-dp"
+                        title="https://w3id.org/reno#hasEnergyScore">heeft energiescore</a> <sup class="type-dp"
                         title="data-eigenschap">dp</sup> <span class="logic">some</span> )
                   </dd>
                </dl>
@@ -1440,8 +1464,9 @@
                      heeft superklassen
                   </dt>
                   <dd>
-                     <a href="#WindowFrameMaterial" title="https://w3id.org/reno#WindowFrameMaterial">raamkader
-                        materiaal</a> <sup class="type-c" title="klasse">c</sup>
+                     <a href="#WindowFrameMaterial"
+                        title="https://w3id.org/reno#WindowFrameMaterial">raamkadermateriaal</a> <sup class="type-c"
+                        title="klasse">c</sup>
                   </dd>
                </dl>
             </div>
@@ -1450,15 +1475,17 @@
                         href="#toc">Index</a> of <a href="#classes">Index van klassen</a> </span></h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#OtherMotivation</p>
                <div class="comment">
-                  <span class="markdown">Wanneer de eigenaar zijn woning wil renoveren zonder concrete motivatie.</span>
+                  <span class="markdown">Wanneer de eigenaar zijn woning wil renoveren om een andere reden dan de
+                     opgelijste renovatiemotivaties.</span>
                </div>
                <dl class="description">
                   <dt>
                      heeft superklassen
                   </dt>
                   <dd>
-                     <a href="#RenovationMotivation" title="https://w3id.org/reno#RenovationMotivation">renovatie
-                        motivatie</a> <sup class="type-c" title="klasse">c</sup>
+                     <a href="#RenovationMotivation"
+                        title="https://w3id.org/reno#RenovationMotivation">renovatiemotivatie</a> <sup class="type-c"
+                        title="klasse">c</sup>
                   </dd>
                </dl>
             </div>
@@ -1476,13 +1503,13 @@
                   </dt>
                   <dd>
                      <a href="http://bimerr.iot.linkeddata.es/def/material-properties#MaterialLayerSet" target="_blank"
-                        title="http://bimerr.iot.linkeddata.es/def/material-properties#MaterialLayerSet">Material layer
-                        set</a> <sup class="type-c" title="klasse">c</sup> <span class="logic">and</span> (<a
+                        title="http://bimerr.iot.linkeddata.es/def/material-properties#MaterialLayerSet">Material Layer
+                        Set</a> <sup class="type-c" title="klasse">c</sup> <span class="logic">and</span> (<a
                         href="http://bimerr.iot.linkeddata.es/def/material-properties#hasMaterialLayer" target="_blank"
-                        title="http://bimerr.iot.linkeddata.es/def/material-properties#hasMaterialLayer">has material
-                        layer</a> <sup class="type-op" title="objecteigenschap">op</sup> <span class="logic">some</span>
+                        title="http://bimerr.iot.linkeddata.es/def/material-properties#hasMaterialLayer">has Material
+                        Layer</a> <sup class="type-op" title="objecteigenschap">op</sup> <span class="logic">some</span>
                      <a href="http://bimerr.iot.linkeddata.es/def/material-properties#hasMaterial" target="_blank"
-                        title="http://bimerr.iot.linkeddata.es/def/material-properties#hasMaterial">has material</a>
+                        title="http://bimerr.iot.linkeddata.es/def/material-properties#hasMaterial">has Material</a>
                      <sup class="type-op" title="objecteigenschap">op</sup> <span class="logic">some</span> <a
                         href="#containsAsbestos" title="https://w3id.org/reno#containsAsbestos">bevat asbest</a> <sup
                         class="type-dp" title="data-eigenschap">dp</sup> <span class="logic">value</span> true)
@@ -1490,11 +1517,11 @@
                </dl>
             </div>
             <div class="entity" id="BLabel">
-               <h3>B label<sup class="type-c" title="klasse">c</sup> <span class="backlink"> terug naar <a
+               <h3>B-label<sup class="type-c" title="klasse">c</sup> <span class="backlink"> terug naar <a
                         href="#toc">Index</a> of <a href="#classes">Index van klassen</a> </span></h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#BLabel</p>
                <div class="comment">
-                  <span class="markdown">Het B label geeft energieprestatiecertificaten aan met een energiescore tussen
+                  <span class="markdown">Het B-label geeft energieprestatiecertificaten aan met een energiescore tussen
                      100 en 200 kWh/m²year.</span>
                </div>
                <dl class="description">
@@ -1505,7 +1532,7 @@
                      <a href="#EnergyPerformanceCertificate"
                         title="https://w3id.org/reno#EnergyPerformanceCertificate">energieprestatiecertificaat</a> <sup
                         class="type-c" title="klasse">c</sup> <span class="logic">and</span> (<a href="#hasEnergyScore"
-                        title="https://w3id.org/reno#hasEnergyScore">heeft energie score</a> <sup class="type-dp"
+                        title="https://w3id.org/reno#hasEnergyScore">heeft energiescore</a> <sup class="type-dp"
                         title="data-eigenschap">dp</sup> <span class="logic">some</span> )
                   </dd>
                </dl>
@@ -1532,16 +1559,16 @@
                         href="#toc">Index</a> of <a href="#classes">Index van klassen</a> </span></h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#Resident</p>
                <div class="comment">
-                  <span class="markdown">A resident is someone who lives in a building. A person's domicile is often
-                     look at to determine which building is resided bu them.</span>
+                  <span class="markdown">Een bewoner is iemand die in een gebouw woont. Vaak wordt er gekeken naar de
+                     domicilie van een persoon, om te bepalen welk gebouw door hen wordt bewoond.</span>
                </div>
                <dl class="description">
                   <dt>
                      heeft superklassen
                   </dt>
                   <dd>
-                     <a href="http://xmlns.com/foaf/spec/Person" target="_blank"
-                        title="http://xmlns.com/foaf/spec/Person">Person</a> <sup class="type-c" title="klasse">c</sup>
+                     <a href="http://xmlns.com/foaf/0.1/Person" target="_blank"
+                        title="http://xmlns.com/foaf/0.1/Person">Person</a> <sup class="type-c" title="klasse">c</sup>
                   </dd>
                   <dt>
                      is in domein van
@@ -1584,11 +1611,11 @@
                </dl>
             </div>
             <div class="entity" id="CLabel">
-               <h3>C label<sup class="type-c" title="klasse">c</sup> <span class="backlink"> terug naar <a
+               <h3>C-label<sup class="type-c" title="klasse">c</sup> <span class="backlink"> terug naar <a
                         href="#toc">Index</a> of <a href="#classes">Index van klassen</a> </span></h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#CLabel</p>
                <div class="comment">
-                  <span class="markdown">Het C label geeft energieprestatiecertificaten aan met een energiescore tussen
+                  <span class="markdown">Het C-label geeft energieprestatiecertificaten aan met een energiescore tussen
                      200 en 300 kWh/m²year.</span>
                </div>
                <dl class="description">
@@ -1599,7 +1626,7 @@
                      <a href="#EnergyPerformanceCertificate"
                         title="https://w3id.org/reno#EnergyPerformanceCertificate">energieprestatiecertificaat</a> <sup
                         class="type-c" title="klasse">c</sup> <span class="logic">and</span> (<a href="#hasEnergyScore"
-                        title="https://w3id.org/reno#hasEnergyScore">heeft energie score</a> <sup class="type-dp"
+                        title="https://w3id.org/reno#hasEnergyScore">heeft energiescore</a> <sup class="type-dp"
                         title="data-eigenschap">dp</sup> <span class="logic">some</span> )
                   </dd>
                </dl>
@@ -1623,11 +1650,11 @@
                </dl>
             </div>
             <div class="entity" id="DLabel">
-               <h3>D label<sup class="type-c" title="klasse">c</sup> <span class="backlink"> terug naar <a
+               <h3>D-label<sup class="type-c" title="klasse">c</sup> <span class="backlink"> terug naar <a
                         href="#toc">Index</a> of <a href="#classes">Index van klassen</a> </span></h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#DLabel</p>
                <div class="comment">
-                  <span class="markdown">Het D label geeft energieprestatiecertificaten aan met een energiescore tussen
+                  <span class="markdown">Het D-label geeft energieprestatiecertificaten aan met een energiescore tussen
                      300 en 400 kWh/m²year.</span>
                </div>
                <dl class="description">
@@ -1638,7 +1665,7 @@
                      <a href="#EnergyPerformanceCertificate"
                         title="https://w3id.org/reno#EnergyPerformanceCertificate">energieprestatiecertificaat</a> <sup
                         class="type-c" title="klasse">c</sup> <span class="logic">and</span> (<a href="#hasEnergyScore"
-                        title="https://w3id.org/reno#hasEnergyScore">heeft energie score</a> <sup class="type-dp"
+                        title="https://w3id.org/reno#hasEnergyScore">heeft energiescore</a> <sup class="type-dp"
                         title="data-eigenschap">dp</sup> <span class="logic">some</span> )
                   </dd>
                </dl>
@@ -1658,24 +1685,6 @@
                   <dd>
                      <a href="#Persona" title="https://w3id.org/reno#Persona">persona</a> <sup class="type-c"
                         title="klasse">c</sup>
-                  </dd>
-               </dl>
-            </div>
-            <div class="entity" id="ToLowerEnergyCost">
-               <h3>de energiekost te verlagen<sup class="type-c" title="klasse">c</sup> <span class="backlink"> terug
-                     naar <a href="#toc">Index</a> of <a href="#classes">Index van klassen</a> </span></h3>
-               <p><strong>IRI:</strong> https://w3id.org/reno#ToLowerEnergyCost</p>
-               <div class="comment">
-                  <span class="markdown">Wanneer de eigenaar zijn woning wil renoveren om de energiekost van de woning
-                     te verlagen.</span>
-               </div>
-               <dl class="description">
-                  <dt>
-                     heeft superklassen
-                  </dt>
-                  <dd>
-                     <a href="#RenovationMotivation" title="https://w3id.org/reno#RenovationMotivation">renovatie
-                        motivatie</a> <sup class="type-c" title="klasse">c</sup>
                   </dd>
                </dl>
             </div>
@@ -1703,7 +1712,7 @@
                <p><strong>IRI:</strong> https://w3id.org/reno#TripleGlazing</p>
                <div class="comment">
                   <span class="markdown">Driedubbel glas bestaat uit drie glazen ruiten die van elkaar gescheiden zijn
-                     door spaties. Het heeft een betere isolatiewaarde dan dubbele beglazing.</span>
+                     door tussenruimtes. Het heeft een betere isolatiewaarde dan dubbele beglazing.</span>
                </div>
                <dl class="description">
                   <dt>
@@ -1746,17 +1755,18 @@
                      heeft superklassen
                   </dt>
                   <dd>
-                     <a href="#RenovationMotivation" title="https://w3id.org/reno#RenovationMotivation">renovatie
-                        motivatie</a> <sup class="type-c" title="klasse">c</sup>
+                     <a href="#RenovationMotivation"
+                        title="https://w3id.org/reno#RenovationMotivation">renovatiemotivatie</a> <sup class="type-c"
+                        title="klasse">c</sup>
                   </dd>
                </dl>
             </div>
             <div class="entity" id="ELabel">
-               <h3>E label<sup class="type-c" title="klasse">c</sup> <span class="backlink"> terug naar <a
+               <h3>E-label<sup class="type-c" title="klasse">c</sup> <span class="backlink"> terug naar <a
                         href="#toc">Index</a> of <a href="#classes">Index van klassen</a> </span></h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#ELabel</p>
                <div class="comment">
-                  <span class="markdown">Het E label geeft energieprestatiecertificaten aan met een energiescore tussen
+                  <span class="markdown">Het E-label geeft energieprestatiecertificaten aan met een energiescore tussen
                      400 en 500 kWh/m²year.</span>
                </div>
                <dl class="description">
@@ -1767,7 +1777,7 @@
                      <a href="#EnergyPerformanceCertificate"
                         title="https://w3id.org/reno#EnergyPerformanceCertificate">energieprestatiecertificaat</a> <sup
                         class="type-c" title="klasse">c</sup> <span class="logic">and</span> (<a href="#hasEnergyScore"
-                        title="https://w3id.org/reno#hasEnergyScore">heeft energie score</a> <sup class="type-dp"
+                        title="https://w3id.org/reno#hasEnergyScore">heeft energiescore</a> <sup class="type-dp"
                         title="data-eigenschap">dp</sup> <span class="logic">some</span> )
                   </dd>
                </dl>
@@ -1795,7 +1805,7 @@
                         href="#toc">Index</a> of <a href="#classes">Index van klassen</a> </span></h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#PriorState</p>
                <div class="comment">
-                  <span class="markdown">De eerdere toestand duidt alle toestanden dat een gebouwelement had voor een
+                  <span class="markdown">De eerdere toestand duidt alle toestanden die een gebouwelement had voor een
                      renovatie aan.</span>
                </div>
                <dl class="description">
@@ -1804,24 +1814,24 @@
                   </dt>
                   <dd>
                      (<a href="http://bimerr.iot.linkeddata.es/def/material-properties#MaterialLayerSet" target="_blank"
-                        title="http://bimerr.iot.linkeddata.es/def/material-properties#MaterialLayerSet">Material layer
-                        set</a> <sup class="type-c" title="klasse">c</sup> <span class="logic">and</span> (<a
+                        title="http://bimerr.iot.linkeddata.es/def/material-properties#MaterialLayerSet">Material Layer
+                        Set</a> <sup class="type-c" title="klasse">c</sup> <span class="logic">and</span> (<a
                         href="#changedInto" title="https://w3id.org/reno#changedInto">veranderd in</a> <sup
                         class="type-op" title="objecteigenschap">op</sup> <span class="logic">some</span> <a
                         href="http://bimerr.iot.linkeddata.es/def/material-properties#MaterialLayerSet" target="_blank"
-                        title="http://bimerr.iot.linkeddata.es/def/material-properties#MaterialLayerSet">Material layer
-                        set</a> <sup class="type-c" title="klasse">c</sup>)) <span class="logic">or</span> (<a
+                        title="http://bimerr.iot.linkeddata.es/def/material-properties#MaterialLayerSet">Material Layer
+                        Set</a> <sup class="type-c" title="klasse">c</sup>)) <span class="logic">or</span> (<a
                         href="#WindowFrame" title="https://w3id.org/reno#WindowFrame">raamkader</a> <sup class="type-c"
                         title="klasse">c</sup> <span class="logic">and</span> (<a href="#changedInto"
                         title="https://w3id.org/reno#changedInto">veranderd in</a> <sup class="type-op"
                         title="objecteigenschap">op</sup> <span class="logic">some</span> <a href="#WindowFrame"
                         title="https://w3id.org/reno#WindowFrame">raamkader</a> <sup class="type-c"
                         title="klasse">c</sup>)) <span class="logic">or</span> (<a href="#WindowGlazing"
-                        title="https://w3id.org/reno#WindowGlazing">raam beglazing</a> <sup class="type-c"
+                        title="https://w3id.org/reno#WindowGlazing">raambeglazing</a> <sup class="type-c"
                         title="klasse">c</sup> <span class="logic">and</span> (<a href="#changedInto"
                         title="https://w3id.org/reno#changedInto">veranderd in</a> <sup class="type-op"
                         title="objecteigenschap">op</sup> <span class="logic">some</span> <a href="#WindowGlazing"
-                        title="https://w3id.org/reno#WindowGlazing">raam beglazing</a> <sup class="type-c"
+                        title="https://w3id.org/reno#WindowGlazing">raambeglazing</a> <sup class="type-c"
                         title="klasse">c</sup>))
                   </dd>
                </dl>
@@ -1839,8 +1849,8 @@
                      heeft superklassen
                   </dt>
                   <dd>
-                     <a href="http://xmlns.com/foaf/spec/Person" target="_blank"
-                        title="http://xmlns.com/foaf/spec/Person">Person</a> <sup class="type-c" title="klasse">c</sup>
+                     <a href="http://xmlns.com/foaf/0.1/Person" target="_blank"
+                        title="http://xmlns.com/foaf/0.1/Person">Person</a> <sup class="type-c" title="klasse">c</sup>
                   </dd>
                   <dt>
                      is in domein van
@@ -1850,7 +1860,7 @@
                         class="type-dp" title="data-eigenschap">dp</sup>, <a href="#ownerUntil"
                         title="https://w3id.org/reno#ownerUntil">eigenaar tot</a> <sup class="type-dp"
                         title="data-eigenschap">dp</sup>, <a href="#hasDesiredEPCLabel"
-                        title="https://w3id.org/reno#hasDesiredEPCLabel">heeft gewenst EPC label</a> <sup
+                        title="https://w3id.org/reno#hasDesiredEPCLabel">heeft gewenst EPC-label</a> <sup
                         class="type-dp" title="data-eigenschap">dp</sup>, <a href="#hasNuisanceScore"
                         title="https://w3id.org/reno#hasNuisanceScore">heeft overlastscore</a> <sup class="type-dp"
                         title="data-eigenschap">dp</sup>, <a href="#hasRenovationBudget"
@@ -1862,7 +1872,7 @@
                         title="data-eigenschap">dp</sup>, <a href="#inFavourOfPlugAndPlayPV"
                         title="https://w3id.org/reno#inFavourOfPlugAndPlayPV">voor plug-and-play PV</a> <sup
                         class="type-dp" title="data-eigenschap">dp</sup>, <a href="#wantsToExecute"
-                        title="https://w3id.org/reno#wantsToExecute">wilt uitvoeren</a> <sup class="type-op"
+                        title="https://w3id.org/reno#wantsToExecute">wil uitvoeren</a> <sup class="type-op"
                         title="objecteigenschap">op</sup>
                   </dd>
                   <dt>
@@ -1958,12 +1968,113 @@
                   </dd>
                </dl>
             </div>
+            <div class="entity" id="EnergyExpert">
+               <h3>energiedeskundige<sup class="type-c" title="klasse">c</sup> <span class="backlink"> terug naar <a
+                        href="#toc">Index</a> of <a href="#classes">Index van klassen</a> </span></h3>
+               <p><strong>IRI:</strong> https://w3id.org/reno#EnergyExpert</p>
+               <div class="comment">
+                  <span class="markdown">Een energiedeskundige is een persoon die gemachtigd is om een
+                     energieprestatiecertificaat op te stellen.</span>
+               </div>
+               <dl class="description">
+                  <dt>
+                     heeft superklassen
+                  </dt>
+                  <dd>
+                     <a href="http://xmlns.com/foaf/0.1/Person" target="_blank"
+                        title="http://xmlns.com/foaf/0.1/Person">Person</a> <sup class="type-c" title="klasse">c</sup>
+                  </dd>
+                  <dt>
+                     is in bereik van
+                  </dt>
+                  <dd>
+                     <a href="#hasCreator" title="https://w3id.org/reno#hasCreator">heeft maker</a> <sup class="type-op"
+                        title="objecteigenschap">op</sup>
+                  </dd>
+               </dl>
+            </div>
+            <div class="entity" id="ToLowerEnergyCost">
+               <h3>energiekost verlagen<sup class="type-c" title="klasse">c</sup> <span class="backlink"> terug naar <a
+                        href="#toc">Index</a> of <a href="#classes">Index van klassen</a> </span></h3>
+               <p><strong>IRI:</strong> https://w3id.org/reno#ToLowerEnergyCost</p>
+               <div class="comment">
+                  <span class="markdown">Wanneer de eigenaar zijn woning wil renoveren om de energiekost van de woning
+                     te verlagen.</span>
+               </div>
+               <dl class="description">
+                  <dt>
+                     heeft superklassen
+                  </dt>
+                  <dd>
+                     <a href="#RenovationMotivation"
+                        title="https://w3id.org/reno#RenovationMotivation">renovatiemotivatie</a> <sup class="type-c"
+                        title="klasse">c</sup>
+                  </dd>
+               </dl>
+            </div>
+            <div class="entity" id="EnergyPerformanceCertificate">
+               <h3>energieprestatiecertificaat<sup class="type-c" title="klasse">c</sup> <span class="backlink"> terug
+                     naar <a href="#toc">Index</a> of <a href="#classes">Index van klassen</a> </span></h3>
+               <p><strong>IRI:</strong> https://w3id.org/reno#EnergyPerformanceCertificate</p>
+               <div class="comment">
+                  <span class="markdown">Een energieprestatiecertificaat (EPC) is een document dat weergeeft hoe
+                     energiezuinig een gebouw of gebouweenheid is.</span>
+               </div>
+               <dl class="description">
+                  <dt>
+                     heeft superklassen
+                  </dt>
+                  <dd></dd>
+                  <dt>
+                     is in domein van
+                  </dt>
+                  <dd>
+                     <a href="#hasCertificateNumber" title="https://w3id.org/reno#hasCertificateNumber">heeft
+                        certificaatnummer</a> <sup class="type-dp" title="data-eigenschap">dp</sup>, <a
+                        href="#hasCreationDate" title="https://w3id.org/reno#hasCreationDate">heeft creatiedatum</a>
+                     <sup class="type-dp" title="data-eigenschap">dp</sup>, <a href="#hasEnergyScore"
+                        title="https://w3id.org/reno#hasEnergyScore">heeft energiescore</a> <sup class="type-dp"
+                        title="data-eigenschap">dp</sup>, <a href="#hasCreator"
+                        title="https://w3id.org/reno#hasCreator">heeft maker</a> <sup class="type-op"
+                        title="objecteigenschap">op</sup>, <a href="#isValidUntil"
+                        title="https://w3id.org/reno#isValidUntil">is geldig tot</a> <sup class="type-dp"
+                        title="data-eigenschap">dp</sup>
+                  </dd>
+                  <dt>
+                     is in bereik van
+                  </dt>
+                  <dd>
+                     <a href="#hasEnergyPerformanceCertificate"
+                        title="https://w3id.org/reno#hasEnergyPerformanceCertificate">heeft
+                        energieprestatiecertificaat</a> <sup class="type-op" title="objecteigenschap">op</sup>
+                  </dd>
+               </dl>
+            </div>
+            <div class="entity" id="ToLowerEnergyConsumption">
+               <h3>energieverbruik verlagen<sup class="type-c" title="klasse">c</sup> <span class="backlink"> terug naar
+                     <a href="#toc">Index</a> of <a href="#classes">Index van klassen</a> </span></h3>
+               <p><strong>IRI:</strong> https://w3id.org/reno#ToLowerEnergyConsumption</p>
+               <div class="comment">
+                  <span class="markdown">Wanneer de eigenaar zijn woning wil renoveren om het energieverbruik van de
+                     woning te verlagen.</span>
+               </div>
+               <dl class="description">
+                  <dt>
+                     heeft superklassen
+                  </dt>
+                  <dd>
+                     <a href="#RenovationMotivation"
+                        title="https://w3id.org/reno#RenovationMotivation">renovatiemotivatie</a> <sup class="type-c"
+                        title="klasse">c</sup>
+                  </dd>
+               </dl>
+            </div>
             <div class="entity" id="EnergyReductionMotivation">
-               <h3>energie vermindering motivatie<sup class="type-c" title="klasse">c</sup> <span class="backlink">
-                     terug naar <a href="#toc">Index</a> of <a href="#classes">Index van klassen</a> </span></h3>
+               <h3>energieverminderingsmotivatie<sup class="type-c" title="klasse">c</sup> <span class="backlink"> terug
+                     naar <a href="#toc">Index</a> of <a href="#classes">Index van klassen</a> </span></h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#EnergyReductionMotivation</p>
                <div class="comment">
-                  <span class="markdown">The energie vermindering motivatie van een persoon is de motivatie waarom een
+                  <span class="markdown">De energieverminderingsmotivatie van een persoon is de motivatie waarom een
                      persoon zijn energieverbruik wil verlagen.</span>
                </div>
                <dl class="description">
@@ -1987,75 +2098,12 @@
                   </dd>
                </dl>
             </div>
-            <div class="entity" id="EnergyExpert">
-               <h3>energiedeskundige<sup class="type-c" title="klasse">c</sup> <span class="backlink"> terug naar <a
-                        href="#toc">Index</a> of <a href="#classes">Index van klassen</a> </span></h3>
-               <p><strong>IRI:</strong> https://w3id.org/reno#EnergyExpert</p>
-               <div class="comment">
-                  <span class="markdown">Een energiedeskundige is een persoon die gemachtigd is om een
-                     energieprestatiecertificaat op te stellen.</span>
-               </div>
-               <dl class="description">
-                  <dt>
-                     heeft superklassen
-                  </dt>
-                  <dd>
-                     <a href="http://xmlns.com/foaf/spec/Person" target="_blank"
-                        title="http://xmlns.com/foaf/spec/Person">Person</a> <sup class="type-c" title="klasse">c</sup>
-                  </dd>
-                  <dt>
-                     is in bereik van
-                  </dt>
-                  <dd>
-                     <a href="#hasCreator" title="https://w3id.org/reno#hasCreator">heeft maker</a> <sup class="type-op"
-                        title="objecteigenschap">op</sup>
-                  </dd>
-               </dl>
-            </div>
-            <div class="entity" id="EnergyPerformanceCertificate">
-               <h3>energieprestatiecertificaat<sup class="type-c" title="klasse">c</sup> <span class="backlink"> terug
-                     naar <a href="#toc">Index</a> of <a href="#classes">Index van klassen</a> </span></h3>
-               <p><strong>IRI:</strong> https://w3id.org/reno#EnergyPerformanceCertificate</p>
-               <div class="comment">
-                  <span class="markdown">Een energieprestatiecertificaat (EPC) is een document dat weergeeft hoe
-                     energiezuinig een gebouw of gebouweenheid is.</span>
-               </div>
-               <dl class="description">
-                  <dt>
-                     heeft superklassen
-                  </dt>
-                  <dd></dd>
-                  <dt>
-                     is in domein van
-                  </dt>
-                  <dd>
-                     <a href="#hasCertificateNumber" title="https://w3id.org/reno#hasCertificateNumber">heeft
-                        certificaat nummer</a> <sup class="type-dp" title="data-eigenschap">dp</sup>, <a
-                        href="#hasCreationDate" title="https://w3id.org/reno#hasCreationDate">heeft creatie datum</a>
-                     <sup class="type-dp" title="data-eigenschap">dp</sup>, <a href="#hasEnergyScore"
-                        title="https://w3id.org/reno#hasEnergyScore">heeft energie score</a> <sup class="type-dp"
-                        title="data-eigenschap">dp</sup>, <a href="#hasCreator"
-                        title="https://w3id.org/reno#hasCreator">heeft maker</a> <sup class="type-op"
-                        title="objecteigenschap">op</sup>, <a href="#isValidUntil"
-                        title="https://w3id.org/reno#isValidUntil">is geldig tot</a> <sup class="type-dp"
-                        title="data-eigenschap">dp</sup>
-                  </dd>
-                  <dt>
-                     is in bereik van
-                  </dt>
-                  <dd>
-                     <a href="#hasEnergyPerformanceCertificate"
-                        title="https://w3id.org/reno#hasEnergyPerformanceCertificate">heeft
-                        energieprestatiecertificaat</a> <sup class="type-op" title="objecteigenschap">op</sup>
-                  </dd>
-               </dl>
-            </div>
             <div class="entity" id="https://saref.etsi.org/core/EnergyCommodity">
                <h3>Energy Commodity<sup class="type-c" title="klasse">c</sup> <span class="backlink"> terug naar <a
                         href="#toc">Index</a> of <a href="#classes">Index van klassen</a> </span></h3>
                <p><strong>IRI:</strong> https://saref.etsi.org/core/EnergyCommodity</p>
                <div class="comment">
-                  <span class="markdown">The class of energy commodities</span>
+                  <span class="markdown">The class of energy commodities.</span>
                </div>
                <dl class="description">
                   <dt>
@@ -2114,19 +2162,19 @@
                   </dt>
                   <dd>
                      <a href="#EnergyReductionMotivation"
-                        title="https://w3id.org/reno#EnergyReductionMotivation">energie vermindering motivatie</a> <sup
+                        title="https://w3id.org/reno#EnergyReductionMotivation">energieverminderingsmotivatie</a> <sup
                         class="type-c" title="klasse">c</sup>, <a href="#RenovationMotivation"
-                        title="https://w3id.org/reno#RenovationMotivation">renovatie motivatie</a> <sup class="type-c"
+                        title="https://w3id.org/reno#RenovationMotivation">renovatiemotivatie</a> <sup class="type-c"
                         title="klasse">c</sup>
                   </dd>
                </dl>
             </div>
             <div class="entity" id="FLabel">
-               <h3>F label<sup class="type-c" title="klasse">c</sup> <span class="backlink"> terug naar <a
+               <h3>F-label<sup class="type-c" title="klasse">c</sup> <span class="backlink"> terug naar <a
                         href="#toc">Index</a> of <a href="#classes">Index van klassen</a> </span></h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#FLabel</p>
                <div class="comment">
-                  <span class="markdown">Het F label geeft energieprestatiecertificaten aan met een energiescore hoger
+                  <span class="markdown">Het F-label geeft energieprestatiecertificaten aan met een energiescore hoger
                      dan 500 kWh/m²year.</span>
                </div>
                <dl class="description">
@@ -2137,7 +2185,7 @@
                      <a href="#EnergyPerformanceCertificate"
                         title="https://w3id.org/reno#EnergyPerformanceCertificate">energieprestatiecertificaat</a> <sup
                         class="type-c" title="klasse">c</sup> <span class="logic">and</span> (<a href="#hasEnergyScore"
-                        title="https://w3id.org/reno#hasEnergyScore">heeft energie score</a> <sup class="type-dp"
+                        title="https://w3id.org/reno#hasEnergyScore">heeft energiescore</a> <sup class="type-dp"
                         title="data-eigenschap">dp</sup> <span class="logic">some</span> )
                   </dd>
                </dl>
@@ -2156,7 +2204,7 @@
                   </dt>
                   <dd>
                      <a href="#EnergyReductionMotivation"
-                        title="https://w3id.org/reno#EnergyReductionMotivation">energie vermindering motivatie</a> <sup
+                        title="https://w3id.org/reno#EnergyReductionMotivation">energieverminderingsmotivatie</a> <sup
                         class="type-c" title="klasse">c</sup>
                   </dd>
                </dl>
@@ -2198,8 +2246,9 @@
                      heeft superklassen
                   </dt>
                   <dd>
-                     <a href="#RenovationMotivation" title="https://w3id.org/reno#RenovationMotivation">renovatie
-                        motivatie</a> <sup class="type-c" title="klasse">c</sup>
+                     <a href="#RenovationMotivation"
+                        title="https://w3id.org/reno#RenovationMotivation">renovatiemotivatie</a> <sup class="type-c"
+                        title="klasse">c</sup>
                   </dd>
                </dl>
             </div>
@@ -2248,19 +2297,19 @@
                         title="klasse">c</sup> <span class="logic">and</span> ((<a
                         href="http://bimerr.iot.linkeddata.es/def/material-properties#hasMaterialLayerSet"
                         target="_blank"
-                        title="http://bimerr.iot.linkeddata.es/def/material-properties#hasMaterialLayerSet">has material
-                        layer set</a> <sup class="type-op" title="objecteigenschap">op</sup> <span
+                        title="http://bimerr.iot.linkeddata.es/def/material-properties#hasMaterialLayerSet">has Material
+                        Layer Set</a> <sup class="type-op" title="objecteigenschap">op</sup> <span
                         class="logic">min</span> 2 <a
                         href="http://bimerr.iot.linkeddata.es/def/material-properties#MaterialLayerSet" target="_blank"
-                        title="http://bimerr.iot.linkeddata.es/def/material-properties#MaterialLayerSet">Material layer
-                        set</a> <sup class="type-c" title="klasse">c</sup>) <span class="logic">or</span> (<a
+                        title="http://bimerr.iot.linkeddata.es/def/material-properties#MaterialLayerSet">Material Layer
+                        Set</a> <sup class="type-c" title="klasse">c</sup>) <span class="logic">or</span> (<a
                         href="#hasFrame" title="https://w3id.org/reno#hasFrame">heeft kader</a> <sup class="type-op"
                         title="objecteigenschap">op</sup> <span class="logic">min</span> 2 <a href="#WindowFrame"
                         title="https://w3id.org/reno#WindowFrame">raamkader</a> <sup class="type-c"
                         title="klasse">c</sup>) <span class="logic">or</span> (<a href="#hasGlazing"
                         title="https://w3id.org/reno#hasGlazing">heeft beglazing</a> <sup class="type-op"
                         title="objecteigenschap">op</sup> <span class="logic">min</span> 2 <a href="#WindowGlazing"
-                        title="https://w3id.org/reno#WindowGlazing">raam beglazing</a> <sup class="type-c"
+                        title="https://w3id.org/reno#WindowGlazing">raambeglazing</a> <sup class="type-c"
                         title="klasse">c</sup>))
                   </dd>
                </dl>
@@ -2270,7 +2319,7 @@
                         href="#toc">Index</a> of <a href="#classes">Index van klassen</a> </span></h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#AttachedBuilding</p>
                <div class="comment">
-                  <span class="markdown">Een gesloten bebouwing is een gebouw dat aan weerszijde een muur deelt met
+                  <span class="markdown">Een gesloten bebouwing is een gebouw dat aan weerszijden een muur deelt met
                      andere woningen.</span>
                </div>
                <dl class="description">
@@ -2370,24 +2419,6 @@
                   </dd>
                </dl>
             </div>
-            <div class="entity" id="ToLowerEnergyConsumption">
-               <h3>het energieverbruik te verlagen<sup class="type-c" title="klasse">c</sup> <span class="backlink">
-                     terug naar <a href="#toc">Index</a> of <a href="#classes">Index van klassen</a> </span></h3>
-               <p><strong>IRI:</strong> https://w3id.org/reno#ToLowerEnergyConsumption</p>
-               <div class="comment">
-                  <span class="markdown">Wanneer de eigenaar zijn woning wil renoveren om het energieverbruik van de
-                     woning te verlagen.</span>
-               </div>
-               <dl class="description">
-                  <dt>
-                     heeft superklassen
-                  </dt>
-                  <dd>
-                     <a href="#RenovationMotivation" title="https://w3id.org/reno#RenovationMotivation">renovatie
-                        motivatie</a> <sup class="type-c" title="klasse">c</sup>
-                  </dd>
-               </dl>
-            </div>
             <div class="entity" id="Wood">
                <h3>hout<sup class="type-c" title="klasse">c</sup> <span class="backlink"> terug naar <a
                         href="#toc">Index</a> of <a href="#classes">Index van klassen</a> </span></h3>
@@ -2406,7 +2437,7 @@
                         title="klasse">c</sup>, <a href="#https://saref.etsi.org/core/NaturalResourceCommodity"
                         title="https://saref.etsi.org/core/NaturalResourceCommodity">Natural Resource Commodity</a> <sup
                         class="type-c" title="klasse">c</sup>, <a href="#WindowFrameMaterial"
-                        title="https://w3id.org/reno#WindowFrameMaterial">raamkader materiaal</a> <sup class="type-c"
+                        title="https://w3id.org/reno#WindowFrameMaterial">raamkadermateriaal</a> <sup class="type-c"
                         title="klasse">c</sup>
                   </dd>
                </dl>
@@ -2588,9 +2619,8 @@
                         href="#toc">Index</a> of <a href="#classes">Index van klassen</a> </span></h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#Coal</p>
                <div class="comment">
-                  <span class="markdown">Houtskool is een lichtgewicht zwart koolstofresidu dat wordt geproduceerd door
-                     hout (of andere dierlijke en plantaardige materialen) sterk te verhitten in een minimale
-                     hoeveelheid zuurstof om alle water en vluchtige bestanddelen te verwijderen.</span>
+                  <span class="markdown">Steenkool is een brandbaar sedimentair gesteente dat grotendeels uit koolstof
+                     bestaat en gedurende miljoenen jaren uit plantenresten is gevormd.</span>
                </div>
                <dl class="description">
                   <dt>
@@ -2654,8 +2684,9 @@
                      heeft superklassen
                   </dt>
                   <dd>
-                     <a href="#RenovationMotivation" title="https://w3id.org/reno#RenovationMotivation">renovatie
-                        motivatie</a> <sup class="type-c" title="klasse">c</sup>
+                     <a href="#RenovationMotivation"
+                        title="https://w3id.org/reno#RenovationMotivation">renovatiemotivatie</a> <sup class="type-c"
+                        title="klasse">c</sup>
                   </dd>
                </dl>
             </div>
@@ -2710,7 +2741,7 @@
                   </dt>
                   <dd>
                      <a href="#EnergyReductionMotivation"
-                        title="https://w3id.org/reno#EnergyReductionMotivation">energie vermindering motivatie</a> <sup
+                        title="https://w3id.org/reno#EnergyReductionMotivation">energieverminderingsmotivatie</a> <sup
                         class="type-c" title="klasse">c</sup>
                   </dd>
                </dl>
@@ -2747,9 +2778,9 @@
                   </dt>
                   <dd>
                      <a href="#EnergyReductionMotivation"
-                        title="https://w3id.org/reno#EnergyReductionMotivation">energie vermindering motivatie</a> <sup
+                        title="https://w3id.org/reno#EnergyReductionMotivation">energieverminderingsmotivatie</a> <sup
                         class="type-c" title="klasse">c</sup>, <a href="#RenovationMotivation"
-                        title="https://w3id.org/reno#RenovationMotivation">renovatie motivatie</a> <sup class="type-c"
+                        title="https://w3id.org/reno#RenovationMotivation">renovatiemotivatie</a> <sup class="type-c"
                         title="klasse">c</sup>
                   </dd>
                   <dt>
@@ -2766,7 +2797,7 @@
                      naar <a href="#toc">Index</a> of <a href="#classes">Index van klassen</a> </span></h3>
                <p><strong>IRI:</strong> https://saref.etsi.org/core/NaturalResourceCommodity</p>
                <div class="comment">
-                  <span class="markdown">The class of natural resource commodities</span>
+                  <span class="markdown">The class of natural resource commodities.</span>
                </div>
                <dl class="description">
                   <dt>
@@ -2804,14 +2835,23 @@
                   </dt>
                   <dd>
                      <a href="http://bimerr.iot.linkeddata.es/def/material-properties#MaterialLayerSet" target="_blank"
-                        title="http://bimerr.iot.linkeddata.es/def/material-properties#MaterialLayerSet">Material layer
-                        set</a> <sup class="type-c" title="klasse">c</sup> <span class="logic">and</span> (<a
+                        title="http://bimerr.iot.linkeddata.es/def/material-properties#MaterialLayerSet">Material Layer
+                        Set</a> <sup class="type-c" title="klasse">c</sup> <span class="logic">and</span> (<a
                         href="http://bimerr.iot.linkeddata.es/def/material-properties#hasMaterialLayer" target="_blank"
-                        title="http://bimerr.iot.linkeddata.es/def/material-properties#hasMaterialLayer">has material
-                        layer</a> <sup class="type-op" title="objecteigenschap">op</sup> <span class="logic">some</span>
+                        title="http://bimerr.iot.linkeddata.es/def/material-properties#hasMaterialLayer">has Material
+                        Layer</a> <sup class="type-op" title="objecteigenschap">op</sup> <span class="logic">some</span>
                      <a href="http://bimerr.iot.linkeddata.es/def/material-properties#hasMaterial" target="_blank"
-                        title="http://bimerr.iot.linkeddata.es/def/material-properties#hasMaterial">has material</a>
+                        title="http://bimerr.iot.linkeddata.es/def/material-properties#hasMaterial">has Material</a>
                      <sup class="type-op" title="objecteigenschap">op</sup> <span class="logic">some</span> <a
+                        href="#containsAsbestos" title="https://w3id.org/reno#containsAsbestos">bevat asbest</a> <sup
+                        class="type-dp" title="data-eigenschap">dp</sup> <span class="logic">value</span> false) <span
+                        class="logic">and</span> (<a
+                        href="http://bimerr.iot.linkeddata.es/def/material-properties#hasMaterialLayer" target="_blank"
+                        title="http://bimerr.iot.linkeddata.es/def/material-properties#hasMaterialLayer">has Material
+                        Layer</a> <sup class="type-op" title="objecteigenschap">op</sup> <span class="logic">only</span>
+                     <a href="http://bimerr.iot.linkeddata.es/def/material-properties#hasMaterial" target="_blank"
+                        title="http://bimerr.iot.linkeddata.es/def/material-properties#hasMaterial">has Material</a>
+                     <sup class="type-op" title="objecteigenschap">op</sup> <span class="logic">only</span> <a
                         href="#containsAsbestos" title="https://w3id.org/reno#containsAsbestos">bevat asbest</a> <sup
                         class="type-dp" title="data-eigenschap">dp</sup> <span class="logic">value</span> false)
                   </dd>
@@ -2907,7 +2947,7 @@
                         href="#hasAffectedElement" title="https://w3id.org/reno#hasAffectedElement">heeft invloed op
                         element</a> <sup class="type-op" title="objecteigenschap">op</sup>, <a
                         href="#forRenovationIntervention" title="https://w3id.org/reno#forRenovationIntervention">voor
-                        renovatie interventie</a> <sup class="type-op" title="objecteigenschap">op</sup>
+                        renovatie-interventie</a> <sup class="type-op" title="objecteigenschap">op</sup>
                   </dd>
                   <dt>
                      is in bereik van
@@ -3285,13 +3325,14 @@
                      heeft superklassen
                   </dt>
                   <dd>
-                     <a href="#WindowFrameMaterial" title="https://w3id.org/reno#WindowFrameMaterial">raamkader
-                        materiaal</a> <sup class="type-c" title="klasse">c</sup>
+                     <a href="#WindowFrameMaterial"
+                        title="https://w3id.org/reno#WindowFrameMaterial">raamkadermateriaal</a> <sup class="type-c"
+                        title="klasse">c</sup>
                   </dd>
                </dl>
             </div>
             <div class="entity" id="WindowGlazing">
-               <h3>raam beglazing<sup class="type-c" title="klasse">c</sup> <span class="backlink"> terug naar <a
+               <h3>raambeglazing<sup class="type-c" title="klasse">c</sup> <span class="backlink"> terug naar <a
                         href="#toc">Index</a> of <a href="#classes">Index van klassen</a> </span></h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#WindowGlazing</p>
                <div class="comment">
@@ -3365,12 +3406,12 @@
                      is in domein van
                   </dt>
                   <dd>
-                     <a href="#hasFrameThickness" title="https://w3id.org/reno#hasFrameThickness">heeft raamkader
-                        dikte</a> <sup class="type-dp" title="data-eigenschap">dp</sup>, <a href="#hasThermalBreak"
-                        title="https://w3id.org/reno#hasThermalBreak">heeft thermische onderbreking</a> <sup
-                        class="type-dp" title="data-eigenschap">dp</sup>, <a href="#hasFrameMaterial"
-                        title="https://w3id.org/reno#hasFrameMaterial">kader materiaal</a> <sup class="type-op"
-                        title="objecteigenschap">op</sup>
+                     <a href="#hasFrameThickness" title="https://w3id.org/reno#hasFrameThickness">heeft
+                        raamkaderdikte</a> <sup class="type-dp" title="data-eigenschap">dp</sup>, <a
+                        href="#hasThermalBreak" title="https://w3id.org/reno#hasThermalBreak">heeft thermische
+                        onderbreking</a> <sup class="type-dp" title="data-eigenschap">dp</sup>, <a
+                        href="#hasFrameMaterial" title="https://w3id.org/reno#hasFrameMaterial">kadermateriaal</a> <sup
+                        class="type-op" title="objecteigenschap">op</sup>
                   </dd>
                   <dt>
                      is in bereik van
@@ -3382,7 +3423,7 @@
                </dl>
             </div>
             <div class="entity" id="WindowFrameMaterial">
-               <h3>raamkader materiaal<sup class="type-c" title="klasse">c</sup> <span class="backlink"> terug naar <a
+               <h3>raamkadermateriaal<sup class="type-c" title="klasse">c</sup> <span class="backlink"> terug naar <a
                         href="#toc">Index</a> of <a href="#classes">Index van klassen</a> </span></h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#WindowFrameMaterial</p>
                <div class="comment">
@@ -3404,7 +3445,7 @@
                      is in bereik van
                   </dt>
                   <dd>
-                     <a href="#hasFrameMaterial" title="https://w3id.org/reno#hasFrameMaterial">kader materiaal</a> <sup
+                     <a href="#hasFrameMaterial" title="https://w3id.org/reno#hasFrameMaterial">kadermateriaal</a> <sup
                         class="type-op" title="objecteigenschap">op</sup>
                   </dd>
                </dl>
@@ -3434,7 +3475,7 @@
                <p><strong>IRI:</strong> https://w3id.org/reno#Renovation</p>
                <div class="comment">
                   <span class="markdown">Een renovatie duidt het proces van het verbeteren van kapotte, beschadigde of
-                     verouderde structuren aan. Een renovatie bestaat vaak uit meerdere renovatie interventies.</span>
+                     verouderde structuren aan. Een renovatie bestaat vaak uit meerdere renovatie-interventies.</span>
                </div>
                <dl class="description">
                   <dt>
@@ -3447,7 +3488,7 @@
                   <dd>
                      <a href="#hasEndDate" title="https://w3id.org/reno#hasEndDate">heeft einddatum</a> <sup
                         class="type-dp" title="data-eigenschap">dp</sup>, <a href="#hasRenovationIntervention"
-                        title="https://w3id.org/reno#hasRenovationIntervention">heeft renovatie interventie</a> <sup
+                        title="https://w3id.org/reno#hasRenovationIntervention">heeft renovatie-interventie</a> <sup
                         class="type-op" title="objecteigenschap">op</sup>, <a href="#hasRenovationCost"
                         title="https://w3id.org/reno#hasRenovationCost">heeft renovatiekost</a> <sup class="type-dp"
                         title="data-eigenschap">dp</sup>, <a href="#hasStartDate"
@@ -3464,11 +3505,11 @@
                </dl>
             </div>
             <div class="entity" id="RenovationIntervention">
-               <h3>renovatie interventie<sup class="type-c" title="klasse">c</sup> <span class="backlink"> terug naar <a
+               <h3>renovatie-interventie<sup class="type-c" title="klasse">c</sup> <span class="backlink"> terug naar <a
                         href="#toc">Index</a> of <a href="#classes">Index van klassen</a> </span></h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#RenovationIntervention</p>
                <div class="comment">
-                  <span class="markdown">Een renovatie bestaat vaak uit meerdere renovatie interventies. De opsplitsting
+                  <span class="markdown">Een renovatie bestaat vaak uit meerdere renovatie-interventies. De opsplitsting
                      van interventies wordt gezien per bouwelement.</span>
                </div>
                <dl class="description">
@@ -3481,20 +3522,20 @@
                   </dt>
                   <dd>
                      <a href="#hasRenovationIntervention" title="https://w3id.org/reno#hasRenovationIntervention">heeft
-                        renovatie interventie</a> <sup class="type-op" title="objecteigenschap">op</sup>, <a
+                        renovatie-interventie</a> <sup class="type-op" title="objecteigenschap">op</sup>, <a
                         href="#changedDuring" title="https://w3id.org/reno#changedDuring">veranderd tijdens</a> <sup
                         class="type-op" title="objecteigenschap">op</sup>, <a href="#forRenovationIntervention"
-                        title="https://w3id.org/reno#forRenovationIntervention">voor renovatie interventie</a> <sup
+                        title="https://w3id.org/reno#forRenovationIntervention">voor renovatie-interventie</a> <sup
                         class="type-op" title="objecteigenschap">op</sup>
                   </dd>
                </dl>
             </div>
             <div class="entity" id="RenovationMotivation">
-               <h3>renovatie motivatie<sup class="type-c" title="klasse">c</sup> <span class="backlink"> terug naar <a
+               <h3>renovatiemotivatie<sup class="type-c" title="klasse">c</sup> <span class="backlink"> terug naar <a
                         href="#toc">Index</a> of <a href="#classes">Index van klassen</a> </span></h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#RenovationMotivation</p>
                <div class="comment">
-                  <span class="markdown">De renovatie motivatie van een persoon is de motivatie waarom een persoon wil
+                  <span class="markdown">De renovatiemotivatie van een persoon is de motivatie waarom een persoon wil
                      renoveren.</span>
                </div>
                <dl class="description">
@@ -3512,15 +3553,15 @@
                      <a href="#ToImproveEPC" title="https://w3id.org/reno#ToImproveEPC">EPC verbeteren</a> <sup
                         class="type-c" title="klasse">c</sup>, <a href="#OtherMotivation"
                         title="https://w3id.org/reno#OtherMotivation">andere motivatie</a> <sup class="type-c"
-                        title="klasse">c</sup>, <a href="#ToLowerEnergyCost"
-                        title="https://w3id.org/reno#ToLowerEnergyCost">de energiekost te verlagen</a> <sup
-                        class="type-c" title="klasse">c</sup>, <a href="#ToImproveSustainability"
+                        title="klasse">c</sup>, <a href="#ToImproveSustainability"
                         title="https://w3id.org/reno#ToImproveSustainability">duurzaamheid verbeteren</a> <sup
+                        class="type-c" title="klasse">c</sup>, <a href="#ToLowerEnergyCost"
+                        title="https://w3id.org/reno#ToLowerEnergyCost">energiekost verlagen</a> <sup class="type-c"
+                        title="klasse">c</sup>, <a href="#ToLowerEnergyConsumption"
+                        title="https://w3id.org/reno#ToLowerEnergyConsumption">energieverbruik verlagen</a> <sup
                         class="type-c" title="klasse">c</sup>, <a href="#NoMotivation"
                         title="https://w3id.org/reno#NoMotivation">geen motivatie</a> <sup class="type-c"
-                        title="klasse">c</sup>, <a href="#ToLowerEnergyConsumption"
-                        title="https://w3id.org/reno#ToLowerEnergyConsumption">het energieverbruik te verlagen</a> <sup
-                        class="type-c" title="klasse">c</sup>, <a href="#ToIncreaseMarketValue"
+                        title="klasse">c</sup>, <a href="#ToIncreaseMarketValue"
                         title="https://w3id.org/reno#ToIncreaseMarketValue">marktwaarde verhogen</a> <sup class="type-c"
                         title="klasse">c</sup>, <a href="#ToIncreaseThermalComfort"
                         title="https://w3id.org/reno#ToIncreaseThermalComfort">thermisch comfort verhogen</a> <sup
@@ -3751,8 +3792,9 @@
                      heeft superklassen
                   </dt>
                   <dd>
-                     <a href="#WindowFrameMaterial" title="https://w3id.org/reno#WindowFrameMaterial">raamkader
-                        materiaal</a> <sup class="type-c" title="klasse">c</sup>
+                     <a href="#WindowFrameMaterial"
+                        title="https://w3id.org/reno#WindowFrameMaterial">raamkadermateriaal</a> <sup class="type-c"
+                        title="klasse">c</sup>
                   </dd>
                </dl>
             </div>
@@ -3773,9 +3815,9 @@
                      is in domein van
                   </dt>
                   <dd>
-                     <a href="#hasStateDate" title="https://w3id.org/reno#hasStateDate">heeft staat datum</a> <sup
+                     <a href="#hasStateDate" title="https://w3id.org/reno#hasStateDate">heeft staatdatum</a> <sup
                         class="type-dp" title="data-eigenschap">dp</sup>, <a href="#hasStateValue"
-                        title="https://w3id.org/reno#hasStateValue">heeft staat waarde</a> <sup class="type-dp"
+                        title="https://w3id.org/reno#hasStateValue">heeft staatwaarde</a> <sup class="type-dp"
                         title="data-eigenschap">dp</sup>
                   </dd>
                   <dt>
@@ -3836,8 +3878,9 @@
                      heeft superklassen
                   </dt>
                   <dd>
-                     <a href="#RenovationMotivation" title="https://w3id.org/reno#RenovationMotivation">renovatie
-                        motivatie</a> <sup class="type-c" title="klasse">c</sup>
+                     <a href="#RenovationMotivation"
+                        title="https://w3id.org/reno#RenovationMotivation">renovatiemotivatie</a> <sup class="type-c"
+                        title="klasse">c</sup>
                   </dd>
                </dl>
             </div>
@@ -3897,7 +3940,7 @@
                         href="#toc">Index</a> of <a href="#classes">Index van klassen</a> </span></h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#VentilationSystemB</p>
                <div class="comment">
-                  <span class="markdown">Het ventilatiesysteem A werkt op basis van een mechanische luchttoevoer en een
+                  <span class="markdown">Het ventilatiesysteem B werkt op basis van een mechanische luchttoevoer en een
                      natuurlijke luchtafvoer.</span>
                </div>
                <dl class="description">
@@ -3915,7 +3958,7 @@
                         href="#toc">Index</a> of <a href="#classes">Index van klassen</a> </span></h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#VentilationSystemC</p>
                <div class="comment">
-                  <span class="markdown">Het ventilatiesysteem A werkt op basis van een natuurlijke luchttoevoer en een
+                  <span class="markdown">Het ventilatiesysteem C werkt op basis van een natuurlijke luchttoevoer en een
                      mechanische luchtafvoer.</span>
                </div>
                <dl class="description">
@@ -3933,7 +3976,7 @@
                         href="#toc">Index</a> of <a href="#classes">Index van klassen</a> </span></h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#VentilationSystemD</p>
                <div class="comment">
-                  <span class="markdown">Het ventilatiesysteem A werkt op basis van een natuurlijke luchttoevoer en
+                  <span class="markdown">Het ventilatiesysteem D werkt op basis van een mechanische luchttoevoer en
                      luchtafvoer.</span>
                </div>
                <dl class="description">
@@ -4043,7 +4086,7 @@
                         class="type-dp" title="data-eigenschap">dp</sup>, <a href="#hasStartTime"
                         title="https://w3id.org/reno#hasStartTime">heeft starttijd</a> <sup class="type-dp"
                         title="data-eigenschap">dp</sup>, <a href="#hasTemperatureSetPoint"
-                        title="https://w3id.org/reno#hasTemperatureSetPoint">heeft temperatuur instelpunt</a> <sup
+                        title="https://w3id.org/reno#hasTemperatureSetPoint">heeft temperatuurinstelpunt</a> <sup
                         class="type-dp" title="data-eigenschap">dp</sup>
                   </dd>
                   <dt>
@@ -4440,7 +4483,7 @@
                <li><a href="#hasSigned" title="https://w3id.org/reno#hasSigned">heeft ondertekend</a></li>
                <li><a href="#hasRenovation" title="https://w3id.org/reno#hasRenovation">heeft renovatie</a></li>
                <li><a href="#hasRenovationIntervention" title="https://w3id.org/reno#hasRenovationIntervention">heeft
-                     renovatie interventie</a></li>
+                     renovatie-interventie</a></li>
                <li><a href="#hasSpaceUsage" title="https://w3id.org/reno#hasSpaceUsage">heeft ruimtegebruik</a></li>
                <li><a href="#hasState" title="https://w3id.org/reno#hasState">heeft staat</a></li>
                <li><a href="#hasHeatingPeriod" title="https://w3id.org/reno#hasHeatingPeriod">heeft
@@ -4456,17 +4499,17 @@
                <li><a href="#isMotivationOf" title="https://w3id.org/reno#isMotivationOf">is motivatie van</a></li>
                <li><a href="#isSignedBy" title="https://w3id.org/reno#isSignedBy">is ondertekend door</a></li>
                <li><a href="#isRenovationInterventionOf" title="https://w3id.org/reno#isRenovationInterventionOf">is
-                     renovatie interventie van</a></li>
+                     renovatie-interventie van</a></li>
                <li><a href="#isStateOf" title="https://w3id.org/reno#isStateOf">is staat van</a></li>
                <li><a href="#isHeatingPeriodOf" title="https://w3id.org/reno#isHeatingPeriodOf">is verwarmingsperiode
                      van</a></li>
-               <li><a href="#hasFrameMaterial" title="https://w3id.org/reno#hasFrameMaterial">kader materiaal</a></li>
+               <li><a href="#hasFrameMaterial" title="https://w3id.org/reno#hasFrameMaterial">kadermateriaal</a></li>
                <li><a href="#hasOrientation" title="https://w3id.org/reno#hasOrientation">oriëntatie</a></li>
                <li><a href="#changedInto" title="https://w3id.org/reno#changedInto">veranderd in</a></li>
                <li><a href="#changedDuring" title="https://w3id.org/reno#changedDuring">veranderd tijdens</a></li>
                <li><a href="#forRenovationIntervention" title="https://w3id.org/reno#forRenovationIntervention">voor
-                     renovatie interventie</a></li>
-               <li><a href="#wantsToExecute" title="https://w3id.org/reno#wantsToExecute">wilt uitvoeren</a></li>
+                     renovatie-interventie</a></li>
+               <li><a href="#wantsToExecute" title="https://w3id.org/reno#wantsToExecute">wil uitvoeren</a></li>
                <li><a href="#isAffectedBy" title="https://w3id.org/reno#isAffectedBy">wordt beïnvloed door</a></li>
             </ul>
             <div class="entity" id="recommendation">
@@ -4503,8 +4546,8 @@
                         heeft domein
                      </dt>
                      <dd>
-                        <a href="http://xmlns.com/foaf/spec/Person" target="_blank"
-                           title="http://xmlns.com/foaf/spec/Person">Person</a> <sup class="type-c"
+                        <a href="http://xmlns.com/foaf/0.1/Person" target="_blank"
+                           title="http://xmlns.com/foaf/0.1/Person">Person</a> <sup class="type-c"
                            title="klasse">c</sup>
                      </dd>
                      <dt>
@@ -4561,7 +4604,8 @@
                      <a href="#toc">Index</a> of <a href="#objectproperties">Index objecteigenschappen</a> </span></h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#hasAddress</p>
                <div class="comment">
-                  <span class="markdown">De relatie tussen een persoon en het adres waarop ze wonen.</span>
+                  <span class="markdown">De relatie tussen een bewoner of een zone en het bijhorende adres. Een bewoner
+                     krijgt het adres van de zone waarin ze wonen.</span>
                </div>
                <div class="description">
                   <dl>
@@ -4569,8 +4613,9 @@
                         heeft domein
                      </dt>
                      <dd>
-                        <a href="#Resident" title="https://w3id.org/reno#Resident">bewoner</a> <sup class="type-c"
-                           title="klasse">c</sup>
+                        <a href="https://w3id.org/bot#Zone" target="_blank" title="https://w3id.org/bot#Zone">Zone</a>
+                        <sup class="type-c" title="klasse">c</sup> <span class="logic">or</span> <a href="#Resident"
+                           title="https://w3id.org/reno#Resident">bewoner</a> <sup class="type-c" title="klasse">c</sup>
                      </dd>
                      <dt>
                         heeft bereik
@@ -4620,7 +4665,7 @@
                         heeft bereik
                      </dt>
                      <dd>
-                        <a href="#WindowGlazing" title="https://w3id.org/reno#WindowGlazing">raam beglazing</a> <sup
+                        <a href="#WindowGlazing" title="https://w3id.org/reno#WindowGlazing">raambeglazing</a> <sup
                            class="type-c" title="klasse">c</sup>
                      </dd>
                      <dt>
@@ -4648,7 +4693,7 @@
                         heeft domein
                      </dt>
                      <dd>
-                        <a href="#WindowGlazing" title="https://w3id.org/reno#WindowGlazing">raam beglazing</a> <sup
+                        <a href="#WindowGlazing" title="https://w3id.org/reno#WindowGlazing">raambeglazing</a> <sup
                            class="type-c" title="klasse">c</sup>
                      </dd>
                      <dt>
@@ -4668,7 +4713,7 @@
                </h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#hasResident</p>
                <div class="comment">
-                  <span class="markdown">De relatie tussen een persoon en de zone waarin ze wonen. Een zone kan de
+                  <span class="markdown">De relatie tussen een zone en de persoon die erin woont. Een zone kan de
                      bewoners van de subzones aggregeren.</span>
                </div>
                <div class="description">
@@ -4713,7 +4758,7 @@
                </h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#hasOwner</p>
                <div class="comment">
-                  <span class="markdown">De relatie tussen een zone en de persoon die het bezit.</span>
+                  <span class="markdown">De relatie tussen een zone en de persoon die ze bezit.</span>
                </div>
                <div class="description">
                   <dl>
@@ -5030,8 +5075,8 @@
                         heeft domein
                      </dt>
                      <dd>
-                        <a href="http://xmlns.com/foaf/spec/Person" target="_blank"
-                           title="http://xmlns.com/foaf/spec/Person">Person</a> <sup class="type-c"
+                        <a href="http://xmlns.com/foaf/0.1/Person" target="_blank"
+                           title="http://xmlns.com/foaf/0.1/Person">Person</a> <sup class="type-c"
                            title="klasse">c</sup>
                      </dd>
                      <dt>
@@ -5065,8 +5110,8 @@
                         heeft domein
                      </dt>
                      <dd>
-                        <a href="http://xmlns.com/foaf/spec/Person" target="_blank"
-                           title="http://xmlns.com/foaf/spec/Person">Person</a> <sup class="type-c"
+                        <a href="http://xmlns.com/foaf/0.1/Person" target="_blank"
+                           title="http://xmlns.com/foaf/0.1/Person">Person</a> <sup class="type-c"
                            title="klasse">c</sup>
                      </dd>
                      <dt>
@@ -5121,24 +5166,24 @@
                            href="http://bimerr.iot.linkeddata.es/def/material-properties#hasMaterialLayerSet"
                            target="_blank"
                            title="http://bimerr.iot.linkeddata.es/def/material-properties#hasMaterialLayerSet">has
-                           material layer set</a> <sup class="type-op" title="objecteigenschap">op</sup> <span
+                           Material Layer Set</a> <sup class="type-op" title="objecteigenschap">op</sup> <span
                            class="logic">o</span> <a href="#changedDuring"
                            title="https://w3id.org/reno#changedDuring">veranderd tijdens</a> <sup class="type-op"
                            title="objecteigenschap">op</sup> <span class="logic">o</span> <a
                            href="#isRenovationInterventionOf"
-                           title="https://w3id.org/reno#isRenovationInterventionOf">is renovatie interventie van</a>
+                           title="https://w3id.org/reno#isRenovationInterventionOf">is renovatie-interventie van</a>
                         <sup class="type-op" title="objecteigenschap">op</sup>
                      </dd>
                   </dl>
                </div>
             </div>
             <div class="entity" id="hasRenovationIntervention">
-               <h3>heeft renovatie interventie<sup class="type-op" title="objecteigenschap">op</sup> <span
+               <h3>heeft renovatie-interventie<sup class="type-op" title="objecteigenschap">op</sup> <span
                      class="backlink"> terug naar <a href="#toc">Index</a> of <a href="#objectproperties">Index
                         objecteigenschappen</a> </span></h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#hasRenovationIntervention</p>
                <div class="comment">
-                  <span class="markdown">De relatie tussen een renovatie en de bijhorende renovatie interventie.</span>
+                  <span class="markdown">De relatie tussen een renovatie en de bijhorende renovatie-interventie.</span>
                </div>
                <div class="description">
                   <dl>
@@ -5153,15 +5198,16 @@
                         heeft bereik
                      </dt>
                      <dd>
-                        <a href="#RenovationIntervention" title="https://w3id.org/reno#RenovationIntervention">renovatie
-                           interventie</a> <sup class="type-c" title="klasse">c</sup>
+                        <a href="#RenovationIntervention"
+                           title="https://w3id.org/reno#RenovationIntervention">renovatie-interventie</a> <sup
+                           class="type-c" title="klasse">c</sup>
                      </dd>
                      <dt>
                         is invers van
                      </dt>
                      <dd>
                         <a href="#isRenovationInterventionOf"
-                           title="https://w3id.org/reno#isRenovationInterventionOf">is renovatie interventie van</a>
+                           title="https://w3id.org/reno#isRenovationInterventionOf">is renovatie-interventie van</a>
                         <sup class="type-op" title="objecteigenschap">op</sup>
                      </dd>
                   </dl>
@@ -5199,7 +5245,7 @@
                      <a href="#toc">Index</a> of <a href="#objectproperties">Index objecteigenschappen</a> </span></h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#hasState</p>
                <div class="comment">
-                  <span class="markdown">The relatie tussen een element en de staat van dat element.</span>
+                  <span class="markdown">De relatie tussen een element en de staat van dat element.</span>
                </div>
                <div class="description">
                   <dl>
@@ -5267,7 +5313,7 @@
                      <a href="#toc">Index</a> of <a href="#objectproperties">Index objecteigenschappen</a> </span></h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#isAddressOf</p>
                <div class="comment">
-                  <span class="markdown">De relatie tussen een adres en de persoon die er woont.</span>
+                  <span class="markdown">De relatie tussen een adres en de bewoner of zone waartoe het behoort.</span>
                </div>
                <div class="description">
                   <dl>
@@ -5287,7 +5333,7 @@
                </h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#isGlazingOf</p>
                <div class="comment">
-                  <span class="markdown">De relatie tussen een beglazing en het raam waartoe het behoort.</span>
+                  <span class="markdown">De relatie tussen een beglazing en het raam waartoe ze behoort.</span>
                </div>
                <div class="description">
                   <dl>
@@ -5307,7 +5353,7 @@
                </h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#isResidentOf</p>
                <div class="comment">
-                  <span class="markdown">De relatie tussen een zone en de persoon die erin woont.</span>
+                  <span class="markdown">De relatie tussen een persoon en de zone waarin ze wonen.</span>
                </div>
                <div class="description">
                   <dl>
@@ -5347,7 +5393,7 @@
                   </span></h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#isInsulationGradeOf</p>
                <div class="comment">
-                  <span class="markdown">De relatie tussen een isolatiegraad en het bouwelement waartoe het
+                  <span class="markdown">De relatie tussen een isolatiegraad en het bouwelement waartoe hij
                      behoort.</span>
                </div>
                <div class="description">
@@ -5444,12 +5490,12 @@
                </div>
             </div>
             <div class="entity" id="isRenovationInterventionOf">
-               <h3>is renovatie interventie van<sup class="type-op" title="objecteigenschap">op</sup> <span
+               <h3>is renovatie-interventie van<sup class="type-op" title="objecteigenschap">op</sup> <span
                      class="backlink"> terug naar <a href="#toc">Index</a> of <a href="#objectproperties">Index
                         objecteigenschappen</a> </span></h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#isRenovationInterventionOf</p>
                <div class="comment">
-                  <span class="markdown">De relatie tussen een renovatie interventie en de renovatie waar die bij
+                  <span class="markdown">De relatie tussen een renovatie-interventie en de renovatie waar die bij
                      hoort.</span>
                </div>
                <div class="description">
@@ -5459,7 +5505,7 @@
                      </dt>
                      <dd>
                         <a href="#hasRenovationIntervention"
-                           title="https://w3id.org/reno#hasRenovationIntervention">heeft renovatie interventie</a> <sup
+                           title="https://w3id.org/reno#hasRenovationIntervention">heeft renovatie-interventie</a> <sup
                            class="type-op" title="objecteigenschap">op</sup>
                      </dd>
                   </dl>
@@ -5505,12 +5551,12 @@
                </div>
             </div>
             <div class="entity" id="hasFrameMaterial">
-               <h3>kader materiaal<sup class="type-op" title="objecteigenschap">op</sup> <span class="backlink"> terug
+               <h3>kadermateriaal<sup class="type-op" title="objecteigenschap">op</sup> <span class="backlink"> terug
                      naar <a href="#toc">Index</a> of <a href="#objectproperties">Index objecteigenschappen</a> </span>
                </h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#hasFrameMaterial</p>
                <div class="comment">
-                  <span class="markdown">De relatie tussen een raamkader en het materiaal waaruit het vervaardigt
+                  <span class="markdown">De relatie tussen een raamkader en het materiaal waaruit het vervaardigd
                      is.</span>
                </div>
                <div class="description">
@@ -5527,8 +5573,9 @@
                         heeft bereik
                      </dt>
                      <dd>
-                        <a href="#WindowFrameMaterial" title="https://w3id.org/reno#WindowFrameMaterial">raamkader
-                           materiaal</a> <sup class="type-c" title="klasse">c</sup>
+                        <a href="#WindowFrameMaterial"
+                           title="https://w3id.org/reno#WindowFrameMaterial">raamkadermateriaal</a> <sup class="type-c"
+                           title="klasse">c</sup>
                      </dd>
                   </dl>
                </div>
@@ -5576,7 +5623,7 @@
                <p><strong>IRI:</strong> https://w3id.org/reno#changedDuring</p>
                <div class="comment">
                   <span class="markdown">De relatie tussen een bouwcomponent (set materiaallagen, raamkader...) en de
-                     renovatie interventie waarbij het veranderde.</span>
+                     renovatie-interventie waarbij het veranderde.</span>
                </div>
                <div class="description">
                   <p><strong>heeft kenmerken: </strong> functioneel</p>
@@ -5585,19 +5632,20 @@
                         heeft bereik
                      </dt>
                      <dd>
-                        <a href="#RenovationIntervention" title="https://w3id.org/reno#RenovationIntervention">renovatie
-                           interventie</a> <sup class="type-c" title="klasse">c</sup>
+                        <a href="#RenovationIntervention"
+                           title="https://w3id.org/reno#RenovationIntervention">renovatie-interventie</a> <sup
+                           class="type-c" title="klasse">c</sup>
                      </dd>
                   </dl>
                </div>
             </div>
             <div class="entity" id="forRenovationIntervention">
-               <h3>voor renovatie interventie<sup class="type-op" title="objecteigenschap">op</sup> <span
+               <h3>voor renovatie-interventie<sup class="type-op" title="objecteigenschap">op</sup> <span
                      class="backlink"> terug naar <a href="#toc">Index</a> of <a href="#objectproperties">Index
                         objecteigenschappen</a> </span></h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#forRenovationIntervention</p>
                <div class="comment">
-                  <span class="markdown">Linkt een offerte aan de renovatie interventie waarop de offerte betrekking
+                  <span class="markdown">Linkt een offerte aan de renovatie-interventie waarop de offerte betrekking
                      heeft.</span>
                </div>
                <div class="description">
@@ -5613,14 +5661,15 @@
                         heeft bereik
                      </dt>
                      <dd>
-                        <a href="#RenovationIntervention" title="https://w3id.org/reno#RenovationIntervention">renovatie
-                           interventie</a> <sup class="type-c" title="klasse">c</sup>
+                        <a href="#RenovationIntervention"
+                           title="https://w3id.org/reno#RenovationIntervention">renovatie-interventie</a> <sup
+                           class="type-c" title="klasse">c</sup>
                      </dd>
                   </dl>
                </div>
             </div>
             <div class="entity" id="wantsToExecute">
-               <h3>wilt uitvoeren<sup class="type-op" title="objecteigenschap">op</sup> <span class="backlink"> terug
+               <h3>wil uitvoeren<sup class="type-op" title="objecteigenschap">op</sup> <span class="backlink"> terug
                      naar <a href="#toc">Index</a> of <a href="#objectproperties">Index objecteigenschappen</a> </span>
                </h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#wantsToExecute</p>
@@ -5676,29 +5725,32 @@
                <li><a href="#presenceOfHeatGrid" title="https://w3id.org/reno#presenceOfHeatGrid">aanwezigheid van
                      warmtenet</a></li>
                <li><a href="#containsAsbestos" title="https://w3id.org/reno#containsAsbestos">bevat asbest</a></li>
-               <li><a href="#residentSince" title="https://w3id.org/reno#residentSince">bewoner sinds</a></li>
+               <li><a href="#residentSince" title="https://w3id.org/reno#residentSince"> <span>bewoner sinds</span> </a>
+               </li>
                <li><a href="#residentUntil" title="https://w3id.org/reno#residentUntil">bewoner tot</a></li>
-               <li><a href="#ownerSince" title="https://w3id.org/reno#ownerSince">eigenaar sinds</a></li>
+               <li><a href="#ownerSince" title="https://w3id.org/reno#ownerSince"> <span>eigenaar sinds</span> </a></li>
                <li><a href="#ownerUntil" title="https://w3id.org/reno#ownerUntil">eigenaar tot</a></li>
                <li><a href="#hadNegativeExperiencesWithPastRenovations"
                      title="https://w3id.org/reno#hadNegativeExperiencesWithPastRenovations">had negatieve ervaringen
                      met eerdere renovaties</a></li>
-               <li><a href="#hasGlazingPercentage" title="https://w3id.org/reno#hasGlazingPercentage"> <span>has Glazing
-                        Percentage</span> </a></li>
                <li><a href="#hasAmountOfStories" title="https://w3id.org/reno#hasAmountOfStories">heeft aantal
                      verdiepingen</a></li>
+               <li><a href="#hasGlazingPercentage" title="https://w3id.org/reno#hasGlazingPercentage">heeft
+                     beglazingspercentage</a></li>
                <li><a href="#hasProtection" title="https://w3id.org/reno#hasProtection">heeft bescherming</a></li>
                <li><a href="#hasWidth" title="https://w3id.org/reno#hasWidth">heeft breedte</a></li>
-               <li><a href="#hasCertificateNumber" title="https://w3id.org/reno#hasCertificateNumber">heeft certificaat
-                     nummer</a></li>
+               <li><a href="#hasCertificateNumber" title="https://w3id.org/reno#hasCertificateNumber"> <span>heeft
+                        certificaatnummer</span> </a></li>
                <li><a href="#hasConstructionYear" title="https://w3id.org/reno#hasConstructionYear">heeft
                      constructiejaar</a></li>
-               <li><a href="#hasCreationDate" title="https://w3id.org/reno#hasCreationDate">heeft creatie datum</a></li>
-               <li><a href="#hasEndDate" title="https://w3id.org/reno#hasEndDate">heeft einddatum</a></li>
+               <li><a href="#hasCreationDate" title="https://w3id.org/reno#hasCreationDate"> <span>heeft
+                        creatiedatum</span> </a></li>
+               <li><a href="#hasEndDate" title="https://w3id.org/reno#hasEndDate"> <span>heeft einddatum</span> </a>
+               </li>
                <li><a href="#hasEndTime" title="https://w3id.org/reno#hasEndTime">heeft eindtijd</a></li>
-               <li><a href="#hasEnergyScore" title="https://w3id.org/reno#hasEnergyScore">heeft energie score</a></li>
-               <li><a href="#hasDesiredEPCLabel" title="https://w3id.org/reno#hasDesiredEPCLabel">heeft gewenst EPC
-                     label</a></li>
+               <li><a href="#hasEnergyScore" title="https://w3id.org/reno#hasEnergyScore">heeft energiescore</a></li>
+               <li><a href="#hasDesiredEPCLabel" title="https://w3id.org/reno#hasDesiredEPCLabel"> <span>heeft gewenst
+                        EPC-label</span> </a></li>
                <li><a href="#hasFootprintArea" title="https://w3id.org/reno#hasFootprintArea">heeft grondoppervlakte</a>
                </li>
                <li><a href="#hasSignatureDate" title="https://w3id.org/reno#hasSignatureDate">heeft
@@ -5708,13 +5760,14 @@
                <li><a href="#hasHeatIssue" title="https://w3id.org/reno#hasHeatIssue">heeft hitteprobleem</a></li>
                <li><a href="#hasHighConsumption" title="https://w3id.org/reno#hasHighConsumption">heeft hoog
                      verbruik</a></li>
-               <li><a href="#hasHouseNumber" title="https://w3id.org/reno#hasHouseNumber">heeft huisnummer</a></li>
+               <li><a href="#hasHouseNumber" title="https://w3id.org/reno#hasHouseNumber"> <span>heeft huisnummer</span>
+                  </a></li>
                <li><a href="#hasYearlyConsumption" title="https://w3id.org/reno#hasYearlyConsumption">heeft jaarlijks
                      verbruik</a></li>
+               <li><a href="#hasYearlyCost" title="https://w3id.org/reno#hasYearlyCost">heeft jaarlijkse kost</a></li>
                <li><a href="#hasYearlyProduction" title="https://w3id.org/reno#hasYearlyProduction">heeft jaarlijkse
                      productie</a></li>
-               <li><a href="#hasYearlyCost" title="https://w3id.org/reno#hasYearlyCost">heeft jaarlijkste kost</a></li>
-               <li><a href="#hasCountry" title="https://w3id.org/reno#hasCountry">heeft land</a></li>
+               <li><a href="#hasCountry" title="https://w3id.org/reno#hasCountry"> <span>heeft land</span> </a></li>
                <li><a href="#hasNetFloorArea" title="https://w3id.org/reno#hasNetFloorArea">heeft netto
                      vloeroppervlakte</a></li>
                <li><a href="#hasRoofUnderlayment" title="https://w3id.org/reno#hasRoofUnderlayment">heeft onderdak</a>
@@ -5722,11 +5775,12 @@
                <li><a href="#hasSurfaceArea" title="https://w3id.org/reno#hasSurfaceArea">heeft oppervlakte</a></li>
                <li><a href="#hasNuisanceScore" title="https://w3id.org/reno#hasNuisanceScore">heeft overlastscore</a>
                </li>
-               <li><a href="#hasPostalCode" title="https://w3id.org/reno#hasPostalCode">heeft postcode</a></li>
+               <li><a href="#hasPostalCode" title="https://w3id.org/reno#hasPostalCode"> <span>heeft postcode</span>
+                  </a></li>
                <li><a href="#hasPotentialForPV" title="https://w3id.org/reno#hasPotentialForPV">heeft potentieel voor
                      PV</a></li>
-               <li><a href="#hasFrameThickness" title="https://w3id.org/reno#hasFrameThickness">heeft raamkader
-                     dikte</a></li>
+               <li><a href="#hasFrameThickness" title="https://w3id.org/reno#hasFrameThickness">heeft raamkaderdikte</a>
+               </li>
                <li><a href="#hasReasonToChangeEmissionSystem"
                      title="https://w3id.org/reno#hasReasonToChangeEmissionSystem">heeft redenen om afgiftesysteem te
                      wijzigen</a></li>
@@ -5736,14 +5790,16 @@
                </li>
                <li><a href="#hasRoomsWithHeatIssue" title="https://w3id.org/reno#hasRoomsWithHeatIssue">heeft ruimtes
                      met hitteprobleem</a></li>
-               <li><a href="#hasStateDate" title="https://w3id.org/reno#hasStateDate">heeft staat datum</a></li>
-               <li><a href="#hasStateValue" title="https://w3id.org/reno#hasStateValue">heeft staat waarde</a></li>
-               <li><a href="#hasCity" title="https://w3id.org/reno#hasCity">heeft stad</a></li>
-               <li><a href="#hasStartDate" title="https://w3id.org/reno#hasStartDate">heeft startdatum</a></li>
+               <li><a href="#hasStateDate" title="https://w3id.org/reno#hasStateDate"> <span>heeft staatdatum</span>
+                  </a></li>
+               <li><a href="#hasStateValue" title="https://w3id.org/reno#hasStateValue">heeft staatwaarde</a></li>
+               <li><a href="#hasCity" title="https://w3id.org/reno#hasCity"> <span>heeft stad</span> </a></li>
+               <li><a href="#hasStartDate" title="https://w3id.org/reno#hasStartDate"> <span>heeft startdatum</span>
+                  </a></li>
                <li><a href="#hasStartTime" title="https://w3id.org/reno#hasStartTime">heeft starttijd</a></li>
-               <li><a href="#hasStreet" title="https://w3id.org/reno#hasStreet">heeft straat</a></li>
+               <li><a href="#hasStreet" title="https://w3id.org/reno#hasStreet"> <span>heeft straat</span> </a></li>
                <li><a href="#hasTemperatureSetPoint" title="https://w3id.org/reno#hasTemperatureSetPoint">heeft
-                     temperatuur instelpunt</a></li>
+                     temperatuurinstelpunt</a></li>
                <li><a href="#hasThermalBreak" title="https://w3id.org/reno#hasThermalBreak">heeft thermische
                      onderbreking</a></li>
                <li><a href="#hasUValue" title="https://w3id.org/reno#hasUValue">heeft U-waarde</a></li>
@@ -5751,7 +5807,8 @@
                <li><a href="#isAfraidRenovationCausesDistraction"
                      title="https://w3id.org/reno#isAfraidRenovationCausesDistraction">is bang dat renovatie afleiding
                      veroorzaakt</a></li>
-               <li><a href="#isValidUntil" title="https://w3id.org/reno#isValidUntil">is geldig tot</a></li>
+               <li><a href="#isValidUntil" title="https://w3id.org/reno#isValidUntil"> <span>is geldig tot</span> </a>
+               </li>
                <li><a href="#isUnsureAboutSavingsOfRenovation"
                      title="https://w3id.org/reno#isUnsureAboutSavingsOfRenovation">is onzeker over besparingen van
                      renovatie</a></li>
@@ -5763,7 +5820,7 @@
                      geothermisch captatienet</a></li>
                <li><a href="#potentialForVerticalGeothermalDrilling"
                      title="https://w3id.org/reno#potentialForVerticalGeothermalDrilling">potentieel voor verticale
-                     geothermisch boring</a></li>
+                     geothermische boring</a></li>
                <li><a href="#satisfiedWithRevenuePV" title="https://w3id.org/reno#satisfiedWithRevenuePV">tevreden met
                      opbrengst PV</a></li>
                <li><a href="#inFavourOfPlugAndPlayPV" title="https://w3id.org/reno#inFavourOfPlugAndPlayPV">voor
@@ -5832,9 +5889,6 @@
                <h3>bewoner sinds<sup class="type-dp" title="data-eigenschap">dp</sup> <span class="backlink"> terug naar
                      <a href="#toc">Index</a> of <a href="#dataproperties">Index data-eigenschappen</a> </span></h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#residentSince</p>
-               <div class="comment">
-                  <span class="markdown">Linkt een persoon aan het jaar waarin ze het gebouw zijn gaan bewonen.</span>
-               </div>
                <div class="description">
                   <dl>
                      <dt>
@@ -5885,9 +5939,6 @@
                      naar <a href="#toc">Index</a> of <a href="#dataproperties">Index data-eigenschappen</a> </span>
                </h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#ownerSince</p>
-               <div class="comment">
-                  <span class="markdown">Linkt een persoon aan het jaar waarin ze eigenaar van het gebouw werden.</span>
-               </div>
                <div class="description">
                   <dl>
                      <dt>
@@ -5941,7 +5992,7 @@
                <p><strong>IRI:</strong> https://w3id.org/reno#hadNegativeExperiencesWithPastRenovations</p>
                <div class="comment">
                   <span class="markdown">Duidt aan of een persoon negatieve ervaringen had met eerdere renovaties
-                     gebaseeerd op de Likert schaal.</span>
+                     gebaseerd op de Likertschaal.</span>
                </div>
                <div class="description">
                   <dl>
@@ -5949,8 +6000,8 @@
                         heeft domein
                      </dt>
                      <dd>
-                        <a href="http://xmlns.com/foaf/spec/Person" target="_blank"
-                           title="http://xmlns.com/foaf/spec/Person">Person</a> <sup class="type-c"
+                        <a href="http://xmlns.com/foaf/0.1/Person" target="_blank"
+                           title="http://xmlns.com/foaf/0.1/Person">Person</a> <sup class="type-c"
                            title="klasse">c</sup>
                      </dd>
                      <dt>
@@ -5959,30 +6010,6 @@
                      <dd>
                         <a href="http://www.w3.org/2001/XMLSchema#integer" target="_blank"
                            title="http://www.w3.org/2001/XMLSchema#integer">integer</a>
-                     </dd>
-                  </dl>
-               </div>
-            </div>
-            <div class="entity" id="hasGlazingPercentage">
-               <h3>has Glazing Percentage<sup class="type-dp" title="data-eigenschap">dp</sup> <span class="backlink">
-                     terug naar <a href="#toc">Index</a> of <a href="#dataproperties">Index data-eigenschappen</a>
-                  </span></h3>
-               <p><strong>IRI:</strong> https://w3id.org/reno#hasGlazingPercentage</p>
-               <div class="description">
-                  <dl>
-                     <dt>
-                        heeft domein
-                     </dt>
-                     <dd>
-                        <a href="https://w3id.org/bot#Building" target="_blank"
-                           title="https://w3id.org/bot#Building">Gebouw</a> <sup class="type-c" title="klasse">c</sup>
-                     </dd>
-                     <dt>
-                        heeft bereik
-                     </dt>
-                     <dd>
-                        <a href="http://www.w3.org/2001/XMLSchema#decimal" target="_blank"
-                           title="http://www.w3.org/2001/XMLSchema#decimal">decimal</a>
                      </dd>
                   </dl>
                </div>
@@ -6014,6 +6041,33 @@
                   </dl>
                </div>
             </div>
+            <div class="entity" id="hasGlazingPercentage">
+               <h3>heeft beglazingspercentage<sup class="type-dp" title="data-eigenschap">dp</sup> <span
+                     class="backlink"> terug naar <a href="#toc">Index</a> of <a href="#dataproperties">Index
+                        data-eigenschappen</a> </span></h3>
+               <p><strong>IRI:</strong> https://w3id.org/reno#hasGlazingPercentage</p>
+               <div class="comment">
+                  <span class="markdown">Linkt een gebouw aan zijn beglazingspercentage.</span>
+               </div>
+               <div class="description">
+                  <dl>
+                     <dt>
+                        heeft domein
+                     </dt>
+                     <dd>
+                        <a href="https://w3id.org/bot#Building" target="_blank"
+                           title="https://w3id.org/bot#Building">Gebouw</a> <sup class="type-c" title="klasse">c</sup>
+                     </dd>
+                     <dt>
+                        heeft bereik
+                     </dt>
+                     <dd>
+                        <a href="http://www.w3.org/2001/XMLSchema#decimal" target="_blank"
+                           title="http://www.w3.org/2001/XMLSchema#decimal">decimal</a>
+                     </dd>
+                  </dl>
+               </div>
+            </div>
             <div class="entity" id="hasProtection">
                <h3>heeft bescherming<sup class="type-dp" title="data-eigenschap">dp</sup> <span class="backlink"> terug
                      naar <a href="#toc">Index</a> of <a href="#dataproperties">Index data-eigenschappen</a> </span>
@@ -6026,13 +6080,6 @@
                <div class="description">
                   <p><strong>heeft kenmerken: </strong> functioneel</p>
                   <dl>
-                     <dt>
-                        heeft subeigenschappen
-                     </dt>
-                     <dd>
-                        <a href="#hasHistoricalProtection" title="https://w3id.org/reno#hasHistoricalProtection">heeft
-                           historische bescherming</a> <sup class="type-dp" title="data-eigenschap">dp</sup>
-                     </dd>
                      <dt>
                         heeft domein
                      </dt>
@@ -6079,14 +6126,10 @@
                </div>
             </div>
             <div class="entity" id="hasCertificateNumber">
-               <h3>heeft certificaat nummer<sup class="type-dp" title="data-eigenschap">dp</sup> <span class="backlink">
+               <h3>heeft certificaatnummer<sup class="type-dp" title="data-eigenschap">dp</sup> <span class="backlink">
                      terug naar <a href="#toc">Index</a> of <a href="#dataproperties">Index data-eigenschappen</a>
                   </span></h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#hasCertificateNumber</p>
-               <div class="comment">
-                  <span class="markdown">Linkt het energieprestatiecertificaat aan het bijhorende certificaat
-                     nummer.</span>
-               </div>
                <div class="description">
                   <p><strong>heeft kenmerken: </strong> functioneel</p>
                   <dl>
@@ -6137,14 +6180,10 @@
                </div>
             </div>
             <div class="entity" id="hasCreationDate">
-               <h3>heeft creatie datum<sup class="type-dp" title="data-eigenschap">dp</sup> <span class="backlink">
-                     terug naar <a href="#toc">Index</a> of <a href="#dataproperties">Index data-eigenschappen</a>
-                  </span></h3>
+               <h3>heeft creatiedatum<sup class="type-dp" title="data-eigenschap">dp</sup> <span class="backlink"> terug
+                     naar <a href="#toc">Index</a> of <a href="#dataproperties">Index data-eigenschappen</a> </span>
+               </h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#hasCreationDate</p>
-               <div class="comment">
-                  <span class="markdown">Linkt het energieprestatiecertificaat aan de dag waarop het opgesteld
-                     is.</span>
-               </div>
                <div class="description">
                   <p><strong>heeft kenmerken: </strong> functioneel</p>
                   <dl>
@@ -6171,9 +6210,6 @@
                      naar <a href="#toc">Index</a> of <a href="#dataproperties">Index data-eigenschappen</a> </span>
                </h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#hasEndDate</p>
-               <div class="comment">
-                  <span class="markdown">Linkt een renovatie aan zijn einddatum.</span>
-               </div>
                <div class="description">
                   <p><strong>heeft kenmerken: </strong> functioneel</p>
                   <dl>
@@ -6223,12 +6259,12 @@
                </div>
             </div>
             <div class="entity" id="hasEnergyScore">
-               <h3>heeft energie score<sup class="type-dp" title="data-eigenschap">dp</sup> <span class="backlink">
-                     terug naar <a href="#toc">Index</a> of <a href="#dataproperties">Index data-eigenschappen</a>
-                  </span></h3>
+               <h3>heeft energiescore<sup class="type-dp" title="data-eigenschap">dp</sup> <span class="backlink"> terug
+                     naar <a href="#toc">Index</a> of <a href="#dataproperties">Index data-eigenschappen</a> </span>
+               </h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#hasEnergyScore</p>
                <div class="comment">
-                  <span class="markdown">Linkt het energieprestatiecertificaat aan de bijhorende score</span>
+                  <span class="markdown">Linkt het energieprestatiecertificaat aan de bijhorende score.</span>
                </div>
                <div class="description">
                   <p><strong>heeft kenmerken: </strong> functioneel</p>
@@ -6252,13 +6288,10 @@
                </div>
             </div>
             <div class="entity" id="hasDesiredEPCLabel">
-               <h3>heeft gewenst EPC label<sup class="type-dp" title="data-eigenschap">dp</sup> <span class="backlink">
+               <h3>heeft gewenst EPC-label<sup class="type-dp" title="data-eigenschap">dp</sup> <span class="backlink">
                      terug naar <a href="#toc">Index</a> of <a href="#dataproperties">Index data-eigenschappen</a>
                   </span></h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#hasDesiredEPCLabel</p>
-               <div class="comment">
-                  <span class="markdown">Linkt een persoon aan het EPC label dat ze wensen voor hun eigendom.</span>
-               </div>
                <div class="description">
                   <dl>
                      <dt>
@@ -6345,13 +6378,6 @@
                   <p><strong>heeft kenmerken: </strong> functioneel</p>
                   <dl>
                      <dt>
-                        heeft supereigenschappen
-                     </dt>
-                     <dd>
-                        <a href="#hasProtection" title="https://w3id.org/reno#hasProtection">heeft bescherming</a> <sup
-                           class="type-dp" title="data-eigenschap">dp</sup>
-                     </dd>
-                     <dt>
                         heeft domein
                      </dt>
                      <dd>
@@ -6429,9 +6455,6 @@
                      naar <a href="#toc">Index</a> of <a href="#dataproperties">Index data-eigenschappen</a> </span>
                </h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#hasHouseNumber</p>
-               <div class="comment">
-                  <span class="markdown">Linkt een adres aan de bijhorende huisnummer.</span>
-               </div>
                <div class="description">
                   <p><strong>heeft kenmerken: </strong> functioneel</p>
                   <dl>
@@ -6480,36 +6503,8 @@
                   </dl>
                </div>
             </div>
-            <div class="entity" id="hasYearlyProduction">
-               <h3>heeft jaarlijkse productie<sup class="type-dp" title="data-eigenschap">dp</sup> <span
-                     class="backlink"> terug naar <a href="#toc">Index</a> of <a href="#dataproperties">Index
-                        data-eigenschappen</a> </span></h3>
-               <p><strong>IRI:</strong> https://w3id.org/reno#hasYearlyProduction</p>
-               <div class="comment">
-                  <span class="markdown">Linkt een zonne apparaat aan zijn jaarlijkse productie.</span>
-               </div>
-               <div class="description">
-                  <dl>
-                     <dt>
-                        heeft domein
-                     </dt>
-                     <dd>
-                        <a href="https://saref.etsi.org/saref4bldg/SolarDevice" target="_blank"
-                           title="https://saref.etsi.org/saref4bldg/SolarDevice">Solar device</a> <sup class="type-c"
-                           title="klasse">c</sup>
-                     </dd>
-                     <dt>
-                        heeft bereik
-                     </dt>
-                     <dd>
-                        <a href="http://www.w3.org/2001/XMLSchema#decimal" target="_blank"
-                           title="http://www.w3.org/2001/XMLSchema#decimal">decimal</a>
-                     </dd>
-                  </dl>
-               </div>
-            </div>
             <div class="entity" id="hasYearlyCost">
-               <h3>heeft jaarlijkste kost<sup class="type-dp" title="data-eigenschap">dp</sup> <span class="backlink">
+               <h3>heeft jaarlijkse kost<sup class="type-dp" title="data-eigenschap">dp</sup> <span class="backlink">
                      terug naar <a href="#toc">Index</a> of <a href="#dataproperties">Index data-eigenschappen</a>
                   </span></h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#hasYearlyCost</p>
@@ -6536,13 +6531,38 @@
                   </dl>
                </div>
             </div>
+            <div class="entity" id="hasYearlyProduction">
+               <h3>heeft jaarlijkse productie<sup class="type-dp" title="data-eigenschap">dp</sup> <span
+                     class="backlink"> terug naar <a href="#toc">Index</a> of <a href="#dataproperties">Index
+                        data-eigenschappen</a> </span></h3>
+               <p><strong>IRI:</strong> https://w3id.org/reno#hasYearlyProduction</p>
+               <div class="comment">
+                  <span class="markdown">Linkt een zonneapparaat aan zijn jaarlijkse productie.</span>
+               </div>
+               <div class="description">
+                  <dl>
+                     <dt>
+                        heeft domein
+                     </dt>
+                     <dd>
+                        <a href="https://saref.etsi.org/saref4bldg/SolarDevice" target="_blank"
+                           title="https://saref.etsi.org/saref4bldg/SolarDevice">Solar device</a> <sup class="type-c"
+                           title="klasse">c</sup>
+                     </dd>
+                     <dt>
+                        heeft bereik
+                     </dt>
+                     <dd>
+                        <a href="http://www.w3.org/2001/XMLSchema#decimal" target="_blank"
+                           title="http://www.w3.org/2001/XMLSchema#decimal">decimal</a>
+                     </dd>
+                  </dl>
+               </div>
+            </div>
             <div class="entity" id="hasCountry">
                <h3>heeft land<sup class="type-dp" title="data-eigenschap">dp</sup> <span class="backlink"> terug naar <a
                         href="#toc">Index</a> of <a href="#dataproperties">Index data-eigenschappen</a> </span></h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#hasCountry</p>
-               <div class="comment">
-                  <span class="markdown">Linkt een adres aan de bijhorende land.</span>
-               </div>
                <div class="description">
                   <p><strong>heeft kenmerken: </strong> functioneel</p>
                   <dl>
@@ -6606,8 +6626,8 @@
                      </dt>
                      <dd>
                         <a href="https://pi.pauwel.be/voc/buildingelement#Roof-GABLE_ROOF" target="_blank"
-                           title="https://pi.pauwel.be/voc/buildingelement#Roof-GABLE_ROOF">Gable Roof</a> <sup
-                           class="type-c" title="klasse">c</sup>
+                           title="https://pi.pauwel.be/voc/buildingelement#Roof-GABLE_ROOF">gavl</a> <sup class="type-c"
+                           title="klasse">c</sup>
                      </dd>
                      <dt>
                         heeft bereik
@@ -6680,9 +6700,6 @@
                      naar <a href="#toc">Index</a> of <a href="#dataproperties">Index data-eigenschappen</a> </span>
                </h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#hasPostalCode</p>
-               <div class="comment">
-                  <span class="markdown">Linkt een adres aan de bijhorende postcode.</span>
-               </div>
                <div class="description">
                   <p><strong>heeft kenmerken: </strong> functioneel</p>
                   <dl>
@@ -6732,7 +6749,7 @@
                </div>
             </div>
             <div class="entity" id="hasFrameThickness">
-               <h3>heeft raamkader dikte<sup class="type-dp" title="data-eigenschap">dp</sup> <span class="backlink">
+               <h3>heeft raamkaderdikte<sup class="type-dp" title="data-eigenschap">dp</sup> <span class="backlink">
                      terug naar <a href="#toc">Index</a> of <a href="#dataproperties">Index data-eigenschappen</a>
                   </span></h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#hasFrameThickness</p>
@@ -6871,13 +6888,10 @@
                </div>
             </div>
             <div class="entity" id="hasStateDate">
-               <h3>heeft staat datum<sup class="type-dp" title="data-eigenschap">dp</sup> <span class="backlink"> terug
+               <h3>heeft staatdatum<sup class="type-dp" title="data-eigenschap">dp</sup> <span class="backlink"> terug
                      naar <a href="#toc">Index</a> of <a href="#dataproperties">Index data-eigenschappen</a> </span>
                </h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#hasStateDate</p>
-               <div class="comment">
-                  <span class="markdown">Linkt een staat aan de dag waarop het is waargenomen.</span>
-               </div>
                <div class="description">
                   <p><strong>heeft kenmerken: </strong> functioneel</p>
                   <dl>
@@ -6899,7 +6913,7 @@
                </div>
             </div>
             <div class="entity" id="hasStateValue">
-               <h3>heeft staat waarde<sup class="type-dp" title="data-eigenschap">dp</sup> <span class="backlink"> terug
+               <h3>heeft staatwaarde<sup class="type-dp" title="data-eigenschap">dp</sup> <span class="backlink"> terug
                      naar <a href="#toc">Index</a> of <a href="#dataproperties">Index data-eigenschappen</a> </span>
                </h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#hasStateValue</p>
@@ -6929,9 +6943,6 @@
                <h3>heeft stad<sup class="type-dp" title="data-eigenschap">dp</sup> <span class="backlink"> terug naar <a
                         href="#toc">Index</a> of <a href="#dataproperties">Index data-eigenschappen</a> </span></h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#hasCity</p>
-               <div class="comment">
-                  <span class="markdown">Linkt een adres aan de bijhorende stad.</span>
-               </div>
                <div class="description">
                   <p><strong>heeft kenmerken: </strong> functioneel</p>
                   <dl>
@@ -6957,10 +6968,6 @@
                      naar <a href="#toc">Index</a> of <a href="#dataproperties">Index data-eigenschappen</a> </span>
                </h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#hasStartDate</p>
-               <div class="comment">
-                  <span class="markdown">Linkt een renovatie aan zijn startdatum. Deze datum kan ook in de toekomst
-                     liggen om een geplande renovatie aan te duiden.</span>
-               </div>
                <div class="description">
                   <p><strong>heeft kenmerken: </strong> functioneel</p>
                   <dl>
@@ -7013,9 +7020,6 @@
                <h3>heeft straat<sup class="type-dp" title="data-eigenschap">dp</sup> <span class="backlink"> terug naar
                      <a href="#toc">Index</a> of <a href="#dataproperties">Index data-eigenschappen</a> </span></h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#hasStreet</p>
-               <div class="comment">
-                  <span class="markdown">Linkt een adres aan de bijhorende straat.</span>
-               </div>
                <div class="description">
                   <p><strong>heeft kenmerken: </strong> functioneel</p>
                   <dl>
@@ -7037,7 +7041,7 @@
                </div>
             </div>
             <div class="entity" id="hasTemperatureSetPoint">
-               <h3>heeft temperatuur instelpunt<sup class="type-dp" title="data-eigenschap">dp</sup> <span
+               <h3>heeft temperatuurinstelpunt<sup class="type-dp" title="data-eigenschap">dp</sup> <span
                      class="backlink"> terug naar <a href="#toc">Index</a> of <a href="#dataproperties">Index
                         data-eigenschappen</a> </span></h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#hasTemperatureSetPoint</p>
@@ -7098,7 +7102,7 @@
                </h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#hasUValue</p>
                <div class="comment">
-                  <span class="markdown">De relatie tussen een bouwelement en zijn U-waarde in W/m²K</span>
+                  <span class="markdown">De relatie tussen een bouwelement en zijn U-waarde in W/m²K.</span>
                </div>
                <div class="description">
                   <dl>
@@ -7155,7 +7159,7 @@
                <p><strong>IRI:</strong> https://w3id.org/reno#isAfraidRenovationCausesDistraction</p>
                <div class="comment">
                   <span class="markdown">Duidt aan of een persoon bang is dat een renovatie afleiding veroorzaakt
-                     gebaseeerd op de Likert schaal.</span>
+                     gebaseerd op de Likertschaal.</span>
                </div>
                <div class="description">
                   <dl>
@@ -7163,8 +7167,8 @@
                         heeft domein
                      </dt>
                      <dd>
-                        <a href="http://xmlns.com/foaf/spec/Person" target="_blank"
-                           title="http://xmlns.com/foaf/spec/Person">Person</a> <sup class="type-c"
+                        <a href="http://xmlns.com/foaf/0.1/Person" target="_blank"
+                           title="http://xmlns.com/foaf/0.1/Person">Person</a> <sup class="type-c"
                            title="klasse">c</sup>
                      </dd>
                      <dt>
@@ -7181,10 +7185,6 @@
                <h3>is geldig tot<sup class="type-dp" title="data-eigenschap">dp</sup> <span class="backlink"> terug naar
                      <a href="#toc">Index</a> of <a href="#dataproperties">Index data-eigenschappen</a> </span></h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#isValidUntil</p>
-               <div class="comment">
-                  <span class="markdown">Linkt het energieprestatiecertificaat aan de dag tot wanneer het geldig
-                     is.</span>
-               </div>
                <div class="description">
                   <p><strong>heeft kenmerken: </strong> functioneel</p>
                   <dl>
@@ -7213,7 +7213,7 @@
                <p><strong>IRI:</strong> https://w3id.org/reno#isUnsureAboutSavingsOfRenovation</p>
                <div class="comment">
                   <span class="markdown">Duidt aan of een persoon onzeker is over de besparingen van een renovatie
-                     gebaseeerd op de Likert schaal.</span>
+                     gebaseerd op de Likertschaal.</span>
                </div>
                <div class="description">
                   <dl>
@@ -7221,8 +7221,8 @@
                         heeft domein
                      </dt>
                      <dd>
-                        <a href="http://xmlns.com/foaf/spec/Person" target="_blank"
-                           title="http://xmlns.com/foaf/spec/Person">Person</a> <sup class="type-c"
+                        <a href="http://xmlns.com/foaf/0.1/Person" target="_blank"
+                           title="http://xmlns.com/foaf/0.1/Person">Person</a> <sup class="type-c"
                            title="klasse">c</sup>
                      </dd>
                      <dt>
@@ -7242,7 +7242,7 @@
                <p><strong>IRI:</strong> https://w3id.org/reno#isSureRenovationLeadsToMoreComfort</p>
                <div class="comment">
                   <span class="markdown">Duidt aan of een persoon zeker is dat een renovatie leidt tot meer comfort
-                     gebaseeerd op de Likert schaal.</span>
+                     gebaseerd op de Likertschaal.</span>
                </div>
                <div class="description">
                   <dl>
@@ -7250,8 +7250,8 @@
                         heeft domein
                      </dt>
                      <dd>
-                        <a href="http://xmlns.com/foaf/spec/Person" target="_blank"
-                           title="http://xmlns.com/foaf/spec/Person">Person</a> <sup class="type-c"
+                        <a href="http://xmlns.com/foaf/0.1/Person" target="_blank"
+                           title="http://xmlns.com/foaf/0.1/Person">Person</a> <sup class="type-c"
                            title="klasse">c</sup>
                      </dd>
                      <dt>
@@ -7294,12 +7294,12 @@
                </div>
             </div>
             <div class="entity" id="potentialForVerticalGeothermalDrilling">
-               <h3>potentieel voor verticale geothermisch boring<sup class="type-dp" title="data-eigenschap">dp</sup>
+               <h3>potentieel voor verticale geothermische boring<sup class="type-dp" title="data-eigenschap">dp</sup>
                   <span class="backlink"> terug naar <a href="#toc">Index</a> of <a href="#dataproperties">Index
                         data-eigenschappen</a> </span></h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#potentialForVerticalGeothermalDrilling</p>
                <div class="comment">
-                  <span class="markdown">Geeft aan of een terrein potentieel heeft om een verticale geothermisch boring
+                  <span class="markdown">Geeft aan of een terrein potentieel heeft om een verticale geothermische boring
                      uit te voeren.</span>
                </div>
                <div class="description">
@@ -7430,7 +7430,7 @@
                         annotatie-eigenschappen</a> </span></h3>
                <p><strong>IRI:</strong> https://w3id.org/reno#hasPointOfAttention</p>
                <div class="comment">
-                  <span class="markdown">De relatie tussen een renovatie suggestie en zijn aandachtspunt(en).</span>
+                  <span class="markdown">De relatie tussen een renovatiesuggestie en zijn aandachtspunt(en).</span>
                </div>
                <div class="description">
                   <dl>
@@ -7562,111 +7562,121 @@
                         heeft bereik
                      </dt>
                      <dd>
-                        <a href="http://qudt.org/schema/qudt/Unit" target="_blank"
-                           title="http://qudt.org/schema/qudt/Unit">Unit</a> <sup class="type-c" title="klasse">c</sup>
+                        <a href="http://www.w3.org/2001/XMLSchema#decimal" target="_blank"
+                           title="http://www.w3.org/2001/XMLSchema#decimal">decimal</a>
                      </dd>
                   </dl>
                </div>
             </div>
-            <div class="description">
-               <dl>
-                  <dt>
-                     heeft domein
-                  </dt>
-                  <dd>
-                     <a href="#RenovationSuggestion"
-                        title="https://w3id.org/reno#RenovationSuggestion">renovatiesuggestie</a> <sup class="type-c"
-                        title="klasse">c</sup>
-                  </dd>
-                  <dt>
-                     heeft bereik
-                  </dt>
-                  <dd>
-                     <a href="http://www.w3.org/2001/XMLSchema#integer" target="_blank"
-                        title="http://www.w3.org/2001/XMLSchema#integer">integer</a>
-                  </dd>
-               </dl>
+            <div class="entity" id="ordering">
+               <h3>ordening<sup class="type-ap" title="annotatie-eigenschap">ap</sup> <span class="backlink"> terug naar
+                     <a href="#toc">Index</a> of <a href="#annotationproperties">Index annotatie-eigenschappen</a>
+                  </span></h3>
+               <p><strong>IRI:</strong> https://w3id.org/reno#ordering</p>
+               <div class="comment">
+                  <span class="markdown">Geeft de ordening van de renovatiesuggesties aan, waarbij een lagere ordening
+                     eerst moet uitgevoerd worden.</span>
+               </div>
+               <div class="description">
+                  <dl>
+                     <dt>
+                        heeft domein
+                     </dt>
+                     <dd>
+                        <a href="#RenovationSuggestion"
+                           title="https://w3id.org/reno#RenovationSuggestion">renovatiesuggestie</a> <sup class="type-c"
+                           title="klasse">c</sup>
+                     </dd>
+                     <dt>
+                        heeft bereik
+                     </dt>
+                     <dd>
+                        <a href="http://www.w3.org/2001/XMLSchema#integer" target="_blank"
+                           title="http://www.w3.org/2001/XMLSchema#integer">integer</a>
+                     </dd>
+                  </dl>
+               </div>
+            </div>
+            <div class="entity" id="requiresMultiPhase">
+               <h3>vereist meerfasig<sup class="type-ap" title="annotatie-eigenschap">ap</sup> <span class="backlink">
+                     terug naar <a href="#toc">Index</a> of <a href="#annotationproperties">Index
+                        annotatie-eigenschappen</a> </span></h3>
+               <p><strong>IRI:</strong> https://w3id.org/reno#requiresMultiPhase</p>
+               <div class="comment">
+                  <span class="markdown">Geeft aan of een renovatiesuggestie een meerfasige elektriciteitsaansluiting
+                     vereist.</span>
+               </div>
+               <div class="description">
+                  <dl>
+                     <dt>
+                        heeft domein
+                     </dt>
+                     <dd>
+                        <a href="#RenovationSuggestion"
+                           title="https://w3id.org/reno#RenovationSuggestion">renovatiesuggestie</a> <sup class="type-c"
+                           title="klasse">c</sup>
+                     </dd>
+                     <dt>
+                        heeft bereik
+                     </dt>
+                     <dd>
+                        <a href="http://www.w3.org/2000/01/rdf-schema#Literal" target="_blank"
+                           title="http://www.w3.org/2000/01/rdf-schema#Literal">Literal</a>
+                     </dd>
+                  </dl>
+               </div>
+            </div>
+            <div class="entity" id="permitNeeded">
+               <h3>vergunning nodig<sup class="type-ap" title="annotatie-eigenschap">ap</sup> <span class="backlink">
+                     terug naar <a href="#toc">Index</a> of <a href="#annotationproperties">Index
+                        annotatie-eigenschappen</a> </span></h3>
+               <p><strong>IRI:</strong> https://w3id.org/reno#permitNeeded</p>
+               <div class="comment">
+                  <span class="markdown">Geeft aan of een omgevingsvergunning nodig is voor de
+                     renovatiesuggestie.</span>
+               </div>
+               <div class="description">
+                  <dl>
+                     <dt>
+                        heeft domein
+                     </dt>
+                     <dd>
+                        <a href="#RenovationSuggestion"
+                           title="https://w3id.org/reno#RenovationSuggestion">renovatiesuggestie</a> <sup class="type-c"
+                           title="klasse">c</sup>
+                     </dd>
+                     <dt>
+                        heeft bereik
+                     </dt>
+                     <dd>
+                        <a href="http://www.w3.org/2000/01/rdf-schema#Literal" target="_blank"
+                           title="http://www.w3.org/2000/01/rdf-schema#Literal">Literal</a>
+                     </dd>
+                  </dl>
+               </div>
             </div>
          </div>
-         <div class="entity" id="requiresMultiPhase">
-            <h3>vereist meerfasig<sup class="type-ap" title="annotatie-eigenschap">ap</sup> <span class="backlink">
-                  terug naar <a href="#toc">Index</a> of <a href="#annotationproperties">Index
-                     annotatie-eigenschappen</a> </span></h3>
-            <p><strong>IRI:</strong> https://w3id.org/reno#requiresMultiPhase</p>
-            <div class="comment">
-               <span class="markdown">Geeft aan of een renovatiesuggestie een meerfasige elektriciteitsaansluiting
-                  vereist.</span>
-            </div>
-            <div class="description">
-               <dl>
-                  <dt>
-                     heeft domein
-                  </dt>
-                  <dd>
-                     <a href="#RenovationSuggestion"
-                        title="https://w3id.org/reno#RenovationSuggestion">renovatiesuggestie</a> <sup class="type-c"
-                        title="klasse">c</sup>
-                  </dd>
-                  <dt>
-                     heeft bereik
-                  </dt>
-                  <dd>
-                     <a href="http://www.w3.org/2000/01/rdf-schema#Literal" target="_blank"
-                        title="http://www.w3.org/2000/01/rdf-schema#Literal">Literal</a>
-                  </dd>
-               </dl>
-            </div>
-         </div>
-         <div class="entity" id="permitNeeded">
-            <h3>vergunning nodig<sup class="type-ap" title="annotatie-eigenschap">ap</sup> <span class="backlink"> terug
-                  naar <a href="#toc">Index</a> of <a href="#annotationproperties">Index annotatie-eigenschappen</a>
-               </span></h3>
-            <p><strong>IRI:</strong> https://w3id.org/reno#permitNeeded</p>
-            <div class="comment">
-               <span class="markdown">Geeft aan of een omgevingsvergunning nodig is voor de renovatiesuggestie.</span>
-            </div>
-            <div class="description">
-               <dl>
-                  <dt>
-                     heeft domein
-                  </dt>
-                  <dd>
-                     <a href="#RenovationSuggestion"
-                        title="https://w3id.org/reno#RenovationSuggestion">renovatiesuggestie</a> <sup class="type-c"
-                        title="klasse">c</sup>
-                  </dd>
-                  <dt>
-                     heeft bereik
-                  </dt>
-                  <dd>
-                     <a href="http://www.w3.org/2000/01/rdf-schema#Literal" target="_blank"
-                        title="http://www.w3.org/2000/01/rdf-schema#Literal">Literal</a>
-                  </dd>
-               </dl>
+         <div id="legend">
+            <h2>Legenda <span class="backlink"> terug naar <a href="#toc">ToC</a></span></h2>
+            <div class="entity">
+               <sup class="type-c" title="Klassen">c</sup>: Klassen <br />
+               <sup class="type-op" title="Objecteigenschappen">op</sup>: Objecteigenschappen <br />
+               <sup class="type-dp" title="Data-eigenschappen">dp</sup>: Data-eigenschappen <br />
             </div>
          </div>
       </div>
-      <div id="legend">
-         <h2>Legenda <span class="backlink"> terug naar <a href="#toc">ToC</a></span></h2>
-         <div class="entity">
-            <sup class="type-c" title="Klassen">c</sup>: Klassen <br />
-            <sup class="type-op" title="Objecteigenschappen">op</sup>: Objecteigenschappen <br />
-            <sup class="type-dp" title="Data-eigenschappen">dp</sup>: Data-eigenschappen <br />
-         </div>
-      </div>
-   </div>
-   <div id="acknowledgments">
-      <h2 id="ack" class="list">Dankbetuiging <span class="backlink"> terug naar <a href="#toc">Index</a></span></h2>
-      <p>
-         De auteurs willen graag <a href="http://www.essepuntato.it/">Silvio Peroni</a> bedanken voor het ontwikkelen
-         van <a href="http://www.essepuntato.it/lode">LODE</a>, een Live OWL Documentation Environment, welke in dit
-         document wordt gebruikt voor het weergeven van de sectie met kruisverwijzingen, en <a
-            href="https://w3id.org/people/dgarijo">Daniel Garijo</a> voor het ontwikkelen van <a
-            href="https://github.com/dgarijo/Widoco">Widoco</a>, het programma waarmee het sjabloon is gecre&euml;erd
-         welke is toegepast op dit document.</p>
-      De auteurs willen bovendien graag alle domeinexperts bedanken die hebben deelgenomen aan workshops om deze
+      <div id="acknowledgments">
+         <h2 id="ack" class="list">Dankbetuiging <span class="backlink"> terug naar <a href="#toc">Index</a></span></h2>
+         <p>
+            De auteurs willen graag <a href="http://www.essepuntato.it/">Silvio Peroni</a> bedanken voor het ontwikkelen
+            van <a href="http://www.essepuntato.it/lode">LODE</a>, een Live OWL Documentation Environment, welke in dit
+            document wordt gebruikt voor het weergeven van de sectie met kruisverwijzingen, en <a
+               href="https://w3id.org/people/dgarijo">Daniel Garijo</a> voor het ontwikkelen van <a
+               href="https://github.com/dgarijo/Widoco">Widoco</a>, het programma waarmee het sjabloon is gecre&euml;erd
+            welke is toegepast op dit document.</p>
+            De auteurs willen bovendien graag alle domeinexperts bedanken die hebben deelgenomen aan workshops om deze
       ontologie gezamenlijk te creëren.
-   </div>
+      </div>
 
 
    </div>

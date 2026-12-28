@@ -1,39 +1,55 @@
 [ {
-  "@id" : "_:genid101",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/reno#hasEnergyScore"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "_:genid102"
+  "@id" : "_:genid100",
+  "http://www.w3.org/2001/XMLSchema#minInclusive" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
+    "@value" : "300"
   } ]
 }, {
   "@id" : "_:genid102",
-  "@type" : [ "http://www.w3.org/2000/01/rdf-schema#Datatype" ],
-  "http://www.w3.org/2002/07/owl#onDatatype" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
-  } ],
-  "http://www.w3.org/2002/07/owl#withRestrictions" : [ {
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
-      "@id" : "_:genid106"
+      "@id" : "https://w3id.org/reno#EnergyPerformanceCertificate"
     }, {
       "@id" : "_:genid104"
     } ]
   } ]
 }, {
   "@id" : "_:genid104",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/reno#hasEnergyScore"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "_:genid105"
+  } ]
+}, {
+  "@id" : "_:genid105",
+  "@type" : [ "http://www.w3.org/2000/01/rdf-schema#Datatype" ],
+  "http://www.w3.org/2002/07/owl#onDatatype" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
+  } ],
+  "http://www.w3.org/2002/07/owl#withRestrictions" : [ {
+    "@list" : [ {
+      "@id" : "_:genid109"
+    }, {
+      "@id" : "_:genid107"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid107",
   "http://www.w3.org/2001/XMLSchema#maxExclusive" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#integer",
     "@value" : "500"
   } ]
 }, {
-  "@id" : "_:genid106",
+  "@id" : "_:genid109",
   "http://www.w3.org/2001/XMLSchema#minInclusive" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#integer",
     "@value" : "400"
   } ]
 }, {
-  "@id" : "_:genid108",
+  "@id" : "_:genid111",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/reno#isCreatorOf"
@@ -42,16 +58,7 @@
     "@id" : "https://w3id.org/reno#EnergyPerformanceCertificate"
   } ]
 }, {
-  "@id" : "_:genid109",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/reno#hasCreator"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/reno#EnergyExpert"
-  } ]
-}, {
-  "@id" : "_:genid110",
+  "@id" : "_:genid112",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/reno#hasCertificateNumber"
@@ -60,7 +67,7 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ]
 }, {
-  "@id" : "_:genid111",
+  "@id" : "_:genid113",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/reno#hasCreationDate"
@@ -69,16 +76,16 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#date"
   } ]
 }, {
-  "@id" : "_:genid112",
+  "@id" : "_:genid114",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/reno#hasEnergyScore"
+    "@id" : "https://w3id.org/reno#hasCreator"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
+    "@id" : "https://w3id.org/reno#EnergyExpert"
   } ]
 }, {
-  "@id" : "_:genid113",
+  "@id" : "_:genid115",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/reno#isValidUntil"
@@ -87,43 +94,52 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#date"
   } ]
 }, {
-  "@id" : "_:genid114",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://w3id.org/reno#EnergyPerformanceCertificate"
-    }, {
-      "@id" : "_:genid116"
-    } ]
-  } ]
-}, {
   "@id" : "_:genid116",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/reno#hasEnergyScore"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "_:genid117"
+    "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
   } ]
 }, {
   "@id" : "_:genid117",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://w3id.org/reno#EnergyPerformanceCertificate"
+    }, {
+      "@id" : "_:genid119"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid119",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/reno#hasEnergyScore"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "_:genid120"
+  } ]
+}, {
+  "@id" : "_:genid120",
   "@type" : [ "http://www.w3.org/2000/01/rdf-schema#Datatype" ],
   "http://www.w3.org/2002/07/owl#onDatatype" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
   } ],
   "http://www.w3.org/2002/07/owl#withRestrictions" : [ {
     "@list" : [ {
-      "@id" : "_:genid119"
+      "@id" : "_:genid122"
     } ]
   } ]
 }, {
-  "@id" : "_:genid119",
+  "@id" : "_:genid122",
   "http://www.w3.org/2001/XMLSchema#minInclusive" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#integer",
     "@value" : "500"
   } ]
 }, {
-  "@id" : "_:genid121",
+  "@id" : "_:genid124",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/reno#hasEndTime"
@@ -132,7 +148,7 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#time"
   } ]
 }, {
-  "@id" : "_:genid122",
+  "@id" : "_:genid125",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/reno#hasStartTime"
@@ -141,7 +157,7 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#time"
   } ]
 }, {
-  "@id" : "_:genid123",
+  "@id" : "_:genid126",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/reno#hasTemperatureSetPoint"
@@ -150,35 +166,37 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
   } ]
 }, {
-  "@id" : "_:genid124",
+  "@id" : "_:genid127",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
       "@id" : "http://bimerr.iot.linkeddata.es/def/material-properties#MaterialLayerSet"
     }, {
-      "@id" : "_:genid126"
+      "@id" : "_:genid133"
+    }, {
+      "@id" : "_:genid129"
     } ]
   } ]
 }, {
-  "@id" : "_:genid126",
+  "@id" : "_:genid129",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "_:genid130"
+  } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "http://bimerr.iot.linkeddata.es/def/material-properties#hasMaterialLayer"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "_:genid127"
   } ]
 }, {
-  "@id" : "_:genid127",
+  "@id" : "_:genid130",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "_:genid131"
+  } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "http://bimerr.iot.linkeddata.es/def/material-properties#hasMaterial"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "_:genid128"
   } ]
 }, {
-  "@id" : "_:genid128",
+  "@id" : "_:genid131",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#hasValue" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -188,16 +206,35 @@
     "@id" : "https://w3id.org/reno#containsAsbestos"
   } ]
 }, {
-  "@id" : "_:genid130",
+  "@id" : "_:genid133",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/reno#isOwnerOf"
+    "@id" : "http://bimerr.iot.linkeddata.es/def/material-properties#hasMaterialLayer"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/bot#Building"
+    "@id" : "_:genid134"
   } ]
 }, {
-  "@id" : "_:genid131",
+  "@id" : "_:genid134",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://bimerr.iot.linkeddata.es/def/material-properties#hasMaterial"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "_:genid135"
+  } ]
+}, {
+  "@id" : "_:genid135",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#hasValue" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "false"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/reno#containsAsbestos"
+  } ]
+}, {
+  "@id" : "_:genid137",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/reno#hasDesiredEPCLabel"
@@ -206,34 +243,16 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ]
 }, {
-  "@id" : "_:genid132",
+  "@id" : "_:genid138",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/reno#hasNuisanceScore"
+    "@id" : "https://w3id.org/reno#isOwnerOf"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#integer"
+    "@id" : "https://w3id.org/bot#Building"
   } ]
 }, {
-  "@id" : "_:genid133",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/reno#hasRenovationBudget"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
-  } ]
-}, {
-  "@id" : "_:genid134",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/reno#inFavourOfPVInGarden"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#boolean"
-  } ]
-}, {
-  "@id" : "_:genid135",
+  "@id" : "_:genid139",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/reno#ownerSince"
@@ -242,16 +261,34 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#gYear"
   } ]
 }, {
-  "@id" : "_:genid136",
+  "@id" : "_:genid140",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/reno#ownerUntil"
+    "@id" : "https://w3id.org/reno#hasNuisanceScore"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#gYear"
+    "@id" : "http://www.w3.org/2001/XMLSchema#integer"
   } ]
 }, {
-  "@id" : "_:genid137",
+  "@id" : "_:genid141",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/reno#hasRenovationBudget"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
+  } ]
+}, {
+  "@id" : "_:genid142",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/reno#inFavourOfPVInGarden"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#boolean"
+  } ]
+}, {
+  "@id" : "_:genid143",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/reno#satisfiedWithRevenuePV"
@@ -260,29 +297,29 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#boolean"
   } ]
 }, {
-  "@id" : "_:genid138",
+  "@id" : "_:genid144",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
-      "@id" : "_:genid150"
+      "@id" : "_:genid156"
     }, {
-      "@id" : "_:genid145"
+      "@id" : "_:genid151"
     }, {
-      "@id" : "_:genid140"
+      "@id" : "_:genid146"
     } ]
   } ]
 }, {
-  "@id" : "_:genid140",
+  "@id" : "_:genid146",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
       "@id" : "https://w3id.org/reno#WindowGlazing"
     }, {
-      "@id" : "_:genid142"
+      "@id" : "_:genid148"
     } ]
   } ]
 }, {
-  "@id" : "_:genid142",
+  "@id" : "_:genid148",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/reno#changedInto"
@@ -291,17 +328,17 @@
     "@id" : "https://w3id.org/reno#WindowGlazing"
   } ]
 }, {
-  "@id" : "_:genid145",
+  "@id" : "_:genid151",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
       "@id" : "https://w3id.org/reno#WindowFrame"
     }, {
-      "@id" : "_:genid147"
+      "@id" : "_:genid153"
     } ]
   } ]
 }, {
-  "@id" : "_:genid147",
+  "@id" : "_:genid153",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/reno#changedInto"
@@ -310,7 +347,177 @@
     "@id" : "https://w3id.org/reno#WindowFrame"
   } ]
 }, {
-  "@id" : "_:genid15",
+  "@id" : "_:genid156",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "http://bimerr.iot.linkeddata.es/def/material-properties#MaterialLayerSet"
+    }, {
+      "@id" : "_:genid158"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid158",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/reno#changedInto"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://bimerr.iot.linkeddata.es/def/material-properties#MaterialLayerSet"
+  } ]
+}, {
+  "@id" : "_:genid160",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://pi.pauwel.be/voc/buildingelement#BuildingElement"
+    }, {
+      "@id" : "_:genid162"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid162",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#unionOf" : [ {
+    "@list" : [ {
+      "@id" : "_:genid168"
+    }, {
+      "@id" : "_:genid166"
+    }, {
+      "@id" : "_:genid164"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid164",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#minQualifiedCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "2"
+  } ],
+  "http://www.w3.org/2002/07/owl#onClass" : [ {
+    "@id" : "https://w3id.org/reno#WindowGlazing"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/reno#hasGlazing"
+  } ]
+}, {
+  "@id" : "_:genid166",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#minQualifiedCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "2"
+  } ],
+  "http://www.w3.org/2002/07/owl#onClass" : [ {
+    "@id" : "https://w3id.org/reno#WindowFrame"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/reno#hasFrame"
+  } ]
+}, {
+  "@id" : "_:genid168",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#minQualifiedCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "2"
+  } ],
+  "http://www.w3.org/2002/07/owl#onClass" : [ {
+    "@id" : "http://bimerr.iot.linkeddata.es/def/material-properties#MaterialLayerSet"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://bimerr.iot.linkeddata.es/def/material-properties#hasMaterialLayerSet"
+  } ]
+}, {
+  "@id" : "_:genid170",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/reno#hasEndDate"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#date"
+  } ]
+}, {
+  "@id" : "_:genid171",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/reno#hasRenovationIntervention"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/reno#RenovationIntervention"
+  } ]
+}, {
+  "@id" : "_:genid172",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/reno#hasStartDate"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#date"
+  } ]
+}, {
+  "@id" : "_:genid173",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/reno#hasRenovationCost"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
+  } ]
+}, {
+  "@id" : "_:genid174",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/reno#isRenovationInterventionOf"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/reno#Renovation"
+  } ]
+}, {
+  "@id" : "_:genid175",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/reno#hasAddress"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/reno#Address"
+  } ]
+}, {
+  "@id" : "_:genid176",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/reno#isResidentOf"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/bot#Building"
+  } ]
+}, {
+  "@id" : "_:genid177",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/reno#residentSince"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#gYear"
+  } ]
+}, {
+  "@id" : "_:genid178",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/reno#hasStateDate"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#date"
+  } ]
+}, {
+  "@id" : "_:genid179",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/reno#hasStateValue"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#integer"
+  } ]
+}, {
+  "@id" : "_:genid18",
   "@type" : [ "http://www.w3.org/2000/01/rdf-schema#Datatype" ],
   "http://www.w3.org/2002/07/owl#oneOf" : [ {
     "@list" : [ {
@@ -330,186 +537,7 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid150",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "http://bimerr.iot.linkeddata.es/def/material-properties#MaterialLayerSet"
-    }, {
-      "@id" : "_:genid152"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid152",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/reno#changedInto"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "http://bimerr.iot.linkeddata.es/def/material-properties#MaterialLayerSet"
-  } ]
-}, {
-  "@id" : "_:genid154",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://pi.pauwel.be/voc/buildingelement#BuildingElement"
-    }, {
-      "@id" : "_:genid156"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid156",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#unionOf" : [ {
-    "@list" : [ {
-      "@id" : "_:genid162"
-    }, {
-      "@id" : "_:genid160"
-    }, {
-      "@id" : "_:genid158"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid158",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#minQualifiedCardinality" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "@value" : "2"
-  } ],
-  "http://www.w3.org/2002/07/owl#onClass" : [ {
-    "@id" : "https://w3id.org/reno#WindowGlazing"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/reno#hasGlazing"
-  } ]
-}, {
-  "@id" : "_:genid160",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#minQualifiedCardinality" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "@value" : "2"
-  } ],
-  "http://www.w3.org/2002/07/owl#onClass" : [ {
-    "@id" : "https://w3id.org/reno#WindowFrame"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/reno#hasFrame"
-  } ]
-}, {
-  "@id" : "_:genid162",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#minQualifiedCardinality" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "@value" : "2"
-  } ],
-  "http://www.w3.org/2002/07/owl#onClass" : [ {
-    "@id" : "http://bimerr.iot.linkeddata.es/def/material-properties#MaterialLayerSet"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "http://bimerr.iot.linkeddata.es/def/material-properties#hasMaterialLayerSet"
-  } ]
-}, {
-  "@id" : "_:genid164",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/reno#hasRenovationIntervention"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/reno#RenovationIntervention"
-  } ]
-}, {
-  "@id" : "_:genid165",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/reno#hasEndDate"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#date"
-  } ]
-}, {
-  "@id" : "_:genid166",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/reno#hasRenovationCost"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
-  } ]
-}, {
-  "@id" : "_:genid167",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/reno#hasStartDate"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#date"
-  } ]
-}, {
-  "@id" : "_:genid168",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/reno#isRenovationInterventionOf"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/reno#Renovation"
-  } ]
-}, {
-  "@id" : "_:genid169",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/reno#hasAddress"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/reno#Address"
-  } ]
-}, {
-  "@id" : "_:genid170",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/reno#isResidentOf"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/bot#Building"
-  } ]
-}, {
-  "@id" : "_:genid171",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/reno#residentSince"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#gYear"
-  } ]
-}, {
-  "@id" : "_:genid172",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/reno#residentUntil"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#gYear"
-  } ]
-}, {
-  "@id" : "_:genid173",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/reno#hasStateDate"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#date"
-  } ]
-}, {
-  "@id" : "_:genid174",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/reno#hasStateValue"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#integer"
-  } ]
-}, {
-  "@id" : "_:genid175",
+  "@id" : "_:genid180",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/reno#hasAffectedElement"
@@ -518,25 +546,7 @@
     "@id" : "https://w3id.org/bot#Element"
   } ]
 }, {
-  "@id" : "_:genid176",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/reno#isSignedBy"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "http://xmlns.com/foaf/spec/Person"
-  } ]
-}, {
-  "@id" : "_:genid177",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/reno#hasSignatureDate"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#date"
-  } ]
-}, {
-  "@id" : "_:genid178",
+  "@id" : "_:genid181",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/reno#hasFrameMaterial"
@@ -545,7 +555,7 @@
     "@id" : "https://w3id.org/reno#WindowFrameMaterial"
   } ]
 }, {
-  "@id" : "_:genid179",
+  "@id" : "_:genid182",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/reno#isFrameOf"
@@ -554,7 +564,7 @@
     "@id" : "https://pi.pauwel.be/voc/buildingelement#Window"
   } ]
 }, {
-  "@id" : "_:genid180",
+  "@id" : "_:genid183",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/reno#hasFrameThickness"
@@ -563,7 +573,7 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
   } ]
 }, {
-  "@id" : "_:genid181",
+  "@id" : "_:genid184",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/reno#hasThermalBreak"
@@ -572,7 +582,7 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#boolean"
   } ]
 }, {
-  "@id" : "_:genid182",
+  "@id" : "_:genid185",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/reno#hasGlazingType"
@@ -581,7 +591,7 @@
     "@id" : "https://w3id.org/reno#WindowGlazingType"
   } ]
 }, {
-  "@id" : "_:genid183",
+  "@id" : "_:genid186",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/reno#isGlazingOf"
@@ -590,7 +600,30 @@
     "@id" : "https://pi.pauwel.be/voc/buildingelement#Window"
   } ]
 }, {
-  "@id" : "_:genid23",
+  "@id" : "_:genid187",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "_:genid188"
+  } ],
+  "http://www.w3.org/2002/07/owl#hasValue" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/reno#hasHistoricalProtection"
+  } ]
+}, {
+  "@id" : "_:genid188",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#hasValue" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/reno#hasProtection"
+  } ]
+}, {
+  "@id" : "_:genid26",
   "@type" : [ "http://www.w3.org/2000/01/rdf-schema#Datatype" ],
   "http://www.w3.org/2002/07/owl#oneOf" : [ {
     "@list" : [ {
@@ -626,7 +659,17 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid34",
+  "@id" : "_:genid3",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#unionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://w3id.org/bot#Zone"
+    }, {
+      "@id" : "https://w3id.org/reno#Resident"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid37",
   "@type" : [ "http://www.w3.org/2000/01/rdf-schema#Datatype" ],
   "http://www.w3.org/2002/07/owl#oneOf" : [ {
     "@list" : [ {
@@ -662,87 +705,87 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid45",
+  "@id" : "_:genid48",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
       "@id" : "https://w3id.org/reno#EnergyPerformanceCertificate"
     }, {
-      "@id" : "_:genid47"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid47",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/reno#hasEnergyScore"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "_:genid48"
-  } ]
-}, {
-  "@id" : "_:genid48",
-  "@type" : [ "http://www.w3.org/2000/01/rdf-schema#Datatype" ],
-  "http://www.w3.org/2002/07/owl#onDatatype" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
-  } ],
-  "http://www.w3.org/2002/07/owl#withRestrictions" : [ {
-    "@list" : [ {
       "@id" : "_:genid50"
     } ]
   } ]
 }, {
   "@id" : "_:genid50",
-  "http://www.w3.org/2001/XMLSchema#maxExclusive" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
-    "@value" : "0"
-  } ]
-}, {
-  "@id" : "_:genid52",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://w3id.org/reno#EnergyPerformanceCertificate"
-    }, {
-      "@id" : "_:genid54"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid54",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/reno#hasEnergyScore"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "_:genid55"
+    "@id" : "_:genid51"
   } ]
 }, {
-  "@id" : "_:genid55",
+  "@id" : "_:genid51",
   "@type" : [ "http://www.w3.org/2000/01/rdf-schema#Datatype" ],
   "http://www.w3.org/2002/07/owl#onDatatype" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
   } ],
   "http://www.w3.org/2002/07/owl#withRestrictions" : [ {
     "@list" : [ {
-      "@id" : "_:genid59"
+      "@id" : "_:genid53"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid53",
+  "http://www.w3.org/2001/XMLSchema#maxExclusive" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
+    "@value" : "0"
+  } ]
+}, {
+  "@id" : "_:genid55",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://w3id.org/reno#EnergyPerformanceCertificate"
     }, {
       "@id" : "_:genid57"
     } ]
   } ]
 }, {
   "@id" : "_:genid57",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/reno#hasEnergyScore"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "_:genid58"
+  } ]
+}, {
+  "@id" : "_:genid58",
+  "@type" : [ "http://www.w3.org/2000/01/rdf-schema#Datatype" ],
+  "http://www.w3.org/2002/07/owl#onDatatype" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
+  } ],
+  "http://www.w3.org/2002/07/owl#withRestrictions" : [ {
+    "@list" : [ {
+      "@id" : "_:genid62"
+    }, {
+      "@id" : "_:genid60"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid60",
   "http://www.w3.org/2001/XMLSchema#maxExclusive" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#integer",
     "@value" : "100"
   } ]
 }, {
-  "@id" : "_:genid59",
+  "@id" : "_:genid62",
   "http://www.w3.org/2001/XMLSchema#minInclusive" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#integer",
     "@value" : "0"
   } ]
 }, {
-  "@id" : "_:genid61",
+  "@id" : "_:genid64",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/reno#hasCity"
@@ -751,7 +794,7 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ]
 }, {
-  "@id" : "_:genid62",
+  "@id" : "_:genid65",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/reno#hasCountry"
@@ -760,7 +803,7 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ]
 }, {
-  "@id" : "_:genid63",
+  "@id" : "_:genid66",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/reno#hasHouseNumber"
@@ -769,7 +812,7 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ]
 }, {
-  "@id" : "_:genid64",
+  "@id" : "_:genid67",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/reno#hasPostalCode"
@@ -778,7 +821,7 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ]
 }, {
-  "@id" : "_:genid65",
+  "@id" : "_:genid68",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/reno#hasStreet"
@@ -787,35 +830,35 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ]
 }, {
-  "@id" : "_:genid66",
+  "@id" : "_:genid69",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
       "@id" : "http://bimerr.iot.linkeddata.es/def/material-properties#MaterialLayerSet"
     }, {
-      "@id" : "_:genid68"
+      "@id" : "_:genid71"
     } ]
   } ]
 }, {
-  "@id" : "_:genid68",
+  "@id" : "_:genid71",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "http://bimerr.iot.linkeddata.es/def/material-properties#hasMaterialLayer"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "_:genid69"
+    "@id" : "_:genid72"
   } ]
 }, {
-  "@id" : "_:genid69",
+  "@id" : "_:genid72",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "http://bimerr.iot.linkeddata.es/def/material-properties#hasMaterial"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "_:genid70"
+    "@id" : "_:genid73"
   } ]
 }, {
-  "@id" : "_:genid70",
+  "@id" : "_:genid73",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#hasValue" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
@@ -825,147 +868,146 @@
     "@id" : "https://w3id.org/reno#containsAsbestos"
   } ]
 }, {
-  "@id" : "_:genid72",
+  "@id" : "_:genid75",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
       "@id" : "https://w3id.org/reno#EnergyPerformanceCertificate"
-    }, {
-      "@id" : "_:genid74"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid74",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/reno#hasEnergyScore"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "_:genid75"
-  } ]
-}, {
-  "@id" : "_:genid75",
-  "@type" : [ "http://www.w3.org/2000/01/rdf-schema#Datatype" ],
-  "http://www.w3.org/2002/07/owl#onDatatype" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
-  } ],
-  "http://www.w3.org/2002/07/owl#withRestrictions" : [ {
-    "@list" : [ {
-      "@id" : "_:genid79"
     }, {
       "@id" : "_:genid77"
     } ]
   } ]
 }, {
   "@id" : "_:genid77",
-  "http://www.w3.org/2001/XMLSchema#maxExclusive" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
-    "@value" : "200"
-  } ]
-}, {
-  "@id" : "_:genid79",
-  "http://www.w3.org/2001/XMLSchema#minInclusive" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
-    "@value" : "100"
-  } ]
-}, {
-  "@id" : "_:genid81",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://w3id.org/reno#EnergyPerformanceCertificate"
-    }, {
-      "@id" : "_:genid83"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid83",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/reno#hasEnergyScore"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "_:genid84"
+    "@id" : "_:genid78"
   } ]
 }, {
-  "@id" : "_:genid84",
+  "@id" : "_:genid78",
   "@type" : [ "http://www.w3.org/2000/01/rdf-schema#Datatype" ],
   "http://www.w3.org/2002/07/owl#onDatatype" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
   } ],
   "http://www.w3.org/2002/07/owl#withRestrictions" : [ {
     "@list" : [ {
-      "@id" : "_:genid88"
+      "@id" : "_:genid82"
+    }, {
+      "@id" : "_:genid80"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid80",
+  "http://www.w3.org/2001/XMLSchema#maxExclusive" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
+    "@value" : "200"
+  } ]
+}, {
+  "@id" : "_:genid82",
+  "http://www.w3.org/2001/XMLSchema#minInclusive" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
+    "@value" : "100"
+  } ]
+}, {
+  "@id" : "_:genid84",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://w3id.org/reno#EnergyPerformanceCertificate"
     }, {
       "@id" : "_:genid86"
     } ]
   } ]
 }, {
   "@id" : "_:genid86",
-  "http://www.w3.org/2001/XMLSchema#maxExclusive" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
-    "@value" : "300"
-  } ]
-}, {
-  "@id" : "_:genid88",
-  "http://www.w3.org/2001/XMLSchema#minInclusive" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
-    "@value" : "200"
-  } ]
-}, {
-  "@id" : "_:genid90",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://w3id.org/reno#EnergyPerformanceCertificate"
-    }, {
-      "@id" : "_:genid92"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid92",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/reno#hasEnergyScore"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "_:genid93"
+    "@id" : "_:genid87"
   } ]
 }, {
-  "@id" : "_:genid93",
+  "@id" : "_:genid87",
   "@type" : [ "http://www.w3.org/2000/01/rdf-schema#Datatype" ],
   "http://www.w3.org/2002/07/owl#onDatatype" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
   } ],
   "http://www.w3.org/2002/07/owl#withRestrictions" : [ {
     "@list" : [ {
-      "@id" : "_:genid97"
+      "@id" : "_:genid91"
+    }, {
+      "@id" : "_:genid89"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid89",
+  "http://www.w3.org/2001/XMLSchema#maxExclusive" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
+    "@value" : "300"
+  } ]
+}, {
+  "@id" : "_:genid91",
+  "http://www.w3.org/2001/XMLSchema#minInclusive" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
+    "@value" : "200"
+  } ]
+}, {
+  "@id" : "_:genid93",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://w3id.org/reno#EnergyPerformanceCertificate"
     }, {
       "@id" : "_:genid95"
     } ]
   } ]
 }, {
   "@id" : "_:genid95",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/reno#hasEnergyScore"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "_:genid96"
+  } ]
+}, {
+  "@id" : "_:genid96",
+  "@type" : [ "http://www.w3.org/2000/01/rdf-schema#Datatype" ],
+  "http://www.w3.org/2002/07/owl#onDatatype" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
+  } ],
+  "http://www.w3.org/2002/07/owl#withRestrictions" : [ {
+    "@list" : [ {
+      "@id" : "_:genid100"
+    }, {
+      "@id" : "_:genid98"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid98",
   "http://www.w3.org/2001/XMLSchema#maxExclusive" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#integer",
     "@value" : "400"
   } ]
 }, {
-  "@id" : "_:genid97",
-  "http://www.w3.org/2001/XMLSchema#minInclusive" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
-    "@value" : "300"
-  } ]
+  "@id" : "http://bimerr.iot.linkeddata.es/def/material-properties#Material",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
 }, {
-  "@id" : "_:genid99",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://w3id.org/reno#EnergyPerformanceCertificate"
-    }, {
-      "@id" : "_:genid101"
-    } ]
-  } ]
+  "@id" : "http://bimerr.iot.linkeddata.es/def/material-properties#MaterialLayerSet",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
+}, {
+  "@id" : "http://bimerr.iot.linkeddata.es/def/material-properties#hasMaterial",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ]
+}, {
+  "@id" : "http://bimerr.iot.linkeddata.es/def/material-properties#hasMaterialLayer",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ]
+}, {
+  "@id" : "http://bimerr.iot.linkeddata.es/def/material-properties#hasMaterialLayerSet",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ]
 }, {
   "@id" : "http://purl.org/dc/terms/abstract",
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
@@ -994,14 +1036,14 @@
   "@id" : "http://www.w3.org/2001/XMLSchema#time",
   "@type" : [ "http://www.w3.org/2000/01/rdf-schema#Datatype" ]
 }, {
-  "@id" : "http://xmlns.com/foaf/spec/Person",
+  "@id" : "http://xmlns.com/foaf/0.1/Person",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
 }, {
   "@id" : "https://saref.etsi.org/core/EnergyCommodity",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
-    "@value" : "The class of energy commodities"
+    "@value" : "The class of energy commodities."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://saref.etsi.org/core/Commodity"
@@ -1011,7 +1053,7 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
-    "@value" : "The class of natural resource commodities"
+    "@value" : "The class of natural resource commodities."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://saref.etsi.org/core/Commodity"
@@ -1021,7 +1063,7 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Ontology" ],
   "http://purl.org/dc/terms/abstract" : [ {
     "@language" : "nl",
-    "@value" : "Deze ontologie werd ontwikkeld als onderdeel van het RE-ENNOVATE project. Het doel is om concepten vast te leggen, die relevant zijn bij het ontwerpen van energetische renovatie suggesties."
+    "@value" : "Deze ontologie werd ontwikkeld als onderdeel van het RE-ENNOVATE project. Het doel is om concepten vast te leggen, die relevant zijn bij het ontwerpen van energetische renovatiesuggesties."
   }, {
     "@language" : "en",
     "@value" : "This ontology was developed as part of the RE-ENNOVATE project. It aims to capture concepts that are relevant when designing energy renovation suggestions."
@@ -1038,7 +1080,7 @@
   } ],
   "http://purl.org/dc/terms/modified" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
-    "@value" : "2025-11-26"
+    "@value" : "2026-12-28"
   } ],
   "http://purl.org/dc/terms/title" : [ {
     "@language" : "nl",
@@ -1068,35 +1110,41 @@
   }, {
     "@id" : "https://w3id.org/bot"
   } ],
+  "http://www.w3.org/2002/07/owl#priorVersion" : [ {
+    "@id" : "https://w3id.org/reno/1.2.0"
+  } ],
+  "http://www.w3.org/2002/07/owl#versionIRI" : [ {
+    "@id" : "https://w3id.org/reno/1.3.0"
+  } ],
   "http://www.w3.org/2002/07/owl#versionInfo" : [ {
-    "@value" : "1.2.0"
+    "@value" : "1.3.0"
   } ]
 }, {
   "@id" : "https://w3id.org/reno#AALabel",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "nl",
-    "@value" : "Het A+ label geeft energieprestatiecertificaten aan met een energiescore lager dan 100 kWh/m²year."
+    "@value" : "Het A+-label geeft energieprestatiecertificaten aan met een energiescore lager dan 0 kWh/m²jaar."
   }, {
     "@language" : "en",
-    "@value" : "The A+ label indicates energy performance certificates which have an energy score of less than 100 kWh/m²year."
+    "@value" : "The A+ label indicates energy performance certificates which have an energy score of less than 0 kWh/m²year."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "A+ label"
   }, {
     "@language" : "nl",
-    "@value" : "A+ label"
+    "@value" : "A+-label"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid45"
+    "@id" : "_:genid48"
   } ]
 }, {
   "@id" : "https://w3id.org/reno#ALabel",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "nl",
-    "@value" : "Het A label geeft energieprestatiecertificaten aan met een energiescore tussen 0 en 100 kWh/m²year."
+    "@value" : "Het A-label geeft energieprestatiecertificaten aan met een energiescore tussen 0 en 100 kWh/m²year."
   }, {
     "@language" : "en",
     "@value" : "The A label indicates energy performance certificates which have an energy score between 0 and 100 kWh/m²year."
@@ -1106,10 +1154,10 @@
     "@value" : "A label"
   }, {
     "@language" : "nl",
-    "@value" : "A label"
+    "@value" : "A-label"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid52"
+    "@id" : "_:genid55"
   } ]
 }, {
   "@id" : "https://w3id.org/reno#Address",
@@ -1136,15 +1184,15 @@
     "@value" : "https://nl.wikipedia.org/wiki/Adres_(woonplaats)"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "_:genid61"
-  }, {
-    "@id" : "_:genid62"
-  }, {
-    "@id" : "_:genid63"
-  }, {
     "@id" : "_:genid64"
   }, {
     "@id" : "_:genid65"
+  }, {
+    "@id" : "_:genid66"
+  }, {
+    "@id" : "_:genid67"
+  }, {
+    "@id" : "_:genid68"
   } ]
 }, {
   "@id" : "https://w3id.org/reno#AirHeating",
@@ -1235,7 +1283,7 @@
     "@value" : "asbestos containing"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid66"
+    "@id" : "_:genid69"
   } ]
 }, {
   "@id" : "https://w3id.org/reno#AttachedBuilding",
@@ -1245,7 +1293,7 @@
     "@value" : "An attached building is a building that shares a wall with other houses on either side."
   }, {
     "@language" : "nl",
-    "@value" : "Een gesloten bebouwing is een gebouw dat aan weerszijde een muur deelt met andere woningen."
+    "@value" : "Een gesloten bebouwing is een gebouw dat aan weerszijden een muur deelt met andere woningen."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1314,7 +1362,7 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "nl",
-    "@value" : "Het B label geeft energieprestatiecertificaten aan met een energiescore tussen 100 en 200 kWh/m²year."
+    "@value" : "Het B-label geeft energieprestatiecertificaten aan met een energiescore tussen 100 en 200 kWh/m²year."
   }, {
     "@language" : "en",
     "@value" : "The B label indicates energy performance certificates which have an energy score between 100 and 200 kWh/m²year."
@@ -1324,10 +1372,10 @@
     "@value" : "B label"
   }, {
     "@language" : "nl",
-    "@value" : "B label"
+    "@value" : "B-label"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid72"
+    "@id" : "_:genid75"
   } ]
 }, {
   "@id" : "https://w3id.org/reno#Bathing",
@@ -1381,7 +1429,7 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "nl",
-    "@value" : "Het C label geeft energieprestatiecertificaten aan met een energiescore tussen 200 en 300 kWh/m²year."
+    "@value" : "Het C-label geeft energieprestatiecertificaten aan met een energiescore tussen 200 en 300 kWh/m²year."
   }, {
     "@language" : "en",
     "@value" : "The C label indicates energy performance certificates which have an energy score between 200 and 300 kWh/m²year."
@@ -1391,10 +1439,10 @@
     "@value" : "C label"
   }, {
     "@language" : "nl",
-    "@value" : "C label"
+    "@value" : "C-label"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid81"
+    "@id" : "_:genid84"
   } ]
 }, {
   "@id" : "https://w3id.org/reno#Carlos",
@@ -1448,10 +1496,10 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
-    "@value" : "Charcoal is a lightweight black carbon residue produced by strongly heating wood (or other animal and plant materials) in minimal oxygen to remove all water and volatile constituents."
+    "@value" : "Coal is a combustible sedimentary rock that consists mostly of carbon and was formed from plant remains over millions of years."
   }, {
     "@language" : "nl",
-    "@value" : "Houtskool is een lichtgewicht zwart koolstofresidu dat wordt geproduceerd door hout (of andere dierlijke en plantaardige materialen) sterk te verhitten in een minimale hoeveelheid zuurstof om alle water en vluchtige bestanddelen te verwijderen."
+    "@value" : "Steenkool is een brandbaar sedimentair gesteente dat grotendeels uit koolstof bestaat en gedurende miljoenen jaren uit plantenresten is gevormd."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1462,10 +1510,10 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#seeAlso" : [ {
     "@language" : "en",
-    "@value" : "https://en.wikipedia.org/wiki/Charcoal"
+    "@value" : "https://en.wikipedia.org/wiki/Coal"
   }, {
     "@language" : "nl",
-    "@value" : "https://nl.wikipedia.org/wiki/Houtskool"
+    "@value" : "https://nl.wikipedia.org/wiki/Steenkool"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://saref.etsi.org/core/EnergyCommodity"
@@ -1497,7 +1545,7 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
-    "@value" : "connect to heatgrid"
+    "@value" : "connect to heat grid"
   }, {
     "@language" : "nl",
     "@value" : "sluit aan op warmtenet"
@@ -1506,7 +1554,7 @@
     "@id" : "https://w3id.org/reno#RenovationSuggestion"
   } ],
   "https://w3id.org/reno#hasFixedPrice" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
     "@value" : "7000"
   } ],
   "https://w3id.org/reno#hasNuisanceLevel" : [ {
@@ -1572,7 +1620,7 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "nl",
-    "@value" : "Het D label geeft energieprestatiecertificaten aan met een energiescore tussen 300 en 400 kWh/m²year."
+    "@value" : "Het D-label geeft energieprestatiecertificaten aan met een energiescore tussen 300 en 400 kWh/m²year."
   }, {
     "@language" : "en",
     "@value" : "The D label indicates energy performance certificates which have an energy score between 300 and 400 kWh/m²year."
@@ -1582,10 +1630,10 @@
     "@value" : "D label"
   }, {
     "@language" : "nl",
-    "@value" : "D label"
+    "@value" : "D-label"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid90"
+    "@id" : "_:genid93"
   } ]
 }, {
   "@id" : "https://w3id.org/reno#Daniel",
@@ -1642,7 +1690,7 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
-    "@value" : "Double glazing consists of two glass window panes seperated by a space. It has a better insulating value than single glazing."
+    "@value" : "Double glazing consists of two glass window panes separated by a space. It has a better insulating value than single glazing."
   }, {
     "@language" : "nl",
     "@value" : "Dubbele beglazing bestaat uit twee glazen ruiten die van elkaar gescheiden zijn door een ruimte. Het heeft een betere isolatiewaarde dan enkel glas."
@@ -1669,7 +1717,7 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "nl",
-    "@value" : "Het E label geeft energieprestatiecertificaten aan met een energiescore tussen 400 en 500 kWh/m²year."
+    "@value" : "Het E-label geeft energieprestatiecertificaten aan met een energiescore tussen 400 en 500 kWh/m²year."
   }, {
     "@language" : "en",
     "@value" : "The E label indicates energy performance certificates which have an energy score between 400 and 500 kWh/m²year."
@@ -1679,10 +1727,10 @@
     "@value" : "E label"
   }, {
     "@language" : "nl",
-    "@value" : "E label"
+    "@value" : "E-label"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid99"
+    "@id" : "_:genid102"
   } ]
 }, {
   "@id" : "https://w3id.org/reno#East",
@@ -1783,7 +1831,7 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
-    "@value" : "An energy expert is a person who is authorised to create an energy performance certificate"
+    "@value" : "An energy expert is a person who is authorised to create an energy performance certificate."
   }, {
     "@language" : "nl",
     "@value" : "Een energiedeskundige is een persoon die gemachtigd is om een energieprestatiecertificaat op te stellen."
@@ -1800,16 +1848,16 @@
     "@value" : "https://www.vlaanderen.be/energieprestatiecertificaten-epcs/erkende-energiedeskundigen-voor-epc"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "http://xmlns.com/foaf/spec/Person"
+    "@id" : "http://xmlns.com/foaf/0.1/Person"
   }, {
-    "@id" : "_:genid108"
+    "@id" : "_:genid111"
   } ]
 }, {
   "@id" : "https://w3id.org/reno#EnergyPerformanceCertificate",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
-    "@value" : "A energy performance certificate (EPC) is a document that summarises the energy efficiency of buildings or building units."
+    "@value" : "An energy performance certificate (EPC) is a document that summarises the energy efficiency of buildings or building units."
   }, {
     "@language" : "nl",
     "@value" : "Een energieprestatiecertificaat (EPC) is een document dat weergeeft hoe energiezuinig een gebouw of gebouweenheid is."
@@ -1829,29 +1877,29 @@
     "@value" : "https://nl.wikipedia.org/wiki/Energieprestatiecertificaat"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "_:genid109"
-  }, {
-    "@id" : "_:genid110"
-  }, {
-    "@id" : "_:genid111"
-  }, {
     "@id" : "_:genid112"
   }, {
     "@id" : "_:genid113"
+  }, {
+    "@id" : "_:genid114"
+  }, {
+    "@id" : "_:genid115"
+  }, {
+    "@id" : "_:genid116"
   } ]
 }, {
   "@id" : "https://w3id.org/reno#EnergyReductionMotivation",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "nl",
-    "@value" : "The energie vermindering motivatie van een persoon is de motivatie waarom een persoon zijn energieverbruik wil verlagen."
+    "@value" : "De energieverminderingsmotivatie van een persoon is de motivatie waarom een persoon zijn energieverbruik wil verlagen."
   }, {
     "@language" : "en",
     "@value" : "The energy reduction motivation of a person is the motivation why a person wants to reduce their energy consumption."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "nl",
-    "@value" : "energie vermindering motivatie"
+    "@value" : "energieverminderingsmotivatie"
   }, {
     "@language" : "en",
     "@value" : "energy reduction motivation"
@@ -1884,7 +1932,7 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "nl",
-    "@value" : "Het F label geeft energieprestatiecertificaten aan met een energiescore hoger dan 500 kWh/m²year."
+    "@value" : "Het F-label geeft energieprestatiecertificaten aan met een energiescore hoger dan 500 kWh/m²year."
   }, {
     "@language" : "en",
     "@value" : "The F label indicates energy performance certificates which have an energy score of more than 500 kWh/m²year."
@@ -1894,10 +1942,10 @@
     "@value" : "F label"
   }, {
     "@language" : "nl",
-    "@value" : "F label"
+    "@value" : "F-label"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid114"
+    "@id" : "_:genid117"
   } ]
 }, {
   "@id" : "https://w3id.org/reno#FillingPool",
@@ -2085,7 +2133,7 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
-    "@value" : "A full brick wall is a wall that has the thickness of the length of the stone"
+    "@value" : "A full brick wall is a wall that has the thickness of the length of the stone."
   }, {
     "@language" : "nl",
     "@value" : "Een volsteense muur is een muur die de dikte heeft van de lengte van de steen."
@@ -2105,7 +2153,7 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
-    "@value" : "A full floor is a floor slab in contact with the ground over its entire surface"
+    "@value" : "A full floor is a floor slab in contact with the ground over its entire surface."
   }, {
     "@language" : "nl",
     "@value" : "Een vloer op volle grond is een vloerplaat die over zijn volledige oppervlakte in contact is met de grond."
@@ -2242,11 +2290,11 @@
     "@value" : "verwarmingsperiode"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "_:genid121"
+    "@id" : "_:genid124"
   }, {
-    "@id" : "_:genid122"
+    "@id" : "_:genid125"
   }, {
-    "@id" : "_:genid123"
+    "@id" : "_:genid126"
   } ]
 }, {
   "@id" : "https://w3id.org/reno#HotWater",
@@ -2290,7 +2338,7 @@
   } ],
   "https://w3id.org/reno#hasPointOfAttention" : [ {
     "@language" : "en",
-    "@value" : "In many cases, a vapour barries is necessary when insulating the attic floor. Condensation problems can occur without a vapour barrier. Always install the vapour barrier on the warm side of the insulation."
+    "@value" : "In many cases, a vapour barrier is necessary when insulating the attic floor. Condensation problems can occur without a vapour barrier. Always install the vapour barrier on the warm side of the insulation."
   }, {
     "@language" : "nl",
     "@value" : "In veel gevallen is een dampscherm noodzakelijk bij het isoleren van de zoldervloer. Zonder een dampscherm kunnen zich condensatieproblemen voordoen. Plaats het dampscherm steeds aan de warme zijde van de isolatie."
@@ -2305,7 +2353,7 @@
     "@id" : "http://qudt.org/vocab/unit/PER-M2"
   } ],
   "https://w3id.org/reno#hasUnitPrice" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
     "@value" : "60"
   } ],
   "https://w3id.org/reno#ordering" : [ {
@@ -2357,7 +2405,7 @@
     "@id" : "http://qudt.org/vocab/unit/PER-M2"
   } ],
   "https://w3id.org/reno#hasUnitPrice" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
     "@value" : "50"
   } ],
   "https://w3id.org/reno#ordering" : [ {
@@ -2402,7 +2450,7 @@
     "@id" : "http://qudt.org/vocab/unit/PER-M2"
   } ],
   "https://w3id.org/reno#hasUnitPrice" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
     "@value" : "30"
   } ],
   "https://w3id.org/reno#ordering" : [ {
@@ -2445,7 +2493,7 @@
   } ],
   "https://w3id.org/reno#hasPointOfAttention" : [ {
     "@language" : "nl",
-    "@value" : "Besteed extra aandacht bij de plaatsing van het onderdak, zodat dit volledig lucht- en waterdicht wordt uitgevoerd."
+    "@value" : "Besteed extra aandacht aan de plaatsing van het onderdak, zodat dit volledig lucht- en waterdicht wordt uitgevoerd."
   }, {
     "@language" : "en",
     "@value" : "Condensation problems can occur without a vapour barrier. Always install the vapour barrier on the warm side of the insulation."
@@ -2460,7 +2508,7 @@
     "@id" : "http://qudt.org/vocab/unit/PER-M2"
   } ],
   "https://w3id.org/reno#hasUnitPrice" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
     "@value" : "60"
   } ],
   "https://w3id.org/reno#ordering" : [ {
@@ -2512,7 +2560,7 @@
     "@id" : "http://qudt.org/vocab/unit/PER-M2"
   } ],
   "https://w3id.org/reno#hasUnitPrice" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
     "@value" : "22"
   } ],
   "https://w3id.org/reno#ordering" : [ {
@@ -2564,7 +2612,7 @@
     "@id" : "http://qudt.org/vocab/unit/PER-M2"
   } ],
   "https://w3id.org/reno#hasUnitPrice" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
     "@value" : "200"
   } ],
   "https://w3id.org/reno#ordering" : [ {
@@ -2622,7 +2670,7 @@
     "@id" : "http://qudt.org/vocab/unit/PER-M2"
   } ],
   "https://w3id.org/reno#hasUnitPrice" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
     "@value" : "150"
   } ],
   "https://w3id.org/reno#ordering" : [ {
@@ -2789,7 +2837,7 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
-    "@value" : "An not asbestos containing element is an element where none of the materials contains asbestos."
+    "@value" : "A non-asbestos-containing element is an element where none of the materials contains asbestos."
   }, {
     "@language" : "nl",
     "@value" : "Een niet asbesthoudend element is een element waarvan geen van de materialen asbest bevat."
@@ -2802,7 +2850,7 @@
     "@value" : "not asbestos containing"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid124"
+    "@id" : "_:genid127"
   } ]
 }, {
   "@id" : "https://w3id.org/reno#NotInUse",
@@ -2893,10 +2941,10 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "nl",
-    "@value" : "Wanneer de eigenaar zijn woning wil renoveren zonder concrete motivatie."
+    "@value" : "Wanneer de eigenaar zijn woning wil renoveren om een andere reden dan de opgelijste renovatiemotivaties."
   }, {
     "@language" : "en",
-    "@value" : "When the owner wants to renovate their property without any concrete motivation."
+    "@value" : "When the owner wants to renovate their property for a motivation other than the listed renovation motivations."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "nl",
@@ -2933,23 +2981,21 @@
     "@value" : "https://nl.wikipedia.org/wiki/Eigendom"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "http://xmlns.com/foaf/spec/Person"
-  }, {
-    "@id" : "_:genid130"
-  }, {
-    "@id" : "_:genid131"
-  }, {
-    "@id" : "_:genid132"
-  }, {
-    "@id" : "_:genid133"
-  }, {
-    "@id" : "_:genid134"
-  }, {
-    "@id" : "_:genid135"
-  }, {
-    "@id" : "_:genid136"
+    "@id" : "http://xmlns.com/foaf/0.1/Person"
   }, {
     "@id" : "_:genid137"
+  }, {
+    "@id" : "_:genid138"
+  }, {
+    "@id" : "_:genid139"
+  }, {
+    "@id" : "_:genid140"
+  }, {
+    "@id" : "_:genid141"
+  }, {
+    "@id" : "_:genid142"
+  }, {
+    "@id" : "_:genid143"
   } ]
 }, {
   "@id" : "https://w3id.org/reno#PVC",
@@ -3010,13 +3056,13 @@
     "@value" : "plaats lucht-lucht warmtepomp"
   }, {
     "@language" : "en",
-    "@value" : "place air-air heatpump"
+    "@value" : "place air-air heat pump"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/reno#RenovationSuggestion"
   } ],
   "https://w3id.org/reno#hasFixedPrice" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
     "@value" : "2000"
   } ],
   "https://w3id.org/reno#hasNuisanceLevel" : [ {
@@ -3027,10 +3073,10 @@
     "@value" : "moderate"
   } ],
   "https://w3id.org/reno#hasPriceUnit" : [ {
-    "@id" : "http://qudt.org/schema/qudt/PER-M2"
+    "@id" : "http://qudt.org/vocab/unit/PER-M2"
   } ],
   "https://w3id.org/reno#hasUnitPrice" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
     "@value" : "35"
   } ],
   "https://w3id.org/reno#ordering" : [ {
@@ -3059,13 +3105,13 @@
     "@value" : "plaats lucht-water warmtepomp"
   }, {
     "@language" : "en",
-    "@value" : "place air-water heatpump"
+    "@value" : "place air-water heat pump"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/reno#RenovationSuggestion"
   } ],
   "https://w3id.org/reno#hasFixedPrice" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
     "@value" : "8000"
   } ],
   "https://w3id.org/reno#hasNuisanceLevel" : [ {
@@ -3076,10 +3122,10 @@
     "@value" : "moderate"
   } ],
   "https://w3id.org/reno#hasPriceUnit" : [ {
-    "@id" : "http://qudt.org/schema/qudt/PER-M2"
+    "@id" : "http://qudt.org/vocab/unit/PER-M2"
   } ],
   "https://w3id.org/reno#hasUnitPrice" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
     "@value" : "35"
   } ],
   "https://w3id.org/reno#ordering" : [ {
@@ -3108,13 +3154,13 @@
     "@value" : "plaats lucht-water warmtepomp met koeling"
   }, {
     "@language" : "en",
-    "@value" : "place air-water heatpump with cooling"
+    "@value" : "place air-water heat pump with cooling"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/reno#RenovationSuggestion"
   } ],
   "https://w3id.org/reno#hasFixedPrice" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
     "@value" : "9000"
   } ],
   "https://w3id.org/reno#hasNuisanceLevel" : [ {
@@ -3125,10 +3171,10 @@
     "@value" : "moderate"
   } ],
   "https://w3id.org/reno#hasPriceUnit" : [ {
-    "@id" : "http://qudt.org/schema/qudt/PER-M2"
+    "@id" : "http://qudt.org/vocab/unit/PER-M2"
   } ],
   "https://w3id.org/reno#hasUnitPrice" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
     "@value" : "35"
   } ],
   "https://w3id.org/reno#ordering" : [ {
@@ -3157,13 +3203,13 @@
     "@value" : "plaats airconditioning"
   }, {
     "@language" : "en",
-    "@value" : "place airconditioning"
+    "@value" : "place air conditioning"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/reno#RenovationSuggestion"
   } ],
   "https://w3id.org/reno#hasFixedPrice" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
     "@value" : "1000"
   } ],
   "https://w3id.org/reno#hasNuisanceLevel" : [ {
@@ -3199,13 +3245,13 @@
     "@value" : "plaats horizontale geothermische warmtepomp"
   }, {
     "@language" : "en",
-    "@value" : "place horizontal geothermal heatpump"
+    "@value" : "place horizontal geothermal heat pump"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/reno#RenovationSuggestion"
   } ],
   "https://w3id.org/reno#hasFixedPrice" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
     "@value" : "14000"
   } ],
   "https://w3id.org/reno#hasNuisanceLevel" : [ {
@@ -3216,10 +3262,10 @@
     "@value" : "moderate"
   } ],
   "https://w3id.org/reno#hasPriceUnit" : [ {
-    "@id" : "http://qudt.org/schema/qudt/PER-M2"
+    "@id" : "http://qudt.org/vocab/unit/PER-M2"
   } ],
   "https://w3id.org/reno#hasUnitPrice" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
     "@value" : "50"
   } ],
   "https://w3id.org/reno#ordering" : [ {
@@ -3248,13 +3294,13 @@
     "@value" : "plaats verticale geothermische warmtepomp"
   }, {
     "@language" : "en",
-    "@value" : "place vertical geothermal heatpump"
+    "@value" : "place vertical geothermal heat pump"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/reno#RenovationSuggestion"
   } ],
   "https://w3id.org/reno#hasFixedPrice" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
     "@value" : "15000"
   } ],
   "https://w3id.org/reno#hasNuisanceLevel" : [ {
@@ -3265,10 +3311,10 @@
     "@value" : "moderate"
   } ],
   "https://w3id.org/reno#hasPriceUnit" : [ {
-    "@id" : "http://qudt.org/schema/qudt/PER-M2"
+    "@id" : "http://qudt.org/vocab/unit/PER-M2"
   } ],
   "https://w3id.org/reno#hasUnitPrice" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
     "@value" : "50"
   } ],
   "https://w3id.org/reno#ordering" : [ {
@@ -3277,10 +3323,10 @@
   } ],
   "https://w3id.org/reno#permitNeeded" : [ {
     "@language" : "nl",
-    "@value" : "meldings- of vergunningsplicht is afhankelijk van diepte boring, bodemkenmerken en grondwater(Vlaanderen)"
+    "@value" : "meldings- of vergunningsplicht is afhankelijk van diepte boring, bodemkenmerken en grondwater (Vlaanderen)"
   }, {
     "@language" : "en",
-    "@value" : "reporting or permit requirement depends on depth of drilling, soil characteristics and groundwater(Flanders)"
+    "@value" : "reporting or permit requirement depends on depth of drilling, soil characteristics and groundwater (Flanders)"
   } ],
   "https://w3id.org/reno#requiresMultiPhase" : [ {
     "@language" : "en",
@@ -3297,13 +3343,13 @@
     "@value" : "plaats warmtepompboiler"
   }, {
     "@language" : "en",
-    "@value" : "place heatpumpboiler"
+    "@value" : "place heat pump boiler"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/reno#RenovationSuggestion"
   } ],
   "https://w3id.org/reno#hasFixedPrice" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
     "@value" : "4000"
   } ],
   "https://w3id.org/reno#hasNuisanceLevel" : [ {
@@ -3355,7 +3401,7 @@
     "@id" : "http://qudt.org/vocab/unit/PER-M2"
   } ],
   "https://w3id.org/reno#hasUnitPrice" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
     "@value" : "100"
   } ],
   "https://w3id.org/reno#ordering" : [ {
@@ -3400,7 +3446,7 @@
     "@id" : "http://qudt.org/vocab/unit/PER-M2"
   } ],
   "https://w3id.org/reno#hasUnitPrice" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
     "@value" : "275"
   } ],
   "https://w3id.org/reno#ordering" : [ {
@@ -3446,7 +3492,7 @@
     "@value" : "Aangezien PV-panelen aan de dakconstructie worden bevestigd, is het cruciaal om eerst het aanwezige asbest in het dak te verwijderen. Het plaatsen van zonnepanelen op een gebouw met een asbesthoudende dakbekleding of een asbesthoudend onderdak is verboden."
   }, {
     "@language" : "nl",
-    "@value" : "Bekijk op de Zonnekaart of uw dak goed georiënteerd is en voldoende zonlicht opvangt. De opbrengst is het grootst als uw panelen naar het zuiden gericht zijn (zuid-oost tot zuid-west) onder een hoek van 30° tot 50°. De opbrengst van zonnepanelen daalt bij schaduw van gebouwen, schoorstenen of bomen."
+    "@value" : "Bekijk op de Zonnekaart of uw dak goed georiënteerd is en voldoende zonlicht opvangt. De opbrengst is het grootst als uw panelen naar het zuiden gericht zijn (zuidoost tot zuidwest) onder een hoek van 30° tot 50°. De opbrengst van zonnepanelen daalt bij schaduw van gebouwen, schoorstenen of bomen."
   }, {
     "@language" : "en",
     "@value" : "Check on the 'Zonnekaart' whether your roof is properly oriented and captures enough sunlight. The yield is greatest if your panels face south (south-east to south-west) at an angle of 30° to 50°. The yield of solar panels decreases when shaded by buildings, chimneys or trees."
@@ -3458,7 +3504,7 @@
     "@id" : "http://qudt.org/vocab/unit/PER-M2"
   } ],
   "https://w3id.org/reno#hasUnitPrice" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
     "@value" : "275"
   } ],
   "https://w3id.org/reno#ordering" : [ {
@@ -3501,7 +3547,7 @@
   } ],
   "https://w3id.org/reno#hasPointOfAttention" : [ {
     "@language" : "nl",
-    "@value" : "Besteed extra aandacht bij de plaatsing van het onderdak, zodat dit volledig lucht- en waterdicht wordt uitgevoerd."
+    "@value" : "Besteed extra aandacht aan de plaatsing van het onderdak, zodat dit volledig lucht- en waterdicht wordt uitgevoerd."
   }, {
     "@language" : "en",
     "@value" : "Pay extra attention when installing the roof underlayment so that it is completely air- and watertight."
@@ -3510,7 +3556,7 @@
     "@id" : "http://qudt.org/vocab/unit/PER-M2"
   } ],
   "https://w3id.org/reno#hasUnitPrice" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
     "@value" : "65"
   } ],
   "https://w3id.org/reno#ordering" : [ {
@@ -3545,7 +3591,7 @@
     "@id" : "https://w3id.org/reno#RenovationSuggestion"
   } ],
   "https://w3id.org/reno#hasFixedPrice" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
     "@value" : "750"
   } ],
   "https://w3id.org/reno#hasNuisanceLevel" : [ {
@@ -3594,7 +3640,7 @@
     "@id" : "https://w3id.org/reno#RenovationSuggestion"
   } ],
   "https://w3id.org/reno#hasFixedPrice" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
     "@value" : "550"
   } ],
   "https://w3id.org/reno#hasNuisanceLevel" : [ {
@@ -3624,7 +3670,7 @@
     "@value" : "In Vlaanderen mogen er maximaal twee zonnepanelen per gezin geïnstalleerd worden. Verder mag de omvormer van een plug-and-play zonnepaneel maximaal 800W bedragen."
   }, {
     "@language" : "nl",
-    "@value" : "Niet alle toestellen op de (Belgische) markt zijn gehomologeerd, controleer steeds de officiële lijst van Synergrid vooraleer u een paneel aankoopt. "
+    "@value" : "Niet alle toestellen op de (Belgische) markt zijn gehomologeerd, controleer steeds de officiële lijst van Synergrid vooraleer u een paneel aankoopt."
   }, {
     "@language" : "en",
     "@value" : "Not all devices on the (Belgian) market are homologated, always check Synergrid's official list before purchasing a panel."
@@ -3669,7 +3715,7 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "nl",
-    "@value" : "De eerdere toestand duidt alle toestanden dat een gebouwelement had voor een renovatie aan."
+    "@value" : "De eerdere toestand duidt alle toestanden die een gebouwelement had voor een renovatie aan."
   }, {
     "@language" : "en",
     "@value" : "The prior state denotes all states that a building element had before a renovation."
@@ -3682,7 +3728,7 @@
     "@value" : "prior state"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid138"
+    "@id" : "_:genid144"
   } ]
 }, {
   "@id" : "https://w3id.org/reno#Quiet",
@@ -3762,7 +3808,7 @@
     "@id" : "http://qudt.org/vocab/unit/PER-M2"
   } ],
   "https://w3id.org/reno#hasUnitPrice" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
     "@value" : "40"
   } ],
   "https://w3id.org/reno#ordering" : [ {
@@ -3814,7 +3860,7 @@
     "@id" : "http://qudt.org/vocab/unit/PER-M2"
   } ],
   "https://w3id.org/reno#hasUnitPrice" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
     "@value" : "45"
   } ],
   "https://w3id.org/reno#ordering" : [ {
@@ -3853,7 +3899,7 @@
     "@value" : "renovated element"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid154"
+    "@id" : "_:genid160"
   } ]
 }, {
   "@id" : "https://w3id.org/reno#Renovation",
@@ -3863,7 +3909,7 @@
     "@value" : "A renovation indicates the process of improving broken, damaged, or outdated structures. A renovation often consists of multiple renovation interventions."
   }, {
     "@language" : "nl",
-    "@value" : "Een renovatie duidt het proces van het verbeteren van kapotte, beschadigde of verouderde structuren aan. Een renovatie bestaat vaak uit meerdere renovatie interventies."
+    "@value" : "Een renovatie duidt het proces van het verbeteren van kapotte, beschadigde of verouderde structuren aan. Een renovatie bestaat vaak uit meerdere renovatie-interventies."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "nl",
@@ -3880,47 +3926,47 @@
     "@value" : "https://nl.wikipedia.org/wiki/Renovatie"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "_:genid164"
+    "@id" : "_:genid170"
   }, {
-    "@id" : "_:genid165"
+    "@id" : "_:genid171"
   }, {
-    "@id" : "_:genid166"
+    "@id" : "_:genid172"
   }, {
-    "@id" : "_:genid167"
+    "@id" : "_:genid173"
   } ]
 }, {
   "@id" : "https://w3id.org/reno#RenovationIntervention",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
-    "@value" : "A renovation consists often of multiple renovation interventions. The division of interventions is considered per building element."
+    "@value" : "A renovation often consists of multiple renovation interventions. The division of interventions is considered per building element."
   }, {
     "@language" : "nl",
-    "@value" : "Een renovatie bestaat vaak uit meerdere renovatie interventies. De opsplitsting van interventies wordt gezien per bouwelement."
+    "@value" : "Een renovatie bestaat vaak uit meerdere renovatie-interventies. De opsplitsting van interventies wordt gezien per bouwelement."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "nl",
-    "@value" : "renovatie interventie"
+    "@value" : "renovatie-interventie"
   }, {
     "@language" : "en",
     "@value" : "renovation intervention"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "_:genid168"
+    "@id" : "_:genid174"
   } ]
 }, {
   "@id" : "https://w3id.org/reno#RenovationMotivation",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "nl",
-    "@value" : "De renovatie motivatie van een persoon is de motivatie waarom een persoon wil renoveren."
+    "@value" : "De renovatiemotivatie van een persoon is de motivatie waarom een persoon wil renoveren."
   }, {
     "@language" : "en",
     "@value" : "The renovation motivation of a person is the motivation why a person wants to renovate."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "nl",
-    "@value" : "renovatie motivatie"
+    "@value" : "renovatiemotivatie"
   }, {
     "@language" : "en",
     "@value" : "renovation motivation"
@@ -3933,7 +3979,7 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
-    "@value" : "A renovation suggestion is a suggestion to renovate a specific part of a building. The renovation can be energetic, aesthetic, etc."
+    "@value" : "A renovation suggestion is a suggestion to renovate a specific part of a building. The renovation can be energy-related, aesthetic, etc."
   }, {
     "@language" : "nl",
     "@value" : "Een renovatiesuggestie is een suggestie om een specifiek deel van een gebouw te renoveren. De renovatie kan energetisch, esthetisch, etc. zijn."
@@ -3985,7 +4031,7 @@
     "@id" : "http://qudt.org/vocab/unit/PER-M2"
   } ],
   "https://w3id.org/reno#hasUnitPrice" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
     "@value" : "120"
   } ],
   "https://w3id.org/reno#ordering" : [ {
@@ -4049,7 +4095,7 @@
     "@id" : "http://qudt.org/vocab/unit/PER-M2"
   } ],
   "https://w3id.org/reno#hasUnitPrice" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
     "@value" : "260"
   } ],
   "https://w3id.org/reno#ordering" : [ {
@@ -4107,7 +4153,7 @@
     "@id" : "http://qudt.org/vocab/unit/PER-M2"
   } ],
   "https://w3id.org/reno#hasUnitPrice" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
     "@value" : "200"
   } ],
   "https://w3id.org/reno#ordering" : [ {
@@ -4142,7 +4188,7 @@
     "@id" : "https://w3id.org/reno#RenovationSuggestion"
   } ],
   "https://w3id.org/reno#hasFixedPrice" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
     "@value" : "3500"
   } ],
   "https://w3id.org/reno#hasNuisanceLevel" : [ {
@@ -4169,7 +4215,7 @@
     "@id" : "http://qudt.org/vocab/unit/PER-M2"
   } ],
   "https://w3id.org/reno#hasUnitPrice" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
     "@value" : "17"
   } ],
   "https://w3id.org/reno#ordering" : [ {
@@ -4221,7 +4267,7 @@
     "@id" : "http://qudt.org/vocab/unit/PER-M2"
   } ],
   "https://w3id.org/reno#hasUnitPrice" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
     "@value" : "800"
   } ],
   "https://w3id.org/reno#ordering" : [ {
@@ -4246,8 +4292,8 @@
   "@id" : "https://w3id.org/reno#Resident",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "nl",
-    "@value" : "A resident is someone who lives in a building. A person's domicile is often look at to determine which building is resided bu them."
+    "@language" : "en",
+    "@value" : "A resident is someone who lives in a building. A person's domicile is often looked at to determine which building is inhabited by them."
   }, {
     "@language" : "nl",
     "@value" : "Een bewoner is iemand die in een gebouw woont. Vaak wordt er gekeken naar de domicilie van een persoon, om te bepalen welk gebouw door hen wordt bewoond."
@@ -4267,15 +4313,13 @@
     "@value" : "https://nl.wikipedia.org/wiki/Domicilie"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "http://xmlns.com/foaf/spec/Person"
+    "@id" : "http://xmlns.com/foaf/0.1/Person"
   }, {
-    "@id" : "_:genid169"
+    "@id" : "_:genid175"
   }, {
-    "@id" : "_:genid170"
+    "@id" : "_:genid176"
   }, {
-    "@id" : "_:genid171"
-  }, {
-    "@id" : "_:genid172"
+    "@id" : "_:genid177"
   } ]
 }, {
   "@id" : "https://w3id.org/reno#SemiDetachedBuilding",
@@ -4496,9 +4540,9 @@
     "@value" : "state"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "_:genid173"
+    "@id" : "_:genid178"
   }, {
-    "@id" : "_:genid174"
+    "@id" : "_:genid179"
   } ]
 }, {
   "@id" : "https://w3id.org/reno#Steel",
@@ -4599,11 +4643,7 @@
     "@value" : "https://nl.wikipedia.org/wiki/Offerte"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "_:genid175"
-  }, {
-    "@id" : "_:genid176"
-  }, {
-    "@id" : "_:genid177"
+    "@id" : "_:genid180"
   } ]
 }, {
   "@id" : "https://w3id.org/reno#ToImproveEPC",
@@ -4699,7 +4739,7 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "nl",
-    "@value" : "het energieverbruik te verlagen"
+    "@value" : "energieverbruik verlagen"
   }, {
     "@language" : "en",
     "@value" : "to lower energy consumption"
@@ -4719,7 +4759,7 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "nl",
-    "@value" : "de energiekost te verlagen"
+    "@value" : "energiekost verlagen"
   }, {
     "@language" : "en",
     "@value" : "to lower energy cost"
@@ -4732,10 +4772,10 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "nl",
-    "@value" : "Driedubbel glas bestaat uit drie glazen ruiten die van elkaar gescheiden zijn door spaties. Het heeft een betere isolatiewaarde dan dubbele beglazing."
+    "@value" : "Driedubbel glas bestaat uit drie glazen ruiten die van elkaar gescheiden zijn door tussenruimtes. Het heeft een betere isolatiewaarde dan dubbele beglazing."
   }, {
     "@language" : "en",
-    "@value" : "Triple glazing consists of three glass window panes seperated by spaces. It has a better insulating value than double glazing."
+    "@value" : "Triple glazing consists of three glass window panes separated by spaces. It has a better insulating value than double glazing."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "nl",
@@ -4820,10 +4860,10 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "nl",
-    "@value" : "Het ventilatiesysteem A werkt op basis van een mechanische luchttoevoer en een natuurlijke luchtafvoer."
+    "@value" : "Het ventilatiesysteem B werkt op basis van een mechanische luchttoevoer en een natuurlijke luchtafvoer."
   }, {
     "@language" : "en",
-    "@value" : "Ventilation system A works on the basis of mechanical air supply and natural air exhaust."
+    "@value" : "Ventilation system B works on the basis of mechanical air supply and natural air exhaust."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "nl",
@@ -4844,10 +4884,10 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "nl",
-    "@value" : "Het ventilatiesysteem A werkt op basis van een natuurlijke luchttoevoer en een mechanische luchtafvoer."
+    "@value" : "Het ventilatiesysteem C werkt op basis van een natuurlijke luchttoevoer en een mechanische luchtafvoer."
   }, {
     "@language" : "en",
-    "@value" : "Ventilation system A works on the basis of natural air supply and mechanical air exhaust."
+    "@value" : "Ventilation system C works on the basis of natural air supply and mechanical air exhaust."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "nl",
@@ -4868,10 +4908,10 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "nl",
-    "@value" : "Het ventilatiesysteem A werkt op basis van een natuurlijke luchttoevoer en luchtafvoer."
+    "@value" : "Het ventilatiesysteem D werkt op basis van een mechanische luchttoevoer en luchtafvoer."
   }, {
     "@language" : "en",
-    "@value" : "Ventilation system A works on the basis of mechanical air supply and air exhaust."
+    "@value" : "Ventilation system D works on the basis of mechanical air supply and air exhaust."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "nl",
@@ -5016,13 +5056,13 @@
     "@value" : "https://nl.wikipedia.org/wiki/Raamkozijn"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "_:genid178"
-  }, {
-    "@id" : "_:genid179"
-  }, {
-    "@id" : "_:genid180"
-  }, {
     "@id" : "_:genid181"
+  }, {
+    "@id" : "_:genid182"
+  }, {
+    "@id" : "_:genid183"
+  }, {
+    "@id" : "_:genid184"
   } ]
 }, {
   "@id" : "https://w3id.org/reno#WindowFrameMaterial",
@@ -5036,7 +5076,7 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "nl",
-    "@value" : "raamkader materiaal"
+    "@value" : "raamkadermateriaal"
   }, {
     "@language" : "en",
     "@value" : "window frame material"
@@ -5053,15 +5093,15 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "nl",
-    "@value" : "raam beglazing"
+    "@value" : "raambeglazing"
   }, {
     "@language" : "en",
     "@value" : "window glazing"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "_:genid182"
+    "@id" : "_:genid185"
   }, {
-    "@id" : "_:genid183"
+    "@id" : "_:genid186"
   } ]
 }, {
   "@id" : "https://w3id.org/reno#WindowGlazingType",
@@ -5116,10 +5156,10 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "nl",
-    "@value" : "De relatie tussen een bouwcomponent (set materiaallagen, raamkader...) en de renovatie interventie waarbij het veranderde."
+    "@value" : "De relatie tussen een bouwcomponent (set materiaallagen, raamkader...) en de renovatie-interventie waarbij het veranderde."
   }, {
     "@language" : "en",
-    "@value" : "The relationship between a building component (material layer set, windowframe...) and the renovation intervention during which it changed."
+    "@value" : "The relationship between a building component (material layer set, window frame...) and the renovation intervention during which it changed."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -5139,7 +5179,7 @@
     "@value" : "De relatie tussen een bouwdeel (set materiaallagen, raamkader...) en het bouwdeel waarin het veranderde."
   }, {
     "@language" : "en",
-    "@value" : "The relationship between a building component (material layer set, windowframe...) and the building component it changed into."
+    "@value" : "The relationship between a building component (material layer set, window frame...) and the building component it changed into."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -5159,7 +5199,7 @@
     "@value" : "Linkt een persoon aan zijn geclusterde persona."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "http://xmlns.com/foaf/spec/Person"
+    "@id" : "http://xmlns.com/foaf/0.1/Person"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -5232,7 +5272,7 @@
     "@value" : "Links a tender to the renovation intervention to which the tender is related."
   }, {
     "@language" : "nl",
-    "@value" : "Linkt een offerte aan de renovatie interventie waarop de offerte betrekking heeft."
+    "@value" : "Linkt een offerte aan de renovatie-interventie waarop de offerte betrekking heeft."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
     "@id" : "https://w3id.org/reno#Tender"
@@ -5242,7 +5282,7 @@
     "@value" : "for renovation intervention"
   }, {
     "@language" : "nl",
-    "@value" : "voor renovatie interventie"
+    "@value" : "voor renovatie-interventie"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://w3id.org/reno#RenovationIntervention"
@@ -5255,10 +5295,10 @@
     "@value" : "Denotes if a person had negative experiences with past renovations based on the Likert scale."
   }, {
     "@language" : "nl",
-    "@value" : "Duidt aan of een persoon negatieve ervaringen had met eerdere renovaties gebaseeerd op de Likert schaal."
+    "@value" : "Duidt aan of een persoon negatieve ervaringen had met eerdere renovaties gebaseerd op de Likertschaal."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "http://xmlns.com/foaf/spec/Person"
+    "@id" : "http://xmlns.com/foaf/0.1/Person"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "nl",
@@ -5275,13 +5315,13 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "nl",
-    "@value" : "De relatie tussen een persoon en het adres waarop ze wonen."
+    "@value" : "De relatie tussen een bewoner of een zone en het bijhorende adres. Een bewoner krijgt het adres van de zone waarin ze wonen."
   }, {
     "@language" : "en",
-    "@value" : "The relationship between a person and the address they reside at."
+    "@value" : "The relationship between a resident or a zone and the corresponding address. A resident obtains the address of the zone they reside in."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/reno#Resident"
+    "@id" : "_:genid3"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -5354,13 +5394,13 @@
   } ]
 }, {
   "@id" : "https://w3id.org/reno#hasCertificateNumber",
-  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Links the energy performance certificate to the corresponding certificate number."
   }, {
     "@language" : "nl",
-    "@value" : "Linkt het energieprestatiecertificaat aan het bijhorende certificaat nummer."
+    "@value" : "Linkt het energieprestatiecertificaat aan het bijhorende certificaatnummer."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
     "@id" : "https://w3id.org/reno#EnergyPerformanceCertificate"
@@ -5370,14 +5410,14 @@
     "@value" : "has certificate number"
   }, {
     "@language" : "nl",
-    "@value" : "heeft certificaat nummer"
+    "@value" : "heeft certificaatnummer"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ]
 }, {
   "@id" : "https://w3id.org/reno#hasCity",
-  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Links an address to the corresponding city."
@@ -5423,13 +5463,13 @@
   } ]
 }, {
   "@id" : "https://w3id.org/reno#hasCountry",
-  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Links an address to the corresponding country."
   }, {
     "@language" : "nl",
-    "@value" : "Linkt een adres aan de bijhorende land."
+    "@value" : "Linkt een adres aan het bijhorende land."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
     "@id" : "https://w3id.org/reno#Address"
@@ -5446,7 +5486,7 @@
   } ]
 }, {
   "@id" : "https://w3id.org/reno#hasCreationDate",
-  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Links the energy performance certificate to the date it was created."
@@ -5462,7 +5502,7 @@
     "@value" : "has creation date"
   }, {
     "@language" : "nl",
-    "@value" : "heeft creatie datum"
+    "@value" : "heeft creatiedatum"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#date"
@@ -5475,7 +5515,7 @@
     "@value" : "De relatie tussen een energieprestatiecertificaat en de energiedeskundige die het opgesteld heeft."
   }, {
     "@language" : "en",
-    "@value" : "The relationship between a energy performance certificate and the energy expert who created it."
+    "@value" : "The relationship between an energy performance certificate and the energy expert who created it."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
     "@id" : "https://w3id.org/reno#EnergyPerformanceCertificate"
@@ -5495,13 +5535,13 @@
   } ]
 }, {
   "@id" : "https://w3id.org/reno#hasDesiredEPCLabel",
-  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty", "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Links a person to the EPC label they desire for their property."
   }, {
     "@language" : "nl",
-    "@value" : "Linkt een persoon aan het EPC label dat ze wensen voor hun eigendom."
+    "@value" : "Linkt een persoon aan het EPC-label dat ze wensen voor hun eigendom."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
     "@id" : "https://w3id.org/reno#Owner"
@@ -5511,10 +5551,10 @@
     "@value" : "has desired EPC label"
   }, {
     "@language" : "nl",
-    "@value" : "heeft gewenst EPC label"
+    "@value" : "heeft gewenst EPC-label"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "_:genid15"
+    "@id" : "_:genid18"
   } ]
 }, {
   "@id" : "https://w3id.org/reno#hasDesiredSoundLevel",
@@ -5541,7 +5581,7 @@
   } ]
 }, {
   "@id" : "https://w3id.org/reno#hasEndDate",
-  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Links a renovation to its end date."
@@ -5623,7 +5663,7 @@
     "@value" : "Links the energy performance certificate to the corresponding score."
   }, {
     "@language" : "nl",
-    "@value" : "Linkt het energieprestatiecertificaat aan de bijhorende score"
+    "@value" : "Linkt het energieprestatiecertificaat aan de bijhorende score."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
     "@id" : "https://w3id.org/reno#EnergyPerformanceCertificate"
@@ -5633,7 +5673,7 @@
     "@value" : "has energy score"
   }, {
     "@language" : "nl",
-    "@value" : "heeft energie score"
+    "@value" : "heeft energiescore"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
@@ -5659,14 +5699,14 @@
     "@value" : "heeft vaste prijs"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "http://qudt.org/schema/qudt/Unit"
+    "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
   } ]
 }, {
   "@id" : "https://w3id.org/reno#hasFootprintArea",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
-    "@value" : "Links a building to their footprint area."
+    "@value" : "Links a building to its footprint area."
   }, {
     "@language" : "nl",
     "@value" : "Linkt een zone aan zijn grondoppervlakte."
@@ -5715,7 +5755,7 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "nl",
-    "@value" : "De relatie tussen een raamkader en het materiaal waaruit het vervaardigt is."
+    "@value" : "De relatie tussen een raamkader en het materiaal waaruit het vervaardigd is."
   }, {
     "@language" : "en",
     "@value" : "The relationship between a window frame and the material it is made of."
@@ -5728,7 +5768,7 @@
     "@value" : "frame material"
   }, {
     "@language" : "nl",
-    "@value" : "kader materiaal"
+    "@value" : "kadermateriaal"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://w3id.org/reno#WindowFrameMaterial"
@@ -5751,7 +5791,7 @@
     "@value" : "has frame thickness"
   }, {
     "@language" : "nl",
-    "@value" : "heeft raamkader dikte"
+    "@value" : "heeft raamkaderdikte"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
@@ -5785,8 +5825,22 @@
 }, {
   "@id" : "https://w3id.org/reno#hasGlazingPercentage",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Links a building to its glazing percentage."
+  }, {
+    "@language" : "nl",
+    "@value" : "Linkt een gebouw aan zijn beglazingspercentage."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
     "@id" : "https://w3id.org/bot#Building"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "has glazing percentage"
+  }, {
+    "@language" : "nl",
+    "@value" : "heeft beglazingspercentage"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
@@ -5894,7 +5948,7 @@
     "@value" : "Geeft aan of een gebouwelement historisch beschermd is of niet."
   }, {
     "@language" : "en",
-    "@value" : "Indates whether a building element is historically protected or not."
+    "@value" : "Indicates whether a building element is historically protected or not."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
     "@id" : "https://pi.pauwel.be/voc/buildingelement#BuildingElement"
@@ -5908,19 +5962,16 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#boolean"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
-    "@id" : "https://w3id.org/reno#hasProtection"
   } ]
 }, {
   "@id" : "https://w3id.org/reno#hasHouseNumber",
-  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Links an address to the corresponding house number."
   }, {
     "@language" : "nl",
-    "@value" : "Linkt een adres aan de bijhorende huisnummer."
+    "@value" : "Linkt een adres aan het bijhorende huisnummer."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
     "@id" : "https://w3id.org/reno#Address"
@@ -5972,7 +6023,7 @@
     "@value" : "The relationship between a person and their motivation."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "http://xmlns.com/foaf/spec/Person"
+    "@id" : "http://xmlns.com/foaf/0.1/Person"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -5992,7 +6043,7 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
-    "@value" : "Links a zone to their net floor area."
+    "@value" : "Links a zone to its net floor area."
   }, {
     "@language" : "nl",
     "@value" : "Linkt een zone aan zijn netto vloeroppervlakte."
@@ -6054,7 +6105,7 @@
     "@value" : "heeft overlastscore"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "_:genid23"
+    "@id" : "_:genid26"
   } ]
 }, {
   "@id" : "https://w3id.org/reno#hasOrientation",
@@ -6084,7 +6135,7 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "nl",
-    "@value" : "De relatie tussen een zone en de persoon die het bezit."
+    "@value" : "De relatie tussen een zone en de persoon die ze bezit."
   }, {
     "@language" : "en",
     "@value" : "The relationship between a zone and the person that owns it."
@@ -6140,7 +6191,7 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "nl",
-    "@value" : "De relatie tussen een renovatie suggestie en zijn aandachtspunt(en)."
+    "@value" : "De relatie tussen een renovatiesuggestie en zijn aandachtspunt(en)."
   }, {
     "@language" : "en",
     "@value" : "The relationship between a renovation suggestion and its point(s) of attention."
@@ -6160,7 +6211,7 @@
   } ]
 }, {
   "@id" : "https://w3id.org/reno#hasPostalCode",
-  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Links an address to the corresponding postal code."
@@ -6381,7 +6432,7 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "nl",
-    "@value" : "De relatie tussen een renovatie en de bijhorende renovatie interventie."
+    "@value" : "De relatie tussen een renovatie en de bijhorende renovatie-interventie."
   }, {
     "@language" : "en",
     "@value" : "The relationship between a renovation and the corresponding renovation intervention."
@@ -6394,7 +6445,7 @@
     "@value" : "has renovation intervention"
   }, {
     "@language" : "nl",
-    "@value" : "heeft renovatie interventie"
+    "@value" : "heeft renovatie-interventie"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://w3id.org/reno#RenovationIntervention"
@@ -6407,10 +6458,10 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "nl",
-    "@value" : "De relatie tussen een persoon en de zone waarin ze wonen. Een zone kan de bewoners van de subzones aggregeren."
+    "@value" : "De relatie tussen een zone en de persoon die erin woont. Een zone kan de bewoners van de subzones aggregeren."
   }, {
     "@language" : "en",
-    "@value" : "The relationship between a person and the zone they reside in. A zone can aggregate the residents of its subszones."
+    "@value" : "The relationship between a zone and the person that resides in it. A zone can aggregate the residents of its subszones."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
     "@id" : "https://w3id.org/bot#Zone"
@@ -6466,7 +6517,7 @@
     "@value" : "Duidt aan hoeveel ruimtes in het gebouw een hitteprobleem hebben."
   }, {
     "@language" : "en",
-    "@value" : "Indicates the amount of rooms within the building have a heat issue."
+    "@value" : "Indicates the number of rooms within the building that have a heat issue."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
     "@id" : "https://w3id.org/bot#Building"
@@ -6515,7 +6566,7 @@
     "@value" : "The relationship between a person and the tender they signed."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "http://xmlns.com/foaf/spec/Person"
+    "@id" : "http://xmlns.com/foaf/0.1/Person"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -6555,7 +6606,7 @@
   } ]
 }, {
   "@id" : "https://w3id.org/reno#hasStartDate",
-  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Links a renovation to its start date. This date can also be in the future to identify a planned renovation."
@@ -6604,7 +6655,7 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "nl",
-    "@value" : "The relatie tussen een element en de staat van dat element."
+    "@value" : "De relatie tussen een element en de staat van dat element."
   }, {
     "@language" : "en",
     "@value" : "The relationship between an element and the state of that element."
@@ -6627,13 +6678,13 @@
   } ]
 }, {
   "@id" : "https://w3id.org/reno#hasStateDate",
-  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Links a state to the date the state was observed."
   }, {
     "@language" : "nl",
-    "@value" : "Linkt een staat aan de dag waarop het is waargenomen."
+    "@value" : "Linkt een staat aan de dag waarop deze is waargenomen."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
     "@id" : "https://w3id.org/reno#State"
@@ -6643,7 +6694,7 @@
     "@value" : "has state date"
   }, {
     "@language" : "nl",
-    "@value" : "heeft staat datum"
+    "@value" : "heeft staatdatum"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#date"
@@ -6663,17 +6714,17 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
-    "@value" : "hase state value"
+    "@value" : "has state value"
   }, {
     "@language" : "nl",
-    "@value" : "heeft staat waarde"
+    "@value" : "heeft staatwaarde"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "_:genid34"
+    "@id" : "_:genid37"
   } ]
 }, {
   "@id" : "https://w3id.org/reno#hasStreet",
-  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Links an address to the corresponding street."
@@ -6735,7 +6786,7 @@
     "@value" : "has temperature setpoint"
   }, {
     "@language" : "nl",
-    "@value" : "heeft temperatuur instelpunt"
+    "@value" : "heeft temperatuurinstelpunt"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
@@ -6768,7 +6819,7 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "nl",
-    "@value" : "De relatie tussen een bouwelement en zijn U-waarde in W/m²K"
+    "@value" : "De relatie tussen een bouwelement en zijn U-waarde in W/m²K."
   }, {
     "@language" : "en",
     "@value" : "The relationship between a building element and its U-value in W/m²K."
@@ -6873,7 +6924,7 @@
     "@value" : "has yearly cost"
   }, {
     "@language" : "nl",
-    "@value" : "heeft jaarlijkste kost"
+    "@value" : "heeft jaarlijkse kost"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
@@ -6886,7 +6937,7 @@
     "@value" : "Links a solar device to its yearly production."
   }, {
     "@language" : "nl",
-    "@value" : "Linkt een zonne apparaat aan zijn jaarlijkse productie."
+    "@value" : "Linkt een zonneapparaat aan zijn jaarlijkse productie."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
     "@id" : "https://saref.etsi.org/saref4bldg/SolarDevice"
@@ -6955,7 +7006,7 @@
     "@value" : "Geeft aan of een terrein in een beschermde zone ligt of niet."
   }, {
     "@language" : "en",
-    "@value" : "Indicates whether or not the site is located in a protected area or not."
+    "@value" : "Indicates whether or not the site is located in a protected area."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
     "@id" : "https://w3id.org/bot#Site"
@@ -6975,10 +7026,10 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "nl",
-    "@value" : "De relatie tussen een adres en de persoon die er woont."
+    "@value" : "De relatie tussen een adres en de bewoner of zone waartoe het behoort."
   }, {
     "@language" : "en",
-    "@value" : "The relationship between an address and the person who lives there."
+    "@value" : "The relationship between an address and the resident or zone it belongs to."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -7012,10 +7063,10 @@
     "@value" : "Denotes if a person is afraid a renovation causes distraction based on the Likert scale."
   }, {
     "@language" : "nl",
-    "@value" : "Duidt aan of een persoon bang is dat een renovatie afleiding veroorzaakt gebaseeerd op de Likert schaal."
+    "@value" : "Duidt aan of een persoon bang is dat een renovatie afleiding veroorzaakt gebaseerd op de Likertschaal."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "http://xmlns.com/foaf/spec/Person"
+    "@id" : "http://xmlns.com/foaf/0.1/Person"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -7066,7 +7117,7 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "nl",
-    "@value" : "De relatie tussen een beglazing en het raam waartoe het behoort."
+    "@value" : "De relatie tussen een beglazing en het raam waartoe ze behoort."
   }, {
     "@language" : "en",
     "@value" : "The relationship between a glazing and the window it belongs to."
@@ -7100,7 +7151,7 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#InverseFunctionalProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "nl",
-    "@value" : "De relatie tussen een isolatiegraad en het bouwelement waartoe het behoort."
+    "@value" : "De relatie tussen een isolatiegraad en het bouwelement waartoe hij behoort."
   }, {
     "@language" : "en",
     "@value" : "The relationship between a grade of insulation and the building element it belongs to."
@@ -7151,14 +7202,14 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "nl",
-    "@value" : "De relatie tussen een renovatie interventie en de renovatie waar die bij hoort."
+    "@value" : "De relatie tussen een renovatie-interventie en de renovatie waar die bij hoort."
   }, {
     "@language" : "en",
     "@value" : "The relationship between a renovation intervention and the renovation it belongs to."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "nl",
-    "@value" : "is renovatie interventie van"
+    "@value" : "is renovatie-interventie van"
   }, {
     "@language" : "en",
     "@value" : "is renovation intervention of"
@@ -7168,10 +7219,10 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "nl",
-    "@value" : "De relatie tussen een zone en de persoon die erin woont."
+    "@value" : "De relatie tussen een persoon en de zone waarin ze wonen."
   }, {
     "@language" : "en",
-    "@value" : "The relationship between a zone and the person that resides in it."
+    "@value" : "The relationship between a person and the zone they reside in."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "nl",
@@ -7222,10 +7273,10 @@
     "@value" : "Denotes if a person is sure a renovation leads to more comfort based on the Likert scale."
   }, {
     "@language" : "nl",
-    "@value" : "Duidt aan of een persoon zeker is dat een renovatie leidt tot meer comfort gebaseeerd op de Likert schaal."
+    "@value" : "Duidt aan of een persoon zeker is dat een renovatie leidt tot meer comfort gebaseerd op de Likertschaal."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "http://xmlns.com/foaf/spec/Person"
+    "@id" : "http://xmlns.com/foaf/0.1/Person"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -7245,10 +7296,10 @@
     "@value" : "Denotes if a person is unsure about the savings of a renovation based on the Likert scale."
   }, {
     "@language" : "nl",
-    "@value" : "Duidt aan of een persoon onzeker is over de besparingen van een renovatie gebaseeerd op de Likert schaal."
+    "@value" : "Duidt aan of een persoon onzeker is over de besparingen van een renovatie gebaseerd op de Likertschaal."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "http://xmlns.com/foaf/spec/Person"
+    "@id" : "http://xmlns.com/foaf/0.1/Person"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "nl",
@@ -7262,7 +7313,7 @@
   } ]
 }, {
   "@id" : "https://w3id.org/reno#isValidUntil",
-  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Links the energy performance certificate to the date until which it is valid."
@@ -7308,7 +7359,7 @@
   } ]
 }, {
   "@id" : "https://w3id.org/reno#ownerSince",
-  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty", "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Links a person to the year in which they became owner of the building."
@@ -7334,7 +7385,7 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
-    "@value" : "Links a person to the year until which they owned the building"
+    "@value" : "Links a person to the year until which they owned the building."
   }, {
     "@language" : "nl",
     "@value" : "Linkt een persoon aan het jaar tot wanneer ze eigenaar van het gebouw waren."
@@ -7403,7 +7454,7 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "nl",
-    "@value" : "Geeft aan of een terrein potentieel heeft om een verticale geothermisch boring uit te voeren."
+    "@value" : "Geeft aan of een terrein potentieel heeft om een verticale geothermische boring uit te voeren."
   }, {
     "@language" : "en",
     "@value" : "Indicates whether or not a site has potential to perform a vertical geothermal drilling."
@@ -7416,7 +7467,7 @@
     "@value" : "potential for vertical geothermal drilling"
   }, {
     "@language" : "nl",
-    "@value" : "potentieel voor verticale geothermisch boring"
+    "@value" : "potentieel voor verticale geothermische boring"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#boolean"
@@ -7489,7 +7540,7 @@
   } ]
 }, {
   "@id" : "https://w3id.org/reno#residentSince",
-  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty", "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Links a person to the year in which they started inhabiting the building."
@@ -7541,7 +7592,7 @@
     "@value" : "Geeft aan of een gebouweigenaar tevreden is met de opbrengst van de geïnstalleerde PV-panelen of niet."
   }, {
     "@language" : "en",
-    "@value" : "Indicates whether or not a building owner is satisfied with the revenue of the installed PV-panels or not."
+    "@value" : "Indicates whether or not a building owner is satisfied with the revenue of the installed PV-panels."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
     "@id" : "https://w3id.org/reno#Owner"
@@ -7574,7 +7625,7 @@
     "@value" : "wants to execute"
   }, {
     "@language" : "nl",
-    "@value" : "wilt uitvoeren"
+    "@value" : "wil uitvoeren"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://saref.etsi.org/core/Task"

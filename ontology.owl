@@ -6,8 +6,10 @@
      xmlns:ns1="http://www.w3.org/2006/vcard/ns#"
      xmlns:owl="http://www.w3.org/2002/07/owl#"
      xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:wot="http://xmlns.com/wot/0.1/"
      xmlns:xml="http://www.w3.org/XML/1998/namespace"
      xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:foaf="http://xmlns.com/foaf/0.1/"
      xmlns:prov="http://www.w3.org/ns/prov#"
      xmlns:qudt="http://qudt.org/schema/qudt/"
      xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
@@ -15,9 +17,13 @@
      xmlns:skos="http://www.w3.org/2004/02/skos/core#"
      xmlns:vaem="http://www.linkedmodel.org/schema/vaem#"
      xmlns:vann="http://purl.org/vocab/vann/"
+     xmlns:voag="http://voag.linkedmodel.org/schema/voag#"
+     xmlns:dtype="http://www.linkedmodel.org/schema/dtype#"
+     xmlns:shacl="http://www.w3.org/ns/shacl#"
      xmlns:terms="http://purl.org/dc/terms/"
      xmlns:schema="https://schema.org/">
     <owl:Ontology rdf:about="https://w3id.org/reno#">
+        <owl:versionIRI rdf:resource="https://w3id.org/reno/1.3.0"/>
         <owl:imports rdf:resource="http://qudt.org/vocab/unit"/>
         <owl:imports rdf:resource="http://www.daml.org/services/owl-s/1.1/Process.owl"/>
         <owl:imports rdf:resource="http://xmlns.com/foaf/0.1/"/>
@@ -25,18 +31,19 @@
         <owl:imports rdf:resource="https://pi.pauwel.be/voc/buildingelement"/>
         <owl:imports rdf:resource="https://saref.etsi.org/saref4bldg/v2.1.1/"/>
         <owl:imports rdf:resource="https://w3id.org/bot"/>
-        <terms:abstract xml:lang="nl">Deze ontologie werd ontwikkeld als onderdeel van het RE-ENNOVATE project. Het doel is om concepten vast te leggen, die relevant zijn bij het ontwerpen van energetische renovatie suggesties.</terms:abstract>
+        <terms:abstract xml:lang="nl">Deze ontologie werd ontwikkeld als onderdeel van het RE-ENNOVATE project. Het doel is om concepten vast te leggen, die relevant zijn bij het ontwerpen van energetische renovatiesuggesties.</terms:abstract>
         <terms:abstract xml:lang="en">This ontology was developed as part of the RE-ENNOVATE project. It aims to capture concepts that are relevant when designing energy renovation suggestions.</terms:abstract>
         <terms:creator>Emma Nuyts</terms:creator>
         <terms:creator>Femke Ongenae</terms:creator>
         <terms:creator>Mathias De Brouwer</terms:creator>
         <terms:license>https://creativecommons.org/licenses/by/4.0/</terms:license>
-        <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-11-26</terms:modified>
+        <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-28</terms:modified>
         <terms:title xml:lang="nl">Renovatie en ENergie Optimalisatie (RENO)</terms:title>
         <terms:title xml:lang="en">Renovation and ENergy Optimization (RENO)</terms:title>
         <vann:preferredNamespacePrefix>reno</vann:preferredNamespacePrefix>
         <vann:preferredNamespaceUri>https://w3id.org/reno#</vann:preferredNamespaceUri>
-        <owl:versionInfo>1.2.0</owl:versionInfo>
+        <owl:priorVersion rdf:resource="https://w3id.org/reno/1.2.0"/>
+        <owl:versionInfo>1.3.0</owl:versionInfo>
     </owl:Ontology>
     
 
@@ -110,7 +117,7 @@
         <rdfs:comment xml:lang="en">Indicates the fixed price for the renovation suggestion. This often is an installation cost, which is increased per sqm of e.g. used floor area.</rdfs:comment>
         <rdfs:label xml:lang="en">has fixed price</rdfs:label>
         <rdfs:label xml:lang="nl">heeft vaste prijs</rdfs:label>
-        <rdfs:range rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
         <rdfs:domain rdf:resource="https://w3id.org/reno#RenovationSuggestion"/>
     </owl:AnnotationProperty>
     
@@ -134,7 +141,7 @@
 
 
     <owl:AnnotationProperty rdf:about="https://w3id.org/reno#hasPointOfAttention">
-        <rdfs:comment xml:lang="nl">De relatie tussen een renovatie suggestie en zijn aandachtspunt(en).</rdfs:comment>
+        <rdfs:comment xml:lang="nl">De relatie tussen een renovatiesuggestie en zijn aandachtspunt(en).</rdfs:comment>
         <rdfs:comment xml:lang="en">The relationship between a renovation suggestion and its point(s) of attention.</rdfs:comment>
         <rdfs:label xml:lang="en">has point of attention</rdfs:label>
         <rdfs:label xml:lang="nl">heeft aandachtspunt</rdfs:label>
@@ -252,14 +259,35 @@
     
 
 
+    <!-- http://bimerr.iot.linkeddata.es/def/material-properties#hasMaterial -->
+
+
+    <owl:ObjectProperty rdf:about="http://bimerr.iot.linkeddata.es/def/material-properties#hasMaterial"/>
+    
+
+
+    <!-- http://bimerr.iot.linkeddata.es/def/material-properties#hasMaterialLayer -->
+
+
+    <owl:ObjectProperty rdf:about="http://bimerr.iot.linkeddata.es/def/material-properties#hasMaterialLayer"/>
+    
+
+
+    <!-- http://bimerr.iot.linkeddata.es/def/material-properties#hasMaterialLayerSet -->
+
+
+    <owl:ObjectProperty rdf:about="http://bimerr.iot.linkeddata.es/def/material-properties#hasMaterialLayerSet"/>
+    
+
+
     <!-- https://w3id.org/reno#changedDuring -->
 
 
     <owl:ObjectProperty rdf:about="https://w3id.org/reno#changedDuring">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:range rdf:resource="https://w3id.org/reno#RenovationIntervention"/>
-        <rdfs:comment xml:lang="nl">De relatie tussen een bouwcomponent (set materiaallagen, raamkader...) en de renovatie interventie waarbij het veranderde.</rdfs:comment>
-        <rdfs:comment xml:lang="en">The relationship between a building component (material layer set, windowframe...) and the renovation intervention during which it changed.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">De relatie tussen een bouwcomponent (set materiaallagen, raamkader...) en de renovatie-interventie waarbij het veranderde.</rdfs:comment>
+        <rdfs:comment xml:lang="en">The relationship between a building component (material layer set, window frame...) and the renovation intervention during which it changed.</rdfs:comment>
         <rdfs:label xml:lang="en">changed during</rdfs:label>
         <rdfs:label xml:lang="nl">veranderd tijdens</rdfs:label>
     </owl:ObjectProperty>
@@ -271,7 +299,7 @@
 
     <owl:ObjectProperty rdf:about="https://w3id.org/reno#changedInto">
         <rdfs:comment xml:lang="nl">De relatie tussen een bouwdeel (set materiaallagen, raamkader...) en het bouwdeel waarin het veranderde.</rdfs:comment>
-        <rdfs:comment xml:lang="en">The relationship between a building component (material layer set, windowframe...) and the building component it changed into.</rdfs:comment>
+        <rdfs:comment xml:lang="en">The relationship between a building component (material layer set, window frame...) and the building component it changed into.</rdfs:comment>
         <rdfs:label xml:lang="en">changed into</rdfs:label>
         <rdfs:label xml:lang="nl">veranderd in</rdfs:label>
     </owl:ObjectProperty>
@@ -282,7 +310,7 @@
 
 
     <owl:ObjectProperty rdf:about="https://w3id.org/reno#clustering">
-        <rdfs:domain rdf:resource="http://xmlns.com/foaf/spec/Person"/>
+        <rdfs:domain rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
         <rdfs:range rdf:resource="https://w3id.org/reno#Persona"/>
         <rdfs:comment xml:lang="en">Links a person to their clustered persona.</rdfs:comment>
         <rdfs:comment xml:lang="nl">Linkt een persoon aan zijn geclusterde persona.</rdfs:comment>
@@ -317,9 +345,9 @@
         <rdfs:domain rdf:resource="https://w3id.org/reno#Tender"/>
         <rdfs:range rdf:resource="https://w3id.org/reno#RenovationIntervention"/>
         <rdfs:comment xml:lang="en">Links a tender to the renovation intervention to which the tender is related.</rdfs:comment>
-        <rdfs:comment xml:lang="nl">Linkt een offerte aan de renovatie interventie waarop de offerte betrekking heeft.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">Linkt een offerte aan de renovatie-interventie waarop de offerte betrekking heeft.</rdfs:comment>
         <rdfs:label xml:lang="en">for renovation intervention</rdfs:label>
-        <rdfs:label xml:lang="nl">voor renovatie interventie</rdfs:label>
+        <rdfs:label xml:lang="nl">voor renovatie-interventie</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -329,14 +357,21 @@
 
     <owl:ObjectProperty rdf:about="https://w3id.org/reno#hasAddress">
         <owl:inverseOf rdf:resource="https://w3id.org/reno#isAddressOf"/>
-        <rdfs:domain rdf:resource="https://w3id.org/reno#Resident"/>
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/bot#Zone"/>
+                    <rdf:Description rdf:about="https://w3id.org/reno#Resident"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
         <rdfs:range rdf:resource="https://w3id.org/reno#Address"/>
         <owl:propertyChainAxiom rdf:parseType="Collection">
             <rdf:Description rdf:about="https://w3id.org/reno#isResidentOf"/>
             <rdf:Description rdf:about="https://w3id.org/reno#hasAddress"/>
         </owl:propertyChainAxiom>
-        <rdfs:comment xml:lang="nl">De relatie tussen een persoon en het adres waarop ze wonen.</rdfs:comment>
-        <rdfs:comment xml:lang="en">The relationship between a person and the address they reside at.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">De relatie tussen een bewoner of een zone en het bijhorende adres. Een bewoner krijgt het adres van de zone waarin ze wonen.</rdfs:comment>
+        <rdfs:comment xml:lang="en">The relationship between a resident or a zone and the corresponding address. A resident obtains the address of the zone they reside in.</rdfs:comment>
         <rdfs:label xml:lang="en">has address</rdfs:label>
         <rdfs:label xml:lang="nl">heeft adres</rdfs:label>
     </owl:ObjectProperty>
@@ -367,7 +402,7 @@
         <rdfs:domain rdf:resource="https://w3id.org/reno#EnergyPerformanceCertificate"/>
         <rdfs:range rdf:resource="https://w3id.org/reno#EnergyExpert"/>
         <rdfs:comment xml:lang="nl">De relatie tussen een energieprestatiecertificaat en de energiedeskundige die het opgesteld heeft.</rdfs:comment>
-        <rdfs:comment xml:lang="en">The relationship between a energy performance certificate and the energy expert who created it.</rdfs:comment>
+        <rdfs:comment xml:lang="en">The relationship between an energy performance certificate and the energy expert who created it.</rdfs:comment>
         <rdfs:label xml:lang="en">has creator</rdfs:label>
         <rdfs:label xml:lang="nl">heeft maker</rdfs:label>
     </owl:ObjectProperty>
@@ -428,10 +463,10 @@
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:domain rdf:resource="https://w3id.org/reno#WindowFrame"/>
         <rdfs:range rdf:resource="https://w3id.org/reno#WindowFrameMaterial"/>
-        <rdfs:comment xml:lang="nl">De relatie tussen een raamkader en het materiaal waaruit het vervaardigt is.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">De relatie tussen een raamkader en het materiaal waaruit het vervaardigd is.</rdfs:comment>
         <rdfs:comment xml:lang="en">The relationship between a window frame and the material it is made of.</rdfs:comment>
         <rdfs:label xml:lang="en">frame material</rdfs:label>
-        <rdfs:label xml:lang="nl">kader materiaal</rdfs:label>
+        <rdfs:label xml:lang="nl">kadermateriaal</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -502,7 +537,7 @@
 
     <owl:ObjectProperty rdf:about="https://w3id.org/reno#hasMotivation">
         <owl:inverseOf rdf:resource="https://w3id.org/reno#isMotivationOf"/>
-        <rdfs:domain rdf:resource="http://xmlns.com/foaf/spec/Person"/>
+        <rdfs:domain rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
         <rdfs:range rdf:resource="https://w3id.org/reno#Motivation"/>
         <rdfs:comment xml:lang="nl">De relatie tussen een persoon en hun motivatie.</rdfs:comment>
         <rdfs:comment xml:lang="en">The relationship between a person and their motivation.</rdfs:comment>
@@ -538,7 +573,7 @@
             <rdf:Description rdf:about="https://w3id.org/bot#containsZone"/>
             <rdf:Description rdf:about="https://w3id.org/reno#hasOwner"/>
         </owl:propertyChainAxiom>
-        <rdfs:comment xml:lang="nl">De relatie tussen een zone en de persoon die het bezit.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">De relatie tussen een zone en de persoon die ze bezit.</rdfs:comment>
         <rdfs:comment xml:lang="en">The relationship between a zone and the person that owns it.</rdfs:comment>
         <rdfs:label xml:lang="en">has owner</rdfs:label>
         <rdfs:label xml:lang="nl">heeft eigenaar</rdfs:label>
@@ -602,10 +637,10 @@
         <owl:inverseOf rdf:resource="https://w3id.org/reno#isRenovationInterventionOf"/>
         <rdfs:domain rdf:resource="https://w3id.org/reno#Renovation"/>
         <rdfs:range rdf:resource="https://w3id.org/reno#RenovationIntervention"/>
-        <rdfs:comment xml:lang="nl">De relatie tussen een renovatie en de bijhorende renovatie interventie.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">De relatie tussen een renovatie en de bijhorende renovatie-interventie.</rdfs:comment>
         <rdfs:comment xml:lang="en">The relationship between a renovation and the corresponding renovation intervention.</rdfs:comment>
         <rdfs:label xml:lang="en">has renovation intervention</rdfs:label>
-        <rdfs:label xml:lang="nl">heeft renovatie interventie</rdfs:label>
+        <rdfs:label xml:lang="nl">heeft renovatie-interventie</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -621,8 +656,8 @@
             <rdf:Description rdf:about="https://w3id.org/bot#containsZone"/>
             <rdf:Description rdf:about="https://w3id.org/reno#hasResident"/>
         </owl:propertyChainAxiom>
-        <rdfs:comment xml:lang="nl">De relatie tussen een persoon en de zone waarin ze wonen. Een zone kan de bewoners van de subzones aggregeren.</rdfs:comment>
-        <rdfs:comment xml:lang="en">The relationship between a person and the zone they reside in. A zone can aggregate the residents of its subszones.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">De relatie tussen een zone en de persoon die erin woont. Een zone kan de bewoners van de subzones aggregeren.</rdfs:comment>
+        <rdfs:comment xml:lang="en">The relationship between a zone and the person that resides in it. A zone can aggregate the residents of its subszones.</rdfs:comment>
         <rdfs:label xml:lang="en">has resident</rdfs:label>
         <rdfs:label xml:lang="nl">heeft bewoner</rdfs:label>
     </owl:ObjectProperty>
@@ -634,7 +669,7 @@
 
     <owl:ObjectProperty rdf:about="https://w3id.org/reno#hasSigned">
         <owl:inverseOf rdf:resource="https://w3id.org/reno#isSignedBy"/>
-        <rdfs:domain rdf:resource="http://xmlns.com/foaf/spec/Person"/>
+        <rdfs:domain rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
         <rdfs:range rdf:resource="https://w3id.org/reno#Tender"/>
         <rdfs:comment xml:lang="nl">De relatie tussen een persoon en de offerte die door hen ondertekend is.</rdfs:comment>
         <rdfs:comment xml:lang="en">The relationship between a person and the tender they signed.</rdfs:comment>
@@ -665,7 +700,7 @@
         <owl:inverseOf rdf:resource="https://w3id.org/reno#isStateOf"/>
         <rdfs:domain rdf:resource="https://w3id.org/bot#Element"/>
         <rdfs:range rdf:resource="https://w3id.org/reno#State"/>
-        <rdfs:comment xml:lang="nl">The relatie tussen een element en de staat van dat element.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">De relatie tussen een element en de staat van dat element.</rdfs:comment>
         <rdfs:comment xml:lang="en">The relationship between an element and the state of that element.</rdfs:comment>
         <rdfs:label xml:lang="en">has state</rdfs:label>
         <rdfs:label xml:lang="nl">heeft staat</rdfs:label>
@@ -677,8 +712,8 @@
 
 
     <owl:ObjectProperty rdf:about="https://w3id.org/reno#isAddressOf">
-        <rdfs:comment xml:lang="nl">De relatie tussen een adres en de persoon die er woont.</rdfs:comment>
-        <rdfs:comment xml:lang="en">The relationship between an address and the person who lives there.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">De relatie tussen een adres en de bewoner of zone waartoe het behoort.</rdfs:comment>
+        <rdfs:comment xml:lang="en">The relationship between an address and the resident or zone it belongs to.</rdfs:comment>
         <rdfs:label xml:lang="en">is address of</rdfs:label>
         <rdfs:label xml:lang="nl">is adres van</rdfs:label>
     </owl:ObjectProperty>
@@ -726,7 +761,7 @@
 
 
     <owl:ObjectProperty rdf:about="https://w3id.org/reno#isGlazingOf">
-        <rdfs:comment xml:lang="nl">De relatie tussen een beglazing en het raam waartoe het behoort.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">De relatie tussen een beglazing en het raam waartoe ze behoort.</rdfs:comment>
         <rdfs:comment xml:lang="en">The relationship between a glazing and the window it belongs to.</rdfs:comment>
         <rdfs:label xml:lang="nl">is beglazing van</rdfs:label>
         <rdfs:label xml:lang="en">is glazing of</rdfs:label>
@@ -751,7 +786,7 @@
 
     <owl:ObjectProperty rdf:about="https://w3id.org/reno#isInsulationGradeOf">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
-        <rdfs:comment xml:lang="nl">De relatie tussen een isolatiegraad en het bouwelement waartoe het behoort.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">De relatie tussen een isolatiegraad en het bouwelement waartoe hij behoort.</rdfs:comment>
         <rdfs:comment xml:lang="en">The relationship between a grade of insulation and the building element it belongs to.</rdfs:comment>
         <rdfs:label xml:lang="en">is insulation grade of</rdfs:label>
         <rdfs:label xml:lang="nl">is isolatiegraad van</rdfs:label>
@@ -787,9 +822,9 @@
 
 
     <owl:ObjectProperty rdf:about="https://w3id.org/reno#isRenovationInterventionOf">
-        <rdfs:comment xml:lang="nl">De relatie tussen een renovatie interventie en de renovatie waar die bij hoort.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">De relatie tussen een renovatie-interventie en de renovatie waar die bij hoort.</rdfs:comment>
         <rdfs:comment xml:lang="en">The relationship between a renovation intervention and the renovation it belongs to.</rdfs:comment>
-        <rdfs:label xml:lang="nl">is renovatie interventie van</rdfs:label>
+        <rdfs:label xml:lang="nl">is renovatie-interventie van</rdfs:label>
         <rdfs:label xml:lang="en">is renovation intervention of</rdfs:label>
     </owl:ObjectProperty>
     
@@ -799,8 +834,8 @@
 
 
     <owl:ObjectProperty rdf:about="https://w3id.org/reno#isResidentOf">
-        <rdfs:comment xml:lang="nl">De relatie tussen een zone en de persoon die erin woont.</rdfs:comment>
-        <rdfs:comment xml:lang="en">The relationship between a zone and the person that resides in it.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">De relatie tussen een persoon en de zone waarin ze wonen.</rdfs:comment>
+        <rdfs:comment xml:lang="en">The relationship between a person and the zone they reside in.</rdfs:comment>
         <rdfs:label xml:lang="nl">is bewoner van</rdfs:label>
         <rdfs:label xml:lang="en">is resident of</rdfs:label>
     </owl:ObjectProperty>
@@ -853,7 +888,7 @@
         <rdfs:comment xml:lang="nl">De relatie tussen een gebouweigenaar en de (renovatie) taken die ze zelf willen uitvoeren.</rdfs:comment>
         <rdfs:comment xml:lang="en">The relationship between a building owner and the (renovation) tasks they want to execute themselves.</rdfs:comment>
         <rdfs:label xml:lang="en">wants to execute</rdfs:label>
-        <rdfs:label xml:lang="nl">wilt uitvoeren</rdfs:label>
+        <rdfs:label xml:lang="nl">wil uitvoeren</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -889,10 +924,10 @@
 
 
     <owl:DatatypeProperty rdf:about="https://w3id.org/reno#hadNegativeExperiencesWithPastRenovations">
-        <rdfs:domain rdf:resource="http://xmlns.com/foaf/spec/Person"/>
+        <rdfs:domain rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:comment xml:lang="en">Denotes if a person had negative experiences with past renovations based on the Likert scale.</rdfs:comment>
-        <rdfs:comment xml:lang="nl">Duidt aan of een persoon negatieve ervaringen had met eerdere renovaties gebaseeerd op de Likert schaal.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">Duidt aan of een persoon negatieve ervaringen had met eerdere renovaties gebaseerd op de Likertschaal.</rdfs:comment>
         <rdfs:label xml:lang="nl">had negatieve ervaringen met eerdere renovaties</rdfs:label>
         <rdfs:label xml:lang="en">had negative experiences with past renovations</rdfs:label>
     </owl:DatatypeProperty>
@@ -920,10 +955,6 @@
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:domain rdf:resource="https://w3id.org/reno#EnergyPerformanceCertificate"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-        <rdfs:comment xml:lang="en">Links the energy performance certificate to the corresponding certificate number.</rdfs:comment>
-        <rdfs:comment xml:lang="nl">Linkt het energieprestatiecertificaat aan het bijhorende certificaat nummer.</rdfs:comment>
-        <rdfs:label xml:lang="en">has certificate number</rdfs:label>
-        <rdfs:label xml:lang="nl">heeft certificaat nummer</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -935,10 +966,6 @@
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:domain rdf:resource="https://w3id.org/reno#Address"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-        <rdfs:comment xml:lang="en">Links an address to the corresponding city.</rdfs:comment>
-        <rdfs:comment xml:lang="nl">Linkt een adres aan de bijhorende stad.</rdfs:comment>
-        <rdfs:label xml:lang="en">has city</rdfs:label>
-        <rdfs:label xml:lang="nl">heeft stad</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -965,10 +992,6 @@
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:domain rdf:resource="https://w3id.org/reno#Address"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-        <rdfs:comment xml:lang="en">Links an address to the corresponding country.</rdfs:comment>
-        <rdfs:comment xml:lang="nl">Linkt een adres aan de bijhorende land.</rdfs:comment>
-        <rdfs:label xml:lang="en">has country</rdfs:label>
-        <rdfs:label xml:lang="nl">heeft land</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -980,10 +1003,6 @@
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:domain rdf:resource="https://w3id.org/reno#EnergyPerformanceCertificate"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
-        <rdfs:comment xml:lang="en">Links the energy performance certificate to the date it was created.</rdfs:comment>
-        <rdfs:comment xml:lang="nl">Linkt het energieprestatiecertificaat aan de dag waarop het opgesteld is.</rdfs:comment>
-        <rdfs:label xml:lang="en">has creation date</rdfs:label>
-        <rdfs:label xml:lang="nl">heeft creatie datum</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -1040,10 +1059,6 @@
                 </owl:oneOf>
             </rdfs:Datatype>
         </rdfs:range>
-        <rdfs:comment xml:lang="en">Links a person to the EPC label they desire for their property.</rdfs:comment>
-        <rdfs:comment xml:lang="nl">Linkt een persoon aan het EPC label dat ze wensen voor hun eigendom.</rdfs:comment>
-        <rdfs:label xml:lang="en">has desired EPC label</rdfs:label>
-        <rdfs:label xml:lang="nl">heeft gewenst EPC label</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -1055,10 +1070,6 @@
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:domain rdf:resource="https://w3id.org/reno#Renovation"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
-        <rdfs:comment xml:lang="en">Links a renovation to its end date.</rdfs:comment>
-        <rdfs:comment xml:lang="nl">Linkt een renovatie aan zijn einddatum.</rdfs:comment>
-        <rdfs:label xml:lang="en">has end date</rdfs:label>
-        <rdfs:label xml:lang="nl">heeft einddatum</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -1086,9 +1097,9 @@
         <rdfs:domain rdf:resource="https://w3id.org/reno#EnergyPerformanceCertificate"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
         <rdfs:comment xml:lang="en">Links the energy performance certificate to the corresponding score.</rdfs:comment>
-        <rdfs:comment xml:lang="nl">Linkt het energieprestatiecertificaat aan de bijhorende score</rdfs:comment>
+        <rdfs:comment xml:lang="nl">Linkt het energieprestatiecertificaat aan de bijhorende score.</rdfs:comment>
         <rdfs:label xml:lang="en">has energy score</rdfs:label>
-        <rdfs:label xml:lang="nl">heeft energie score</rdfs:label>
+        <rdfs:label xml:lang="nl">heeft energiescore</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -1100,7 +1111,7 @@
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:domain rdf:resource="https://w3id.org/bot#Building"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
-        <rdfs:comment xml:lang="en">Links a building to their footprint area.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Links a building to its footprint area.</rdfs:comment>
         <rdfs:comment xml:lang="nl">Linkt een zone aan zijn grondoppervlakte.</rdfs:comment>
         <rdfs:label xml:lang="en">has net footprint area</rdfs:label>
         <rdfs:label xml:lang="nl">heeft grondoppervlakte</rdfs:label>
@@ -1118,7 +1129,7 @@
         <rdfs:comment xml:lang="en">Links the window frame to its thickness.</rdfs:comment>
         <rdfs:comment xml:lang="nl">Linkt een raamkader aan zijn dikte.</rdfs:comment>
         <rdfs:label xml:lang="en">has frame thickness</rdfs:label>
-        <rdfs:label xml:lang="nl">heeft raamkader dikte</rdfs:label>
+        <rdfs:label xml:lang="nl">heeft raamkaderdikte</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -1129,6 +1140,10 @@
     <owl:DatatypeProperty rdf:about="https://w3id.org/reno#hasGlazingPercentage">
         <rdfs:domain rdf:resource="https://w3id.org/bot#Building"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:comment xml:lang="en">Links a building to its glazing percentage.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">Linkt een gebouw aan zijn beglazingspercentage.</rdfs:comment>
+        <rdfs:label xml:lang="en">has glazing percentage</rdfs:label>
+        <rdfs:label xml:lang="nl">heeft beglazingspercentage</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -1166,12 +1181,11 @@
 
 
     <owl:DatatypeProperty rdf:about="https://w3id.org/reno#hasHistoricalProtection">
-        <rdfs:subPropertyOf rdf:resource="https://w3id.org/reno#hasProtection"/>
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:domain rdf:resource="https://pi.pauwel.be/voc/buildingelement#BuildingElement"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
         <rdfs:comment xml:lang="nl">Geeft aan of een gebouwelement historisch beschermd is of niet.</rdfs:comment>
-        <rdfs:comment xml:lang="en">Indates whether a building element is historically protected or not.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Indicates whether a building element is historically protected or not.</rdfs:comment>
         <rdfs:label xml:lang="en">has historical protection</rdfs:label>
         <rdfs:label xml:lang="nl">heeft historische bescherming</rdfs:label>
     </owl:DatatypeProperty>
@@ -1185,10 +1199,6 @@
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:domain rdf:resource="https://w3id.org/reno#Address"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-        <rdfs:comment xml:lang="en">Links an address to the corresponding house number.</rdfs:comment>
-        <rdfs:comment xml:lang="nl">Linkt een adres aan de bijhorende huisnummer.</rdfs:comment>
-        <rdfs:label xml:lang="en">has house number</rdfs:label>
-        <rdfs:label xml:lang="nl">heeft huisnummer</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -1200,7 +1210,7 @@
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:domain rdf:resource="https://w3id.org/bot#Zone"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
-        <rdfs:comment xml:lang="en">Links a zone to their net floor area.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Links a zone to its net floor area.</rdfs:comment>
         <rdfs:comment xml:lang="nl">Linkt een zone aan zijn netto vloeroppervlakte.</rdfs:comment>
         <rdfs:label xml:lang="en">has net floor area</rdfs:label>
         <rdfs:label xml:lang="nl">heeft netto vloeroppervlakte</rdfs:label>
@@ -1294,10 +1304,6 @@
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:domain rdf:resource="https://w3id.org/reno#Address"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-        <rdfs:comment xml:lang="en">Links an address to the corresponding postal code.</rdfs:comment>
-        <rdfs:comment xml:lang="nl">Linkt een adres aan de bijhorende postcode.</rdfs:comment>
-        <rdfs:label xml:lang="en">has postal code</rdfs:label>
-        <rdfs:label xml:lang="nl">heeft postcode</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -1397,7 +1403,7 @@
         <rdfs:domain rdf:resource="https://w3id.org/bot#Building"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:comment xml:lang="nl">Duidt aan hoeveel ruimtes in het gebouw een hitteprobleem hebben.</rdfs:comment>
-        <rdfs:comment xml:lang="en">Indicates the amount of rooms within the building have a heat issue.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Indicates the number of rooms within the building that have a heat issue.</rdfs:comment>
         <rdfs:label xml:lang="en">has rooms with heat issue</rdfs:label>
         <rdfs:label xml:lang="nl">heeft ruimtes met hitteprobleem</rdfs:label>
     </owl:DatatypeProperty>
@@ -1425,10 +1431,6 @@
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:domain rdf:resource="https://w3id.org/reno#Renovation"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
-        <rdfs:comment xml:lang="en">Links a renovation to its start date. This date can also be in the future to identify a planned renovation.</rdfs:comment>
-        <rdfs:comment xml:lang="nl">Linkt een renovatie aan zijn startdatum. Deze datum kan ook in de toekomst liggen om een geplande renovatie aan te duiden.</rdfs:comment>
-        <rdfs:label xml:lang="en">has start date</rdfs:label>
-        <rdfs:label xml:lang="nl">heeft startdatum</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -1455,10 +1457,6 @@
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:domain rdf:resource="https://w3id.org/reno#State"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
-        <rdfs:comment xml:lang="en">Links a state to the date the state was observed.</rdfs:comment>
-        <rdfs:comment xml:lang="nl">Linkt een staat aan de dag waarop het is waargenomen.</rdfs:comment>
-        <rdfs:label xml:lang="en">has state date</rdfs:label>
-        <rdfs:label xml:lang="nl">heeft staat datum</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -1536,8 +1534,8 @@
         </rdfs:range>
         <rdfs:comment xml:lang="en">Links a state to its corresponding value, on a scale of 1 to 10.</rdfs:comment>
         <rdfs:comment xml:lang="nl">Linkt een staat aan de bijhorende waarde, op een schaal van 1 tot 10.</rdfs:comment>
-        <rdfs:label xml:lang="en">hase state value</rdfs:label>
-        <rdfs:label xml:lang="nl">heeft staat waarde</rdfs:label>
+        <rdfs:label xml:lang="en">has state value</rdfs:label>
+        <rdfs:label xml:lang="nl">heeft staatwaarde</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -1549,10 +1547,6 @@
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:domain rdf:resource="https://w3id.org/reno#Address"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-        <rdfs:comment xml:lang="en">Links an address to the corresponding street.</rdfs:comment>
-        <rdfs:comment xml:lang="nl">Linkt een adres aan de bijhorende straat.</rdfs:comment>
-        <rdfs:label xml:lang="en">has street</rdfs:label>
-        <rdfs:label xml:lang="nl">heeft straat</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -1581,7 +1575,7 @@
         <rdfs:comment xml:lang="en">Links a heating period to its temperature setpoint.</rdfs:comment>
         <rdfs:comment xml:lang="nl">Linkt een verwarmingsperiode aan zijn ingestelde temperatuur.</rdfs:comment>
         <rdfs:label xml:lang="en">has temperature setpoint</rdfs:label>
-        <rdfs:label xml:lang="nl">heeft temperatuur instelpunt</rdfs:label>
+        <rdfs:label xml:lang="nl">heeft temperatuurinstelpunt</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -1607,7 +1601,7 @@
     <owl:DatatypeProperty rdf:about="https://w3id.org/reno#hasUValue">
         <rdfs:domain rdf:resource="https://pi.pauwel.be/voc/buildingelement#BuildingElement"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
-        <rdfs:comment xml:lang="nl">De relatie tussen een bouwelement en zijn U-waarde in W/m²K</rdfs:comment>
+        <rdfs:comment xml:lang="nl">De relatie tussen een bouwelement en zijn U-waarde in W/m²K.</rdfs:comment>
         <rdfs:comment xml:lang="en">The relationship between a building element and its U-value in W/m²K.</rdfs:comment>
         <rdfs:label xml:lang="en">has U-value</rdfs:label>
         <rdfs:label xml:lang="nl">heeft U-waarde</rdfs:label>
@@ -1652,7 +1646,7 @@
         <rdfs:comment xml:lang="en">Links a commodity to its yearly cost.</rdfs:comment>
         <rdfs:comment xml:lang="nl">Linkt een drager aan zijn jaarlijkse kost.</rdfs:comment>
         <rdfs:label xml:lang="en">has yearly cost</rdfs:label>
-        <rdfs:label xml:lang="nl">heeft jaarlijkste kost</rdfs:label>
+        <rdfs:label xml:lang="nl">heeft jaarlijkse kost</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -1664,7 +1658,7 @@
         <rdfs:domain rdf:resource="https://saref.etsi.org/saref4bldg/SolarDevice"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
         <rdfs:comment xml:lang="en">Links a solar device to its yearly production.</rdfs:comment>
-        <rdfs:comment xml:lang="nl">Linkt een zonne apparaat aan zijn jaarlijkse productie.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">Linkt een zonneapparaat aan zijn jaarlijkse productie.</rdfs:comment>
         <rdfs:label xml:lang="en">has yearly production</rdfs:label>
         <rdfs:label xml:lang="nl">heeft jaarlijkse productie</rdfs:label>
     </owl:DatatypeProperty>
@@ -1708,7 +1702,7 @@
         <rdfs:domain rdf:resource="https://w3id.org/bot#Site"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
         <rdfs:comment xml:lang="nl">Geeft aan of een terrein in een beschermde zone ligt of niet.</rdfs:comment>
-        <rdfs:comment xml:lang="en">Indicates whether or not the site is located in a protected area or not.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Indicates whether or not the site is located in a protected area.</rdfs:comment>
         <rdfs:label xml:lang="nl">in beschermde zone</rdfs:label>
         <rdfs:label xml:lang="en">in protected area</rdfs:label>
     </owl:DatatypeProperty>
@@ -1719,10 +1713,10 @@
 
 
     <owl:DatatypeProperty rdf:about="https://w3id.org/reno#isAfraidRenovationCausesDistraction">
-        <rdfs:domain rdf:resource="http://xmlns.com/foaf/spec/Person"/>
+        <rdfs:domain rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:comment xml:lang="en">Denotes if a person is afraid a renovation causes distraction based on the Likert scale.</rdfs:comment>
-        <rdfs:comment xml:lang="nl">Duidt aan of een persoon bang is dat een renovatie afleiding veroorzaakt gebaseeerd op de Likert schaal.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">Duidt aan of een persoon bang is dat een renovatie afleiding veroorzaakt gebaseerd op de Likertschaal.</rdfs:comment>
         <rdfs:label xml:lang="en">is afraid renovation causes distraction</rdfs:label>
         <rdfs:label xml:lang="nl">is bang dat renovatie afleiding veroorzaakt</rdfs:label>
     </owl:DatatypeProperty>
@@ -1733,10 +1727,10 @@
 
 
     <owl:DatatypeProperty rdf:about="https://w3id.org/reno#isSureRenovationLeadsToMoreComfort">
-        <rdfs:domain rdf:resource="http://xmlns.com/foaf/spec/Person"/>
+        <rdfs:domain rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:comment xml:lang="en">Denotes if a person is sure a renovation leads to more comfort based on the Likert scale.</rdfs:comment>
-        <rdfs:comment xml:lang="nl">Duidt aan of een persoon zeker is dat een renovatie leidt tot meer comfort gebaseeerd op de Likert schaal.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">Duidt aan of een persoon zeker is dat een renovatie leidt tot meer comfort gebaseerd op de Likertschaal.</rdfs:comment>
         <rdfs:label xml:lang="en">is sure renovation leads to more comfort</rdfs:label>
         <rdfs:label xml:lang="nl">is zeker dat renovatie leidt tot meer comfort</rdfs:label>
     </owl:DatatypeProperty>
@@ -1747,10 +1741,10 @@
 
 
     <owl:DatatypeProperty rdf:about="https://w3id.org/reno#isUnsureAboutSavingsOfRenovation">
-        <rdfs:domain rdf:resource="http://xmlns.com/foaf/spec/Person"/>
+        <rdfs:domain rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:comment xml:lang="en">Denotes if a person is unsure about the savings of a renovation based on the Likert scale.</rdfs:comment>
-        <rdfs:comment xml:lang="nl">Duidt aan of een persoon onzeker is over de besparingen van een renovatie gebaseeerd op de Likert schaal.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">Duidt aan of een persoon onzeker is over de besparingen van een renovatie gebaseerd op de Likertschaal.</rdfs:comment>
         <rdfs:label xml:lang="nl">is onzeker over besparingen van renovatie</rdfs:label>
         <rdfs:label xml:lang="en">is unsure about savings of renovation</rdfs:label>
     </owl:DatatypeProperty>
@@ -1764,10 +1758,6 @@
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:domain rdf:resource="https://w3id.org/reno#EnergyPerformanceCertificate"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
-        <rdfs:comment xml:lang="en">Links the energy performance certificate to the date until which it is valid.</rdfs:comment>
-        <rdfs:comment xml:lang="nl">Linkt het energieprestatiecertificaat aan de dag tot wanneer het geldig is.</rdfs:comment>
-        <rdfs:label xml:lang="nl">is geldig tot</rdfs:label>
-        <rdfs:label xml:lang="en">is valid until</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -1778,10 +1768,6 @@
     <owl:DatatypeProperty rdf:about="https://w3id.org/reno#ownerSince">
         <rdfs:domain rdf:resource="https://w3id.org/reno#Owner"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#gYear"/>
-        <rdfs:comment xml:lang="en">Links a person to the year in which they became owner of the building.</rdfs:comment>
-        <rdfs:comment xml:lang="nl">Linkt een persoon aan het jaar waarin ze eigenaar van het gebouw werden.</rdfs:comment>
-        <rdfs:label xml:lang="nl">eigenaar sinds</rdfs:label>
-        <rdfs:label xml:lang="en">owner since</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -1792,7 +1778,7 @@
     <owl:DatatypeProperty rdf:about="https://w3id.org/reno#ownerUntil">
         <rdfs:domain rdf:resource="https://w3id.org/reno#Owner"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#gYear"/>
-        <rdfs:comment xml:lang="en">Links a person to the year until which they owned the building</rdfs:comment>
+        <rdfs:comment xml:lang="en">Links a person to the year until which they owned the building.</rdfs:comment>
         <rdfs:comment xml:lang="nl">Linkt een persoon aan het jaar tot wanneer ze eigenaar van het gebouw waren.</rdfs:comment>
         <rdfs:label xml:lang="nl">eigenaar tot</rdfs:label>
         <rdfs:label xml:lang="en">owner until</rdfs:label>
@@ -1822,10 +1808,10 @@
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:domain rdf:resource="https://w3id.org/bot#Site"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
-        <rdfs:comment xml:lang="nl">Geeft aan of een terrein potentieel heeft om een verticale geothermisch boring uit te voeren.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">Geeft aan of een terrein potentieel heeft om een verticale geothermische boring uit te voeren.</rdfs:comment>
         <rdfs:comment xml:lang="en">Indicates whether or not a site has potential to perform a vertical geothermal drilling.</rdfs:comment>
         <rdfs:label xml:lang="en">potential for vertical geothermal drilling</rdfs:label>
-        <rdfs:label xml:lang="nl">potentieel voor verticale geothermisch boring</rdfs:label>
+        <rdfs:label xml:lang="nl">potentieel voor verticale geothermische boring</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -1851,10 +1837,6 @@
     <owl:DatatypeProperty rdf:about="https://w3id.org/reno#residentSince">
         <rdfs:domain rdf:resource="https://w3id.org/reno#Resident"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#gYear"/>
-        <rdfs:comment xml:lang="en">Links a person to the year in which they started inhabiting the building.</rdfs:comment>
-        <rdfs:comment xml:lang="nl">Linkt een persoon aan het jaar waarin ze het gebouw zijn gaan bewonen.</rdfs:comment>
-        <rdfs:label xml:lang="nl">bewoner sinds</rdfs:label>
-        <rdfs:label xml:lang="en">resident since</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -1881,7 +1863,7 @@
         <rdfs:domain rdf:resource="https://w3id.org/reno#Owner"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
         <rdfs:comment xml:lang="nl">Geeft aan of een gebouweigenaar tevreden is met de opbrengst van de geïnstalleerde PV-panelen of niet.</rdfs:comment>
-        <rdfs:comment xml:lang="en">Indicates whether or not a building owner is satisfied with the revenue of the installed PV-panels or not.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Indicates whether or not a building owner is satisfied with the revenue of the installed PV-panels.</rdfs:comment>
         <rdfs:label xml:lang="en">satisfied with revenue PV</rdfs:label>
         <rdfs:label xml:lang="nl">tevreden met opbrengst PV</rdfs:label>
     </owl:DatatypeProperty>
@@ -1900,10 +1882,24 @@
     
 
 
-    <!-- http://xmlns.com/foaf/spec/Person -->
+    <!-- http://bimerr.iot.linkeddata.es/def/material-properties#Material -->
 
 
-    <owl:Class rdf:about="http://xmlns.com/foaf/spec/Person"/>
+    <owl:Class rdf:about="http://bimerr.iot.linkeddata.es/def/material-properties#Material"/>
+    
+
+
+    <!-- http://bimerr.iot.linkeddata.es/def/material-properties#MaterialLayerSet -->
+
+
+    <owl:Class rdf:about="http://bimerr.iot.linkeddata.es/def/material-properties#MaterialLayerSet"/>
+    
+
+
+    <!-- http://xmlns.com/foaf/0.1/Person -->
+
+
+    <owl:Class rdf:about="http://xmlns.com/foaf/0.1/Person"/>
     
 
 
@@ -1912,7 +1908,7 @@
 
     <owl:Class rdf:about="https://saref.etsi.org/core/EnergyCommodity">
         <rdfs:subClassOf rdf:resource="https://saref.etsi.org/core/Commodity"/>
-        <rdfs:comment xml:lang="en">The class of energy commodities</rdfs:comment>
+        <rdfs:comment xml:lang="en">The class of energy commodities.</rdfs:comment>
     </owl:Class>
     
 
@@ -1922,7 +1918,7 @@
 
     <owl:Class rdf:about="https://saref.etsi.org/core/NaturalResourceCommodity">
         <rdfs:subClassOf rdf:resource="https://saref.etsi.org/core/Commodity"/>
-        <rdfs:comment xml:lang="en">The class of natural resource commodities</rdfs:comment>
+        <rdfs:comment xml:lang="en">The class of natural resource commodities.</rdfs:comment>
     </owl:Class>
     
 
@@ -1951,10 +1947,10 @@
                 </owl:intersectionOf>
             </owl:Class>
         </owl:equivalentClass>
-        <rdfs:comment xml:lang="nl">Het A+ label geeft energieprestatiecertificaten aan met een energiescore lager dan 100 kWh/m²year.</rdfs:comment>
-        <rdfs:comment xml:lang="en">The A+ label indicates energy performance certificates which have an energy score of less than 100 kWh/m²year.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">Het A+-label geeft energieprestatiecertificaten aan met een energiescore lager dan 0 kWh/m²jaar.</rdfs:comment>
+        <rdfs:comment xml:lang="en">The A+ label indicates energy performance certificates which have an energy score of less than 0 kWh/m²year.</rdfs:comment>
         <rdfs:label xml:lang="en">A+ label</rdfs:label>
-        <rdfs:label xml:lang="nl">A+ label</rdfs:label>
+        <rdfs:label xml:lang="nl">A+-label</rdfs:label>
     </owl:Class>
     
 
@@ -1986,10 +1982,10 @@
                 </owl:intersectionOf>
             </owl:Class>
         </owl:equivalentClass>
-        <rdfs:comment xml:lang="nl">Het A label geeft energieprestatiecertificaten aan met een energiescore tussen 0 en 100 kWh/m²year.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">Het A-label geeft energieprestatiecertificaten aan met een energiescore tussen 0 en 100 kWh/m²year.</rdfs:comment>
         <rdfs:comment xml:lang="en">The A label indicates energy performance certificates which have an energy score between 0 and 100 kWh/m²year.</rdfs:comment>
         <rdfs:label xml:lang="en">A label</rdfs:label>
-        <rdfs:label xml:lang="nl">A label</rdfs:label>
+        <rdfs:label xml:lang="nl">A-label</rdfs:label>
     </owl:Class>
     
 
@@ -2121,7 +2117,7 @@
         <owl:disjointWith rdf:resource="https://w3id.org/reno#DetachedBuilding"/>
         <owl:disjointWith rdf:resource="https://w3id.org/reno#SemiDetachedBuilding"/>
         <rdfs:comment xml:lang="en">An attached building is a building that shares a wall with other houses on either side.</rdfs:comment>
-        <rdfs:comment xml:lang="nl">Een gesloten bebouwing is een gebouw dat aan weerszijde een muur deelt met andere woningen.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">Een gesloten bebouwing is een gebouw dat aan weerszijden een muur deelt met andere woningen.</rdfs:comment>
         <rdfs:label xml:lang="en">attached building</rdfs:label>
         <rdfs:label xml:lang="nl">gesloten bebouwing</rdfs:label>
     </owl:Class>
@@ -2183,10 +2179,10 @@
                 </owl:intersectionOf>
             </owl:Class>
         </owl:equivalentClass>
-        <rdfs:comment xml:lang="nl">Het B label geeft energieprestatiecertificaten aan met een energiescore tussen 100 en 200 kWh/m²year.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">Het B-label geeft energieprestatiecertificaten aan met een energiescore tussen 100 en 200 kWh/m²year.</rdfs:comment>
         <rdfs:comment xml:lang="en">The B label indicates energy performance certificates which have an energy score between 100 and 200 kWh/m²year.</rdfs:comment>
         <rdfs:label xml:lang="en">B label</rdfs:label>
-        <rdfs:label xml:lang="nl">B label</rdfs:label>
+        <rdfs:label xml:lang="nl">B-label</rdfs:label>
     </owl:Class>
     
 
@@ -2246,10 +2242,10 @@
                 </owl:intersectionOf>
             </owl:Class>
         </owl:equivalentClass>
-        <rdfs:comment xml:lang="nl">Het C label geeft energieprestatiecertificaten aan met een energiescore tussen 200 en 300 kWh/m²year.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">Het C-label geeft energieprestatiecertificaten aan met een energiescore tussen 200 en 300 kWh/m²year.</rdfs:comment>
         <rdfs:comment xml:lang="en">The C label indicates energy performance certificates which have an energy score between 200 and 300 kWh/m²year.</rdfs:comment>
         <rdfs:label xml:lang="en">C label</rdfs:label>
-        <rdfs:label xml:lang="nl">C label</rdfs:label>
+        <rdfs:label xml:lang="nl">C-label</rdfs:label>
     </owl:Class>
     
 
@@ -2288,12 +2284,12 @@
     <owl:Class rdf:about="https://w3id.org/reno#Coal">
         <rdfs:subClassOf rdf:resource="https://saref.etsi.org/core/EnergyCommodity"/>
         <rdfs:subClassOf rdf:resource="https://saref.etsi.org/core/NaturalResourceCommodity"/>
-        <rdfs:comment xml:lang="en">Charcoal is a lightweight black carbon residue produced by strongly heating wood (or other animal and plant materials) in minimal oxygen to remove all water and volatile constituents.</rdfs:comment>
-        <rdfs:comment xml:lang="nl">Houtskool is een lichtgewicht zwart koolstofresidu dat wordt geproduceerd door hout (of andere dierlijke en plantaardige materialen) sterk te verhitten in een minimale hoeveelheid zuurstof om alle water en vluchtige bestanddelen te verwijderen.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Coal is a combustible sedimentary rock that consists mostly of carbon and was formed from plant remains over millions of years.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">Steenkool is een brandbaar sedimentair gesteente dat grotendeels uit koolstof bestaat en gedurende miljoenen jaren uit plantenresten is gevormd.</rdfs:comment>
         <rdfs:label xml:lang="en">coal</rdfs:label>
         <rdfs:label xml:lang="nl">kolen</rdfs:label>
-        <rdfs:seeAlso xml:lang="en">https://en.wikipedia.org/wiki/Charcoal</rdfs:seeAlso>
-        <rdfs:seeAlso xml:lang="nl">https://nl.wikipedia.org/wiki/Houtskool</rdfs:seeAlso>
+        <rdfs:seeAlso xml:lang="en">https://en.wikipedia.org/wiki/Coal</rdfs:seeAlso>
+        <rdfs:seeAlso xml:lang="nl">https://nl.wikipedia.org/wiki/Steenkool</rdfs:seeAlso>
     </owl:Class>
     
 
@@ -2316,9 +2312,9 @@
 
     <owl:Class rdf:about="https://w3id.org/reno#ConnectToHeatGrid">
         <rdfs:subClassOf rdf:resource="https://w3id.org/reno#RenovationSuggestion"/>
-        <rdfs:label xml:lang="en">connect to heatgrid</rdfs:label>
+        <rdfs:label xml:lang="en">connect to heat grid</rdfs:label>
         <rdfs:label xml:lang="nl">sluit aan op warmtenet</rdfs:label>
-        <hasFixedPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">7000</hasFixedPrice>
+        <hasFixedPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7000</hasFixedPrice>
         <hasNuisanceLevel xml:lang="nl">laag</hasNuisanceLevel>
         <hasNuisanceLevel xml:lang="en">low</hasNuisanceLevel>
         <hasPointOfAttention xml:lang="en">Check that your emission system corresponds to the supply and return temperatures of the heat grid.</hasPointOfAttention>
@@ -2374,10 +2370,10 @@
                 </owl:intersectionOf>
             </owl:Class>
         </owl:equivalentClass>
-        <rdfs:comment xml:lang="nl">Het D label geeft energieprestatiecertificaten aan met een energiescore tussen 300 en 400 kWh/m²year.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">Het D-label geeft energieprestatiecertificaten aan met een energiescore tussen 300 en 400 kWh/m²year.</rdfs:comment>
         <rdfs:comment xml:lang="en">The D label indicates energy performance certificates which have an energy score between 300 and 400 kWh/m²year.</rdfs:comment>
         <rdfs:label xml:lang="en">D label</rdfs:label>
-        <rdfs:label xml:lang="nl">D label</rdfs:label>
+        <rdfs:label xml:lang="nl">D-label</rdfs:label>
     </owl:Class>
     
 
@@ -2416,7 +2412,7 @@
 
     <owl:Class rdf:about="https://w3id.org/reno#DoubleGlazing">
         <rdfs:subClassOf rdf:resource="https://w3id.org/reno#WindowGlazingType"/>
-        <rdfs:comment xml:lang="en">Double glazing consists of two glass window panes seperated by a space. It has a better insulating value than single glazing.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Double glazing consists of two glass window panes separated by a space. It has a better insulating value than single glazing.</rdfs:comment>
         <rdfs:comment xml:lang="nl">Dubbele beglazing bestaat uit twee glazen ruiten die van elkaar gescheiden zijn door een ruimte. Het heeft een betere isolatiewaarde dan enkel glas.</rdfs:comment>
         <rdfs:label xml:lang="en">double glazing</rdfs:label>
         <rdfs:label xml:lang="nl">dubbel glas</rdfs:label>
@@ -2453,10 +2449,10 @@
                 </owl:intersectionOf>
             </owl:Class>
         </owl:equivalentClass>
-        <rdfs:comment xml:lang="nl">Het E label geeft energieprestatiecertificaten aan met een energiescore tussen 400 en 500 kWh/m²year.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">Het E-label geeft energieprestatiecertificaten aan met een energiescore tussen 400 en 500 kWh/m²year.</rdfs:comment>
         <rdfs:comment xml:lang="en">The E label indicates energy performance certificates which have an energy score between 400 and 500 kWh/m²year.</rdfs:comment>
         <rdfs:label xml:lang="en">E label</rdfs:label>
-        <rdfs:label xml:lang="nl">E label</rdfs:label>
+        <rdfs:label xml:lang="nl">E-label</rdfs:label>
     </owl:Class>
     
 
@@ -2521,14 +2517,14 @@
 
 
     <owl:Class rdf:about="https://w3id.org/reno#EnergyExpert">
-        <rdfs:subClassOf rdf:resource="http://xmlns.com/foaf/spec/Person"/>
+        <rdfs:subClassOf rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="https://w3id.org/reno#isCreatorOf"/>
                 <owl:someValuesFrom rdf:resource="https://w3id.org/reno#EnergyPerformanceCertificate"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <rdfs:comment xml:lang="en">An energy expert is a person who is authorised to create an energy performance certificate</rdfs:comment>
+        <rdfs:comment xml:lang="en">An energy expert is a person who is authorised to create an energy performance certificate.</rdfs:comment>
         <rdfs:comment xml:lang="nl">Een energiedeskundige is een persoon die gemachtigd is om een energieprestatiecertificaat op te stellen.</rdfs:comment>
         <rdfs:label xml:lang="nl">energiedeskundige</rdfs:label>
         <rdfs:label xml:lang="en">energy expert</rdfs:label>
@@ -2543,12 +2539,6 @@
     <owl:Class rdf:about="https://w3id.org/reno#EnergyPerformanceCertificate">
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="https://w3id.org/reno#hasCreator"/>
-                <owl:someValuesFrom rdf:resource="https://w3id.org/reno#EnergyExpert"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
                 <owl:onProperty rdf:resource="https://w3id.org/reno#hasCertificateNumber"/>
                 <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
             </owl:Restriction>
@@ -2561,8 +2551,8 @@
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="https://w3id.org/reno#hasEnergyScore"/>
-                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+                <owl:onProperty rdf:resource="https://w3id.org/reno#hasCreator"/>
+                <owl:someValuesFrom rdf:resource="https://w3id.org/reno#EnergyExpert"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
@@ -2571,7 +2561,13 @@
                 <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <rdfs:comment xml:lang="en">A energy performance certificate (EPC) is a document that summarises the energy efficiency of buildings or building units.</rdfs:comment>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/reno#hasEnergyScore"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="en">An energy performance certificate (EPC) is a document that summarises the energy efficiency of buildings or building units.</rdfs:comment>
         <rdfs:comment xml:lang="nl">Een energieprestatiecertificaat (EPC) is een document dat weergeeft hoe energiezuinig een gebouw of gebouweenheid is.</rdfs:comment>
         <rdfs:label xml:lang="nl">energieprestatiecertificaat</rdfs:label>
         <rdfs:label xml:lang="en">energy performance certificate</rdfs:label>
@@ -2586,9 +2582,9 @@
 
     <owl:Class rdf:about="https://w3id.org/reno#EnergyReductionMotivation">
         <rdfs:subClassOf rdf:resource="https://w3id.org/reno#Motivation"/>
-        <rdfs:comment xml:lang="nl">The energie vermindering motivatie van een persoon is de motivatie waarom een persoon zijn energieverbruik wil verlagen.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">De energieverminderingsmotivatie van een persoon is de motivatie waarom een persoon zijn energieverbruik wil verlagen.</rdfs:comment>
         <rdfs:comment xml:lang="en">The energy reduction motivation of a person is the motivation why a person wants to reduce their energy consumption.</rdfs:comment>
-        <rdfs:label xml:lang="nl">energie vermindering motivatie</rdfs:label>
+        <rdfs:label xml:lang="nl">energieverminderingsmotivatie</rdfs:label>
         <rdfs:label xml:lang="en">energy reduction motivation</rdfs:label>
     </owl:Class>
     
@@ -2631,10 +2627,10 @@
                 </owl:intersectionOf>
             </owl:Class>
         </owl:equivalentClass>
-        <rdfs:comment xml:lang="nl">Het F label geeft energieprestatiecertificaten aan met een energiescore hoger dan 500 kWh/m²year.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">Het F-label geeft energieprestatiecertificaten aan met een energiescore hoger dan 500 kWh/m²year.</rdfs:comment>
         <rdfs:comment xml:lang="en">The F label indicates energy performance certificates which have an energy score of more than 500 kWh/m²year.</rdfs:comment>
         <rdfs:label xml:lang="en">F label</rdfs:label>
-        <rdfs:label xml:lang="nl">F label</rdfs:label>
+        <rdfs:label xml:lang="nl">F-label</rdfs:label>
     </owl:Class>
     
 
@@ -2754,7 +2750,7 @@
 
     <owl:Class rdf:about="https://w3id.org/reno#FullBrickWall">
         <rdfs:subClassOf rdf:resource="https://pi.pauwel.be/voc/buildingelement#Wall"/>
-        <rdfs:comment xml:lang="en">A full brick wall is a wall that has the thickness of the length of the stone</rdfs:comment>
+        <rdfs:comment xml:lang="en">A full brick wall is a wall that has the thickness of the length of the stone.</rdfs:comment>
         <rdfs:comment xml:lang="nl">Een volsteense muur is een muur die de dikte heeft van de lengte van de steen.</rdfs:comment>
         <rdfs:label xml:lang="en">full brick wall</rdfs:label>
         <rdfs:label xml:lang="nl">volsteense muur</rdfs:label>
@@ -2767,7 +2763,7 @@
 
     <owl:Class rdf:about="https://w3id.org/reno#FullFloor">
         <rdfs:subClassOf rdf:resource="https://pi.pauwel.be/voc/buildingelement#Slab-FLOOR"/>
-        <rdfs:comment xml:lang="en">A full floor is a floor slab in contact with the ground over its entire surface</rdfs:comment>
+        <rdfs:comment xml:lang="en">A full floor is a floor slab in contact with the ground over its entire surface.</rdfs:comment>
         <rdfs:comment xml:lang="nl">Een vloer op volle grond is een vloerplaat die over zijn volledige oppervlakte in contact is met de grond.</rdfs:comment>
         <rdfs:label xml:lang="en">full floor</rdfs:label>
         <rdfs:label xml:lang="nl">vloer op volle grond</rdfs:label>
@@ -2886,12 +2882,12 @@
         <rdfs:label xml:lang="nl">isoleer zoldervloer</rdfs:label>
         <hasNuisanceLevel xml:lang="nl">laag</hasNuisanceLevel>
         <hasNuisanceLevel xml:lang="en">low</hasNuisanceLevel>
-        <hasPointOfAttention xml:lang="en">In many cases, a vapour barries is necessary when insulating the attic floor. Condensation problems can occur without a vapour barrier. Always install the vapour barrier on the warm side of the insulation.</hasPointOfAttention>
+        <hasPointOfAttention xml:lang="en">In many cases, a vapour barrier is necessary when insulating the attic floor. Condensation problems can occur without a vapour barrier. Always install the vapour barrier on the warm side of the insulation.</hasPointOfAttention>
         <hasPointOfAttention xml:lang="nl">In veel gevallen is een dampscherm noodzakelijk bij het isoleren van de zoldervloer. Zonder een dampscherm kunnen zich condensatieproblemen voordoen. Plaats het dampscherm steeds aan de warme zijde van de isolatie.</hasPointOfAttention>
         <hasPointOfAttention xml:lang="nl">Niet elk type isolatie is beloopbaar. Afhankelijk van uw situatie, kan beloopbare isolatie de voorkeur krijgen.</hasPointOfAttention>
         <hasPointOfAttention xml:lang="en">Not every type of insulation is walkable. Depending on your situation, walkable insulation may be preferred.</hasPointOfAttention>
         <hasPriceUnit rdf:resource="http://qudt.org/vocab/unit/PER-M2"/>
-        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">60</hasUnitPrice>
+        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">60</hasUnitPrice>
         <ordering rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">31</ordering>
         <permitNeeded xml:lang="nl">niet nodig (Vlaanderen)</permitNeeded>
         <permitNeeded xml:lang="en">not necessary (Flanders)</permitNeeded>
@@ -2913,7 +2909,7 @@
         <hasPointOfAttention xml:lang="en">Opt for an inverted roof structure, not a cold roof. Place the insulation on top of the roof covering, do not insulate the flat roof on the inside.</hasPointOfAttention>
         <hasPointOfAttention xml:lang="nl">Opteer voor een omgekeerde dakopbouw, niet voor een koud dak. Plaats de isolatie dus bovenop de dakbedekking, isoleer het plat dak niet aan de binnenzijde.</hasPointOfAttention>
         <hasPriceUnit rdf:resource="http://qudt.org/vocab/unit/PER-M2"/>
-        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">50</hasUnitPrice>
+        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">50</hasUnitPrice>
         <ordering rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">25</ordering>
         <permitNeeded xml:lang="nl">enkel indien dikte totaal pakket &gt;26cm (Vlaanderen)</permitNeeded>
         <permitNeeded xml:lang="en">only if thickness of total pack &gt;26cm (Flanders)</permitNeeded>
@@ -2933,7 +2929,7 @@
         <hasNuisanceLevel xml:lang="nl">laag</hasNuisanceLevel>
         <hasNuisanceLevel xml:lang="en">low</hasNuisanceLevel>
         <hasPriceUnit rdf:resource="http://qudt.org/vocab/unit/PER-M2"/>
-        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">30</hasUnitPrice>
+        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">30</hasUnitPrice>
         <ordering rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">49</ordering>
         <permitNeeded xml:lang="nl">niet nodig (Vlaanderen)</permitNeeded>
         <permitNeeded xml:lang="en">not necessary (Flanders)</permitNeeded>
@@ -2952,12 +2948,12 @@
         <rdfs:label xml:lang="nl">isoleer hellend dak</rdfs:label>
         <hasNuisanceLevel xml:lang="nl">laag</hasNuisanceLevel>
         <hasNuisanceLevel xml:lang="en">low</hasNuisanceLevel>
-        <hasPointOfAttention xml:lang="nl">Besteed extra aandacht bij de plaatsing van het onderdak, zodat dit volledig lucht- en waterdicht wordt uitgevoerd.</hasPointOfAttention>
+        <hasPointOfAttention xml:lang="nl">Besteed extra aandacht aan de plaatsing van het onderdak, zodat dit volledig lucht- en waterdicht wordt uitgevoerd.</hasPointOfAttention>
         <hasPointOfAttention xml:lang="en">Condensation problems can occur without a vapour barrier. Always install the vapour barrier on the warm side of the insulation.</hasPointOfAttention>
         <hasPointOfAttention xml:lang="en">Pay extra attention when installing the roof underlayment so that it is completely air- and watertight.</hasPointOfAttention>
         <hasPointOfAttention xml:lang="nl">Zonder een dampscherm kunnen zich condensatieproblemen voordoen. Plaats het dampscherm steeds aan de warme zijde van de isolatie.</hasPointOfAttention>
         <hasPriceUnit rdf:resource="http://qudt.org/vocab/unit/PER-M2"/>
-        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">60</hasUnitPrice>
+        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">60</hasUnitPrice>
         <ordering rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">28</ordering>
         <permitNeeded xml:lang="nl">niet nodig (Vlaanderen)</permitNeeded>
         <permitNeeded xml:lang="en">not necessary (Flanders)</permitNeeded>
@@ -2979,7 +2975,7 @@
         <hasPointOfAttention xml:lang="en">Have an inspection carried out by a contractor, who can determine whether the cavity wall is suitable for injecting insulation. Namely, it should be checked whether the cavity is wide enough, whether there is no contamination in the cavity, whether the cladding is vapour-permeable enough, etc.</hasPointOfAttention>
         <hasPointOfAttention xml:lang="nl">Laat een inspectie uitvoeren door een aannemer, die kan bepalen of de spouwmuur geschikt is om isolatie in te spuiten. Er moet namelijk nagegaan worden of de spouw breed genoeg is, of er geen vervuiling in de spouw is, of de gevelbekleding dampopen genoeg is, etc.</hasPointOfAttention>
         <hasPriceUnit rdf:resource="http://qudt.org/vocab/unit/PER-M2"/>
-        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">22</hasUnitPrice>
+        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">22</hasUnitPrice>
         <ordering rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">34</ordering>
         <permitNeeded xml:lang="nl">niet nodig (Vlaanderen)</permitNeeded>
         <permitNeeded xml:lang="en">not necessary (Flanders)</permitNeeded>
@@ -3001,7 +2997,7 @@
         <hasPointOfAttention xml:lang="nl">Niet elk type gevelbekleding zal mogelijk zijn, afhankelijk van de positie van de rooilijn en de richtlijnen van de gemeente.</hasPointOfAttention>
         <hasPointOfAttention xml:lang="en">Not every type of cladding will be possible, depending on the position of the building line and the council&apos;s guidelines.</hasPointOfAttention>
         <hasPriceUnit rdf:resource="http://qudt.org/vocab/unit/PER-M2"/>
-        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">200</hasUnitPrice>
+        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">200</hasUnitPrice>
         <ordering rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">40</ordering>
         <permitNeeded xml:lang="nl">enkel indien dikte totaal pakket &gt;26cm of de rooilijn wordt overgeschreden (Vlaanderen)</permitNeeded>
         <permitNeeded xml:lang="en">only if thickness of total pack &gt;26cm or the building line is overrun (Flanders)</permitNeeded>
@@ -3025,7 +3021,7 @@
         <hasPointOfAttention xml:lang="en">Sockets, pipes and radiators against the outer walls will have to be relocated.</hasPointOfAttention>
         <hasPointOfAttention xml:lang="nl">Stopcontacten, leidingen en radiatoren tegen de buitenwanden zullen verplaatst moeten worden.</hasPointOfAttention>
         <hasPriceUnit rdf:resource="http://qudt.org/vocab/unit/PER-M2"/>
-        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">150</hasUnitPrice>
+        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">150</hasUnitPrice>
         <ordering rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">37</ordering>
         <permitNeeded xml:lang="nl">niet nodig (Vlaanderen)</permitNeeded>
         <permitNeeded xml:lang="en">not necessary (Flanders)</permitNeeded>
@@ -3148,10 +3144,24 @@
                             </owl:Restriction>
                         </owl:someValuesFrom>
                     </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://bimerr.iot.linkeddata.es/def/material-properties#hasMaterialLayer"/>
+                        <owl:allValuesFrom>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://bimerr.iot.linkeddata.es/def/material-properties#hasMaterial"/>
+                                <owl:allValuesFrom>
+                                    <owl:Restriction>
+                                        <owl:onProperty rdf:resource="https://w3id.org/reno#containsAsbestos"/>
+                                        <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</owl:hasValue>
+                                    </owl:Restriction>
+                                </owl:allValuesFrom>
+                            </owl:Restriction>
+                        </owl:allValuesFrom>
+                    </owl:Restriction>
                 </owl:intersectionOf>
             </owl:Class>
         </owl:equivalentClass>
-        <rdfs:comment xml:lang="en">An not asbestos containing element is an element where none of the materials contains asbestos.</rdfs:comment>
+        <rdfs:comment xml:lang="en">A non-asbestos-containing element is an element where none of the materials contains asbestos.</rdfs:comment>
         <rdfs:comment xml:lang="nl">Een niet asbesthoudend element is een element waarvan geen van de materialen asbest bevat.</rdfs:comment>
         <rdfs:label xml:lang="nl">niet asbesthoudend</rdfs:label>
         <rdfs:label xml:lang="en">not asbestos containing</rdfs:label>
@@ -3217,8 +3227,8 @@
 
     <owl:Class rdf:about="https://w3id.org/reno#OtherMotivation">
         <rdfs:subClassOf rdf:resource="https://w3id.org/reno#RenovationMotivation"/>
-        <rdfs:comment xml:lang="nl">Wanneer de eigenaar zijn woning wil renoveren zonder concrete motivatie.</rdfs:comment>
-        <rdfs:comment xml:lang="en">When the owner wants to renovate their property without any concrete motivation.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">Wanneer de eigenaar zijn woning wil renoveren om een andere reden dan de opgelijste renovatiemotivaties.</rdfs:comment>
+        <rdfs:comment xml:lang="en">When the owner wants to renovate their property for a motivation other than the listed renovation motivations.</rdfs:comment>
         <rdfs:label xml:lang="nl">andere motivatie</rdfs:label>
         <rdfs:label xml:lang="en">other motivation</rdfs:label>
     </owl:Class>
@@ -3229,7 +3239,13 @@
 
 
     <owl:Class rdf:about="https://w3id.org/reno#Owner">
-        <rdfs:subClassOf rdf:resource="http://xmlns.com/foaf/spec/Person"/>
+        <rdfs:subClassOf rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/reno#hasDesiredEPCLabel"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="https://w3id.org/reno#isOwnerOf"/>
@@ -3238,8 +3254,8 @@
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="https://w3id.org/reno#hasDesiredEPCLabel"/>
-                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+                <owl:onProperty rdf:resource="https://w3id.org/reno#ownerSince"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#gYear"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
@@ -3258,18 +3274,6 @@
             <owl:Restriction>
                 <owl:onProperty rdf:resource="https://w3id.org/reno#inFavourOfPVInGarden"/>
                 <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://w3id.org/reno#ownerSince"/>
-                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#gYear"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://w3id.org/reno#ownerUntil"/>
-                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#gYear"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
@@ -3323,12 +3327,12 @@
     <owl:Class rdf:about="https://w3id.org/reno#PlaceAirAirHeatpump">
         <rdfs:subClassOf rdf:resource="https://w3id.org/reno#RenovationSuggestion"/>
         <rdfs:label xml:lang="nl">plaats lucht-lucht warmtepomp</rdfs:label>
-        <rdfs:label xml:lang="en">place air-air heatpump</rdfs:label>
-        <hasFixedPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2000</hasFixedPrice>
+        <rdfs:label xml:lang="en">place air-air heat pump</rdfs:label>
+        <hasFixedPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2000</hasFixedPrice>
         <hasNuisanceLevel xml:lang="nl">matig</hasNuisanceLevel>
         <hasNuisanceLevel xml:lang="en">moderate</hasNuisanceLevel>
-        <hasPriceUnit rdf:resource="http://qudt.org/schema/qudt/PER-M2"/>
-        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">35</hasUnitPrice>
+        <hasPriceUnit rdf:resource="http://qudt.org/vocab/unit/PER-M2"/>
+        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">35</hasUnitPrice>
         <ordering rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">58</ordering>
         <permitNeeded xml:lang="nl">niet nodig indien de bovengrondse onderdelen minstens 2m verwijderd zijn van de perceelsgrens (Vlaanderen)</permitNeeded>
         <permitNeeded xml:lang="en">not necessary if the above-ground parts are at least 2m away from the parcel boundary (Flanders)</permitNeeded>
@@ -3344,12 +3348,12 @@
     <owl:Class rdf:about="https://w3id.org/reno#PlaceAirWaterHeatpump">
         <rdfs:subClassOf rdf:resource="https://w3id.org/reno#RenovationSuggestion"/>
         <rdfs:label xml:lang="nl">plaats lucht-water warmtepomp</rdfs:label>
-        <rdfs:label xml:lang="en">place air-water heatpump</rdfs:label>
-        <hasFixedPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">8000</hasFixedPrice>
+        <rdfs:label xml:lang="en">place air-water heat pump</rdfs:label>
+        <hasFixedPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8000</hasFixedPrice>
         <hasNuisanceLevel xml:lang="nl">matig</hasNuisanceLevel>
         <hasNuisanceLevel xml:lang="en">moderate</hasNuisanceLevel>
-        <hasPriceUnit rdf:resource="http://qudt.org/schema/qudt/PER-M2"/>
-        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">35</hasUnitPrice>
+        <hasPriceUnit rdf:resource="http://qudt.org/vocab/unit/PER-M2"/>
+        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">35</hasUnitPrice>
         <ordering rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">67</ordering>
         <permitNeeded xml:lang="nl">niet nodig indien de bovengrondse onderdelen minstens 2m verwijderd zijn van de perceelsgrens (Vlaanderen)</permitNeeded>
         <permitNeeded xml:lang="en">not necessary if the above-ground parts are at least 2m away from the parcel boundary (Flanders)</permitNeeded>
@@ -3365,12 +3369,12 @@
     <owl:Class rdf:about="https://w3id.org/reno#PlaceAirWaterHeatpumpWithCooling">
         <rdfs:subClassOf rdf:resource="https://w3id.org/reno#RenovationSuggestion"/>
         <rdfs:label xml:lang="nl">plaats lucht-water warmtepomp met koeling</rdfs:label>
-        <rdfs:label xml:lang="en">place air-water heatpump with cooling</rdfs:label>
-        <hasFixedPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">9000</hasFixedPrice>
+        <rdfs:label xml:lang="en">place air-water heat pump with cooling</rdfs:label>
+        <hasFixedPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">9000</hasFixedPrice>
         <hasNuisanceLevel xml:lang="nl">matig</hasNuisanceLevel>
         <hasNuisanceLevel xml:lang="en">moderate</hasNuisanceLevel>
-        <hasPriceUnit rdf:resource="http://qudt.org/schema/qudt/PER-M2"/>
-        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">35</hasUnitPrice>
+        <hasPriceUnit rdf:resource="http://qudt.org/vocab/unit/PER-M2"/>
+        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">35</hasUnitPrice>
         <ordering rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">73</ordering>
         <permitNeeded xml:lang="nl">niet nodig indien de bovengrondse onderdelen minstens 2m verwijderd zijn van de perceelsgrens (Vlaanderen)</permitNeeded>
         <permitNeeded xml:lang="en">not necessary if the above-ground parts are at least 2m away from the parcel boundary (Flanders)</permitNeeded>
@@ -3386,8 +3390,8 @@
     <owl:Class rdf:about="https://w3id.org/reno#PlaceAirconditioning">
         <rdfs:subClassOf rdf:resource="https://w3id.org/reno#RenovationSuggestion"/>
         <rdfs:label xml:lang="nl">plaats airconditioning</rdfs:label>
-        <rdfs:label xml:lang="en">place airconditioning</rdfs:label>
-        <hasFixedPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1000</hasFixedPrice>
+        <rdfs:label xml:lang="en">place air conditioning</rdfs:label>
+        <hasFixedPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1000</hasFixedPrice>
         <hasNuisanceLevel xml:lang="nl">laag</hasNuisanceLevel>
         <hasNuisanceLevel xml:lang="en">low</hasNuisanceLevel>
         <ordering rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">82</ordering>
@@ -3405,12 +3409,12 @@
     <owl:Class rdf:about="https://w3id.org/reno#PlaceGeothermalHeatpumpHorizontal">
         <rdfs:subClassOf rdf:resource="https://w3id.org/reno#RenovationSuggestion"/>
         <rdfs:label xml:lang="nl">plaats horizontale geothermische warmtepomp</rdfs:label>
-        <rdfs:label xml:lang="en">place horizontal geothermal heatpump</rdfs:label>
-        <hasFixedPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">14000</hasFixedPrice>
+        <rdfs:label xml:lang="en">place horizontal geothermal heat pump</rdfs:label>
+        <hasFixedPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">14000</hasFixedPrice>
         <hasNuisanceLevel xml:lang="nl">matig</hasNuisanceLevel>
         <hasNuisanceLevel xml:lang="en">moderate</hasNuisanceLevel>
-        <hasPriceUnit rdf:resource="http://qudt.org/schema/qudt/PER-M2"/>
-        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">50</hasUnitPrice>
+        <hasPriceUnit rdf:resource="http://qudt.org/vocab/unit/PER-M2"/>
+        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">50</hasUnitPrice>
         <ordering rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">64</ordering>
         <permitNeeded xml:lang="nl">niet nodig (Vlaanderen)</permitNeeded>
         <permitNeeded xml:lang="en">not necessary (Flanders)</permitNeeded>
@@ -3426,15 +3430,15 @@
     <owl:Class rdf:about="https://w3id.org/reno#PlaceGeothermalHeatpumpVertical">
         <rdfs:subClassOf rdf:resource="https://w3id.org/reno#RenovationSuggestion"/>
         <rdfs:label xml:lang="nl">plaats verticale geothermische warmtepomp</rdfs:label>
-        <rdfs:label xml:lang="en">place vertical geothermal heatpump</rdfs:label>
-        <hasFixedPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">15000</hasFixedPrice>
+        <rdfs:label xml:lang="en">place vertical geothermal heat pump</rdfs:label>
+        <hasFixedPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">15000</hasFixedPrice>
         <hasNuisanceLevel xml:lang="nl">matig</hasNuisanceLevel>
         <hasNuisanceLevel xml:lang="en">moderate</hasNuisanceLevel>
-        <hasPriceUnit rdf:resource="http://qudt.org/schema/qudt/PER-M2"/>
-        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">50</hasUnitPrice>
+        <hasPriceUnit rdf:resource="http://qudt.org/vocab/unit/PER-M2"/>
+        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">50</hasUnitPrice>
         <ordering rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">61</ordering>
-        <permitNeeded xml:lang="nl">meldings- of vergunningsplicht is afhankelijk van diepte boring, bodemkenmerken en grondwater(Vlaanderen)</permitNeeded>
-        <permitNeeded xml:lang="en">reporting or permit requirement depends on depth of drilling, soil characteristics and groundwater(Flanders)</permitNeeded>
+        <permitNeeded xml:lang="nl">meldings- of vergunningsplicht is afhankelijk van diepte boring, bodemkenmerken en grondwater (Vlaanderen)</permitNeeded>
+        <permitNeeded xml:lang="en">reporting or permit requirement depends on depth of drilling, soil characteristics and groundwater (Flanders)</permitNeeded>
         <requiresMultiPhase xml:lang="en">maybe, depending on the system</requiresMultiPhase>
         <requiresMultiPhase xml:lang="nl">mogelijks, afhankelijk van het systeem</requiresMultiPhase>
     </owl:Class>
@@ -3447,8 +3451,8 @@
     <owl:Class rdf:about="https://w3id.org/reno#PlaceHeatPumpBoiler">
         <rdfs:subClassOf rdf:resource="https://w3id.org/reno#RenovationSuggestion"/>
         <rdfs:label xml:lang="nl">plaats warmtepompboiler</rdfs:label>
-        <rdfs:label xml:lang="en">place heatpumpboiler</rdfs:label>
-        <hasFixedPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4000</hasFixedPrice>
+        <rdfs:label xml:lang="en">place heat pump boiler</rdfs:label>
+        <hasFixedPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4000</hasFixedPrice>
         <hasNuisanceLevel xml:lang="nl">matig</hasNuisanceLevel>
         <hasNuisanceLevel xml:lang="en">moderate</hasNuisanceLevel>
         <ordering rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">76</ordering>
@@ -3470,7 +3474,7 @@
         <hasNuisanceLevel xml:lang="nl">matig</hasNuisanceLevel>
         <hasNuisanceLevel xml:lang="en">moderate</hasNuisanceLevel>
         <hasPriceUnit rdf:resource="http://qudt.org/vocab/unit/PER-M2"/>
-        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">100</hasUnitPrice>
+        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">100</hasUnitPrice>
         <ordering rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">70</ordering>
         <permitNeeded xml:lang="nl">niet nodig (Vlaanderen)</permitNeeded>
         <permitNeeded xml:lang="en">not necessary (Flanders)</permitNeeded>
@@ -3490,7 +3494,7 @@
         <hasNuisanceLevel xml:lang="nl">laag</hasNuisanceLevel>
         <hasNuisanceLevel xml:lang="en">low</hasNuisanceLevel>
         <hasPriceUnit rdf:resource="http://qudt.org/vocab/unit/PER-M2"/>
-        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">275</hasUnitPrice>
+        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">275</hasUnitPrice>
         <ordering rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">88</ordering>
         <permitNeeded xml:lang="nl">niet nodig (Vlaanderen)</permitNeeded>
         <permitNeeded xml:lang="en">not necessary (Flanders)</permitNeeded>
@@ -3510,11 +3514,11 @@
         <hasNuisanceLevel xml:lang="nl">laag</hasNuisanceLevel>
         <hasNuisanceLevel xml:lang="en">low</hasNuisanceLevel>
         <hasPointOfAttention xml:lang="nl">Aangezien PV-panelen aan de dakconstructie worden bevestigd, is het cruciaal om eerst het aanwezige asbest in het dak te verwijderen. Het plaatsen van zonnepanelen op een gebouw met een asbesthoudende dakbekleding of een asbesthoudend onderdak is verboden.</hasPointOfAttention>
-        <hasPointOfAttention xml:lang="nl">Bekijk op de Zonnekaart of uw dak goed georiënteerd is en voldoende zonlicht opvangt. De opbrengst is het grootst als uw panelen naar het zuiden gericht zijn (zuid-oost tot zuid-west) onder een hoek van 30° tot 50°. De opbrengst van zonnepanelen daalt bij schaduw van gebouwen, schoorstenen of bomen.</hasPointOfAttention>
+        <hasPointOfAttention xml:lang="nl">Bekijk op de Zonnekaart of uw dak goed georiënteerd is en voldoende zonlicht opvangt. De opbrengst is het grootst als uw panelen naar het zuiden gericht zijn (zuidoost tot zuidwest) onder een hoek van 30° tot 50°. De opbrengst van zonnepanelen daalt bij schaduw van gebouwen, schoorstenen of bomen.</hasPointOfAttention>
         <hasPointOfAttention xml:lang="en">Check on the &apos;Zonnekaart&apos; whether your roof is properly oriented and captures enough sunlight. The yield is greatest if your panels face south (south-east to south-west) at an angle of 30° to 50°. The yield of solar panels decreases when shaded by buildings, chimneys or trees.</hasPointOfAttention>
         <hasPointOfAttention xml:lang="en">Since PV panels are attached to the roof structure, it is crucial to remove any asbestos present in the roof first. Installing solar panels on a building with an asbestos-containing roof covering or an asbestos-containing sub-roof is prohibited.</hasPointOfAttention>
         <hasPriceUnit rdf:resource="http://qudt.org/vocab/unit/PER-M2"/>
-        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">275</hasUnitPrice>
+        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">275</hasUnitPrice>
         <ordering rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">85</ordering>
         <permitNeeded xml:lang="nl">niet nodig indien de panelen in hetzelfde vlak zitten (Vlaanderen)</permitNeeded>
         <permitNeeded xml:lang="en">not necessary if the panels are in the same plane (Flanders)</permitNeeded>
@@ -3533,10 +3537,10 @@
         <rdfs:label xml:lang="en">place roof underlayment</rdfs:label>
         <hasNuisanceLevel xml:lang="nl">laag</hasNuisanceLevel>
         <hasNuisanceLevel xml:lang="en">low</hasNuisanceLevel>
-        <hasPointOfAttention xml:lang="nl">Besteed extra aandacht bij de plaatsing van het onderdak, zodat dit volledig lucht- en waterdicht wordt uitgevoerd.</hasPointOfAttention>
+        <hasPointOfAttention xml:lang="nl">Besteed extra aandacht aan de plaatsing van het onderdak, zodat dit volledig lucht- en waterdicht wordt uitgevoerd.</hasPointOfAttention>
         <hasPointOfAttention xml:lang="en">Pay extra attention when installing the roof underlayment so that it is completely air- and watertight.</hasPointOfAttention>
         <hasPriceUnit rdf:resource="http://qudt.org/vocab/unit/PER-M2"/>
-        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">65</hasUnitPrice>
+        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">65</hasUnitPrice>
         <ordering rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">16</ordering>
         <permitNeeded xml:lang="nl">niet nodig (Vlaanderen)</permitNeeded>
         <permitNeeded xml:lang="en">not necessary (Flanders)</permitNeeded>
@@ -3553,7 +3557,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/reno#RenovationSuggestion"/>
         <rdfs:label xml:lang="nl">plaats zonnewering</rdfs:label>
         <rdfs:label xml:lang="en">place sunshade</rdfs:label>
-        <hasFixedPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">750</hasFixedPrice>
+        <hasFixedPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">750</hasFixedPrice>
         <hasNuisanceLevel xml:lang="nl">laag</hasNuisanceLevel>
         <hasNuisanceLevel xml:lang="en">low</hasNuisanceLevel>
         <hasPointOfAttention xml:lang="nl">Buitenzonwering is over het algemeen efficiënter dan binnenzonwering.</hasPointOfAttention>
@@ -3574,7 +3578,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/reno#RenovationSuggestion"/>
         <rdfs:label xml:lang="nl">plaats plug and play PV-panelen</rdfs:label>
         <rdfs:label xml:lang="en">place plug and play PV-panels</rdfs:label>
-        <hasFixedPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">550</hasFixedPrice>
+        <hasFixedPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">550</hasFixedPrice>
         <hasNuisanceLevel xml:lang="nl">laag</hasNuisanceLevel>
         <hasNuisanceLevel xml:lang="en">low</hasNuisanceLevel>
         <hasPointOfAttention xml:lang="en">At the creation of this tool, these panels are only in their infancy on the Belgian commercial market. So be sure to check current recommendations and regulations yourself.</hasPointOfAttention>
@@ -3583,7 +3587,7 @@
         <hasPointOfAttention xml:lang="en">Fix the panel securely so that it cannot come loose in violent squalls, for example. Also remember that you will need a weather- and water-resistant socket, or an extension cord intended for outdoor use.</hasPointOfAttention>
         <hasPointOfAttention xml:lang="en">In Flanders, a maximum of two solar panels may be installed per family. Furthermore, the inverter of a plug-and-play solar panel may not exceed 800W.</hasPointOfAttention>
         <hasPointOfAttention xml:lang="nl">In Vlaanderen mogen er maximaal twee zonnepanelen per gezin geïnstalleerd worden. Verder mag de omvormer van een plug-and-play zonnepaneel maximaal 800W bedragen.</hasPointOfAttention>
-        <hasPointOfAttention xml:lang="nl">Niet alle toestellen op de (Belgische) markt zijn gehomologeerd, controleer steeds de officiële lijst van Synergrid vooraleer u een paneel aankoopt. </hasPointOfAttention>
+        <hasPointOfAttention xml:lang="nl">Niet alle toestellen op de (Belgische) markt zijn gehomologeerd, controleer steeds de officiële lijst van Synergrid vooraleer u een paneel aankoopt.</hasPointOfAttention>
         <hasPointOfAttention xml:lang="en">Not all devices on the (Belgian) market are homologated, always check Synergrid&apos;s official list before purchasing a panel.</hasPointOfAttention>
         <ordering rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">91</ordering>
         <permitNeeded xml:lang="nl">niet nodig (Vlaanderen)</permitNeeded>
@@ -3643,7 +3647,7 @@
                 </owl:unionOf>
             </owl:Class>
         </owl:equivalentClass>
-        <rdfs:comment xml:lang="nl">De eerdere toestand duidt alle toestanden dat een gebouwelement had voor een renovatie aan.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">De eerdere toestand duidt alle toestanden die een gebouwelement had voor een renovatie aan.</rdfs:comment>
         <rdfs:comment xml:lang="en">The prior state denotes all states that a building element had before a renovation.</rdfs:comment>
         <rdfs:label xml:lang="nl">eerdere toestand</rdfs:label>
         <rdfs:label xml:lang="en">prior state</rdfs:label>
@@ -3691,7 +3695,7 @@
         <hasPointOfAttention xml:lang="nl">Hechtgebonden asbest kan u zelf verwijderen, maar neem de correcte voorzorgsmaatregelen. Voor het verwijderen van niet-hechtgebonden asbest moet u een erkend asbestverwijderaar inschakelen.</hasPointOfAttention>
         <hasPointOfAttention xml:lang="en">You can remove bonded asbestos yourself, but take the correct precautions. To remove non-bonded asbestos, hire a licensed asbestos removal company.</hasPointOfAttention>
         <hasPriceUnit rdf:resource="http://qudt.org/vocab/unit/PER-M2"/>
-        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">40</hasUnitPrice>
+        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">40</hasUnitPrice>
         <ordering rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">19</ordering>
         <permitNeeded xml:lang="nl">niet nodig (Vlaanderen)</permitNeeded>
         <permitNeeded xml:lang="en">not necessary (Flanders)</permitNeeded>
@@ -3713,7 +3717,7 @@
         <hasPointOfAttention xml:lang="nl">Hechtgebonden asbest kan u zelf verwijderen, maar neem de correcte voorzorgsmaatregelen. Voor het verwijderen van niet-hechtgebonden asbest moet u een erkend asbestverwijderaar inschakelen.</hasPointOfAttention>
         <hasPointOfAttention xml:lang="en">You can remove bonded asbestos yourself, but take the correct precautions. To remove non-bonded asbestos, hire a licensed asbestos removal company.</hasPointOfAttention>
         <hasPriceUnit rdf:resource="http://qudt.org/vocab/unit/PER-M2"/>
-        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">45</hasUnitPrice>
+        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">45</hasUnitPrice>
         <ordering rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">22</ordering>
         <permitNeeded xml:lang="nl">niet nodig (Vlaanderen)</permitNeeded>
         <permitNeeded xml:lang="en">not necessary (Flanders)</permitNeeded>
@@ -3767,13 +3771,19 @@
     <owl:Class rdf:about="https://w3id.org/reno#Renovation">
         <rdfs:subClassOf>
             <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/reno#hasEndDate"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
                 <owl:onProperty rdf:resource="https://w3id.org/reno#hasRenovationIntervention"/>
                 <owl:someValuesFrom rdf:resource="https://w3id.org/reno#RenovationIntervention"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="https://w3id.org/reno#hasEndDate"/>
+                <owl:onProperty rdf:resource="https://w3id.org/reno#hasStartDate"/>
                 <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
             </owl:Restriction>
         </rdfs:subClassOf>
@@ -3783,14 +3793,8 @@
                 <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://w3id.org/reno#hasStartDate"/>
-                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
         <rdfs:comment xml:lang="en">A renovation indicates the process of improving broken, damaged, or outdated structures. A renovation often consists of multiple renovation interventions.</rdfs:comment>
-        <rdfs:comment xml:lang="nl">Een renovatie duidt het proces van het verbeteren van kapotte, beschadigde of verouderde structuren aan. Een renovatie bestaat vaak uit meerdere renovatie interventies.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">Een renovatie duidt het proces van het verbeteren van kapotte, beschadigde of verouderde structuren aan. Een renovatie bestaat vaak uit meerdere renovatie-interventies.</rdfs:comment>
         <rdfs:label xml:lang="nl">renovatie</rdfs:label>
         <rdfs:label xml:lang="en">renovation</rdfs:label>
         <rdfs:seeAlso xml:lang="en">https://en.wikipedia.org/wiki/Renovation</rdfs:seeAlso>
@@ -3809,9 +3813,9 @@
                 <owl:someValuesFrom rdf:resource="https://w3id.org/reno#Renovation"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <rdfs:comment xml:lang="en">A renovation consists often of multiple renovation interventions. The division of interventions is considered per building element.</rdfs:comment>
-        <rdfs:comment xml:lang="nl">Een renovatie bestaat vaak uit meerdere renovatie interventies. De opsplitsting van interventies wordt gezien per bouwelement.</rdfs:comment>
-        <rdfs:label xml:lang="nl">renovatie interventie</rdfs:label>
+        <rdfs:comment xml:lang="en">A renovation often consists of multiple renovation interventions. The division of interventions is considered per building element.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">Een renovatie bestaat vaak uit meerdere renovatie-interventies. De opsplitsting van interventies wordt gezien per bouwelement.</rdfs:comment>
+        <rdfs:label xml:lang="nl">renovatie-interventie</rdfs:label>
         <rdfs:label xml:lang="en">renovation intervention</rdfs:label>
     </owl:Class>
     
@@ -3822,9 +3826,9 @@
 
     <owl:Class rdf:about="https://w3id.org/reno#RenovationMotivation">
         <rdfs:subClassOf rdf:resource="https://w3id.org/reno#Motivation"/>
-        <rdfs:comment xml:lang="nl">De renovatie motivatie van een persoon is de motivatie waarom een persoon wil renoveren.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">De renovatiemotivatie van een persoon is de motivatie waarom een persoon wil renoveren.</rdfs:comment>
         <rdfs:comment xml:lang="en">The renovation motivation of a person is the motivation why a person wants to renovate.</rdfs:comment>
-        <rdfs:label xml:lang="nl">renovatie motivatie</rdfs:label>
+        <rdfs:label xml:lang="nl">renovatiemotivatie</rdfs:label>
         <rdfs:label xml:lang="en">renovation motivation</rdfs:label>
     </owl:Class>
     
@@ -3835,7 +3839,7 @@
 
     <owl:Class rdf:about="https://w3id.org/reno#RenovationSuggestion">
         <rdfs:subClassOf rdf:resource="http://www.daml.org/services/owl-s/1.1/Process.owl#AtomicProcess"/>
-        <rdfs:comment xml:lang="en">A renovation suggestion is a suggestion to renovate a specific part of a building. The renovation can be energetic, aesthetic, etc.</rdfs:comment>
+        <rdfs:comment xml:lang="en">A renovation suggestion is a suggestion to renovate a specific part of a building. The renovation can be energy-related, aesthetic, etc.</rdfs:comment>
         <rdfs:comment xml:lang="nl">Een renovatiesuggestie is een suggestie om een specifiek deel van een gebouw te renoveren. De renovatie kan energetisch, esthetisch, etc. zijn.</rdfs:comment>
         <rdfs:label xml:lang="nl">renovatiesuggestie</rdfs:label>
         <rdfs:label xml:lang="en">renovation suggestion</rdfs:label>
@@ -3857,7 +3861,7 @@
         <hasPointOfAttention xml:lang="en">Ideally, you should provide a roof edge of 15cm, and a minimum gradient of 2% to ensure correct drainage. We recommend opting for a warm roof setup.</hasPointOfAttention>
         <hasPointOfAttention xml:lang="nl">Zonder een dampscherm kunnen zich condensatieproblemen voordoen. Plaats het dampscherm steeds aan de warme zijde van de isolatie.</hasPointOfAttention>
         <hasPriceUnit rdf:resource="http://qudt.org/vocab/unit/PER-M2"/>
-        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">120</hasUnitPrice>
+        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">120</hasUnitPrice>
         <ordering rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</ordering>
         <permitNeeded xml:lang="nl">meldingsplicht (Vlaanderen)</permitNeeded>
         <permitNeeded xml:lang="en">reporting obligation (Flanders)</permitNeeded>
@@ -3883,7 +3887,7 @@
         <hasPointOfAttention xml:lang="nl">Indien uw gevels nog niet geïsoleerd zijn, verleng dan nu al de dakoversteken zodat de buitenmuurisolatie op de dakisolatie kan aansluiten. Plaats ook de regenwaterafvoer zodanig dat de buitenmuurisolatie nog geplaatst kan worden.</hasPointOfAttention>
         <hasPointOfAttention xml:lang="en">When renewing your roof, already take into account any ducts which may be needed for a ventilation system, solar water heater or solar panels.</hasPointOfAttention>
         <hasPriceUnit rdf:resource="http://qudt.org/vocab/unit/PER-M2"/>
-        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">260</hasUnitPrice>
+        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">260</hasUnitPrice>
         <ordering rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">13</ordering>
         <permitNeeded xml:lang="nl">enkel indien dakgebinte wordt vernieuwd (Vlaanderen)</permitNeeded>
         <permitNeeded xml:lang="en">only if roof framework is renewed (Flanders)</permitNeeded>
@@ -3907,7 +3911,7 @@
         <hasPointOfAttention xml:lang="nl">Controleer of je raamkaders de juiste dikte hebben, welke afhankelijk is van het type beglazing dat je erin wil plaatsen.</hasPointOfAttention>
         <hasPointOfAttention xml:lang="nl">Controleer of je raamkaders nog in goede staat zijn, ze moeten namelijk recht genoeg zijn om nieuw glas in te plaatsen, en ook sterk genoeg, aangezien het nieuwe glas vermoedelijk meer zal wegen dan het oude glas.</hasPointOfAttention>
         <hasPriceUnit rdf:resource="http://qudt.org/vocab/unit/PER-M2"/>
-        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">200</hasUnitPrice>
+        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">200</hasUnitPrice>
         <ordering rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">43</ordering>
         <permitNeeded xml:lang="nl">niet nodig (Vlaanderen)</permitNeeded>
         <permitNeeded xml:lang="en">not necessary (Flanders)</permitNeeded>
@@ -3924,7 +3928,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/reno#RenovationSuggestion"/>
         <rdfs:label xml:lang="en">replace ventilation system</rdfs:label>
         <rdfs:label xml:lang="nl">vervang ventilatiesysteem</rdfs:label>
-        <hasFixedPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3500</hasFixedPrice>
+        <hasFixedPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3500</hasFixedPrice>
         <hasNuisanceLevel xml:lang="nl">matig</hasNuisanceLevel>
         <hasNuisanceLevel xml:lang="en">moderate</hasNuisanceLevel>
         <hasPointOfAttention xml:lang="en">A ventilation system D will have slightly more impact on your home, as it requires ductwork for both supply and return.</hasPointOfAttention>
@@ -3932,7 +3936,7 @@
         <hasPointOfAttention xml:lang="en">For a ventilation system C, you need grilles in your window frames.</hasPointOfAttention>
         <hasPointOfAttention xml:lang="nl">Voor een ventilatiesysteem C heb je roosters in je raamkaders nodig.</hasPointOfAttention>
         <hasPriceUnit rdf:resource="http://qudt.org/vocab/unit/PER-M2"/>
-        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">17</hasUnitPrice>
+        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">17</hasUnitPrice>
         <ordering rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">52</ordering>
         <permitNeeded xml:lang="nl">niet nodig indien de bovengrondse onderdelen minstens 2m verwijderd zijn van de perceelsgrens (Vlaanderen)</permitNeeded>
         <permitNeeded xml:lang="en">not necessary if the above-ground parts are at least 2m away from the parcel boundary (Flanders)</permitNeeded>
@@ -3954,7 +3958,7 @@
         <hasPointOfAttention xml:lang="en">Do you currently have a ventilation system type A or C, or are you planning to install a natural supply system? If so, be sure to provide enough grilles on your window frames so that enough fresh air can flow into your home.</hasPointOfAttention>
         <hasPointOfAttention xml:lang="nl">Heb je momenteel een ventilatiesysteem A of C, of ben je van plan een systeem met natuurlijke toevoer te plaatsen? Voorzie dan zeker voldoende roosters aan je raamkaders, zodat er voldoende verse lucht in je woning kan binnenstromen.</hasPointOfAttention>
         <hasPriceUnit rdf:resource="http://qudt.org/vocab/unit/PER-M2"/>
-        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">800</hasUnitPrice>
+        <hasUnitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">800</hasUnitPrice>
         <ordering rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">46</ordering>
         <permitNeeded xml:lang="nl">niet nodig indien de afmetingen worden behouden (Vlaanderen)</permitNeeded>
         <permitNeeded xml:lang="en">not necessary if the measurements are kept (Flanders)</permitNeeded>
@@ -3968,7 +3972,7 @@
 
 
     <owl:Class rdf:about="https://w3id.org/reno#Resident">
-        <rdfs:subClassOf rdf:resource="http://xmlns.com/foaf/spec/Person"/>
+        <rdfs:subClassOf rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="https://w3id.org/reno#hasAddress"/>
@@ -3987,13 +3991,7 @@
                 <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#gYear"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://w3id.org/reno#residentUntil"/>
-                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#gYear"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:comment xml:lang="nl">A resident is someone who lives in a building. A person&apos;s domicile is often look at to determine which building is resided bu them.</rdfs:comment>
+        <rdfs:comment xml:lang="en">A resident is someone who lives in a building. A person&apos;s domicile is often looked at to determine which building is inhabited by them.</rdfs:comment>
         <rdfs:comment xml:lang="nl">Een bewoner is iemand die in een gebouw woont. Vaak wordt er gekeken naar de domicilie van een persoon, om te bepalen welk gebouw door hen wordt bewoond.</rdfs:comment>
         <rdfs:label xml:lang="nl">bewoner</rdfs:label>
         <rdfs:label xml:lang="en">resident</rdfs:label>
@@ -4210,18 +4208,6 @@
                 <owl:someValuesFrom rdf:resource="https://w3id.org/bot#Element"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://w3id.org/reno#isSignedBy"/>
-                <owl:someValuesFrom rdf:resource="http://xmlns.com/foaf/spec/Person"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://w3id.org/reno#hasSignatureDate"/>
-                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
         <rdfs:comment xml:lang="en">A tender is a formal offer to conclude a contract, made at the request of a company&apos;s potential customer.</rdfs:comment>
         <rdfs:comment xml:lang="nl">Een offerte is een formeel aanbod tot het sluiten van een overeenkomst, opgesteld op verzoek van een potentiële klant van een bedrijf.</rdfs:comment>
         <rdfs:label xml:lang="nl">offerte</rdfs:label>
@@ -4292,7 +4278,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/reno#RenovationMotivation"/>
         <rdfs:comment xml:lang="nl">Wanneer de eigenaar zijn woning wil renoveren om het energieverbruik van de woning te verlagen.</rdfs:comment>
         <rdfs:comment xml:lang="en">When the owner wants to renovate their property to lower the energy consumption of the dwelling.</rdfs:comment>
-        <rdfs:label xml:lang="nl">het energieverbruik te verlagen</rdfs:label>
+        <rdfs:label xml:lang="nl">energieverbruik verlagen</rdfs:label>
         <rdfs:label xml:lang="en">to lower energy consumption</rdfs:label>
     </owl:Class>
     
@@ -4305,7 +4291,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/reno#RenovationMotivation"/>
         <rdfs:comment xml:lang="nl">Wanneer de eigenaar zijn woning wil renoveren om de energiekost van de woning te verlagen.</rdfs:comment>
         <rdfs:comment xml:lang="en">When the owner wants to renovate their property to lower the energy cost of the dwelling.</rdfs:comment>
-        <rdfs:label xml:lang="nl">de energiekost te verlagen</rdfs:label>
+        <rdfs:label xml:lang="nl">energiekost verlagen</rdfs:label>
         <rdfs:label xml:lang="en">to lower energy cost</rdfs:label>
     </owl:Class>
     
@@ -4316,8 +4302,8 @@
 
     <owl:Class rdf:about="https://w3id.org/reno#TripleGlazing">
         <rdfs:subClassOf rdf:resource="https://w3id.org/reno#WindowGlazingType"/>
-        <rdfs:comment xml:lang="nl">Driedubbel glas bestaat uit drie glazen ruiten die van elkaar gescheiden zijn door spaties. Het heeft een betere isolatiewaarde dan dubbele beglazing.</rdfs:comment>
-        <rdfs:comment xml:lang="en">Triple glazing consists of three glass window panes seperated by spaces. It has a better insulating value than double glazing.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">Driedubbel glas bestaat uit drie glazen ruiten die van elkaar gescheiden zijn door tussenruimtes. Het heeft een betere isolatiewaarde dan dubbele beglazing.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Triple glazing consists of three glass window panes separated by spaces. It has a better insulating value than double glazing.</rdfs:comment>
         <rdfs:label xml:lang="nl">driedubbel glas</rdfs:label>
         <rdfs:label xml:lang="en">triple glazing</rdfs:label>
         <rdfs:seeAlso xml:lang="en">https://en.wikipedia.org/wiki/Insulated_glazing</rdfs:seeAlso>
@@ -4370,8 +4356,8 @@
 
     <owl:Class rdf:about="https://w3id.org/reno#VentilationSystemB">
         <rdfs:subClassOf rdf:resource="https://w3id.org/reno#VentilationSystem"/>
-        <rdfs:comment xml:lang="nl">Het ventilatiesysteem A werkt op basis van een mechanische luchttoevoer en een natuurlijke luchtafvoer.</rdfs:comment>
-        <rdfs:comment xml:lang="en">Ventilation system A works on the basis of mechanical air supply and natural air exhaust.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">Het ventilatiesysteem B werkt op basis van een mechanische luchttoevoer en een natuurlijke luchtafvoer.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ventilation system B works on the basis of mechanical air supply and natural air exhaust.</rdfs:comment>
         <rdfs:label xml:lang="nl">ventilatiesysteem B</rdfs:label>
         <rdfs:label xml:lang="en">ventilation system B</rdfs:label>
         <rdfs:seeAlso xml:lang="nl">https://www.vlaanderen.be/bouwen-wonen-en-energie/veilig-gezond-en-kwaliteitsvol-wonen/verluchting-en-ventilatie/ventilatiesystemen</rdfs:seeAlso>
@@ -4384,8 +4370,8 @@
 
     <owl:Class rdf:about="https://w3id.org/reno#VentilationSystemC">
         <rdfs:subClassOf rdf:resource="https://w3id.org/reno#VentilationSystem"/>
-        <rdfs:comment xml:lang="nl">Het ventilatiesysteem A werkt op basis van een natuurlijke luchttoevoer en een mechanische luchtafvoer.</rdfs:comment>
-        <rdfs:comment xml:lang="en">Ventilation system A works on the basis of natural air supply and mechanical air exhaust.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">Het ventilatiesysteem C werkt op basis van een natuurlijke luchttoevoer en een mechanische luchtafvoer.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ventilation system C works on the basis of natural air supply and mechanical air exhaust.</rdfs:comment>
         <rdfs:label xml:lang="nl">ventilatiesysteem C</rdfs:label>
         <rdfs:label xml:lang="en">ventilation system C</rdfs:label>
         <rdfs:seeAlso xml:lang="nl">https://www.vlaanderen.be/bouwen-wonen-en-energie/veilig-gezond-en-kwaliteitsvol-wonen/verluchting-en-ventilatie/ventilatiesystemen</rdfs:seeAlso>
@@ -4398,8 +4384,8 @@
 
     <owl:Class rdf:about="https://w3id.org/reno#VentilationSystemD">
         <rdfs:subClassOf rdf:resource="https://w3id.org/reno#VentilationSystem"/>
-        <rdfs:comment xml:lang="nl">Het ventilatiesysteem A werkt op basis van een natuurlijke luchttoevoer en luchtafvoer.</rdfs:comment>
-        <rdfs:comment xml:lang="en">Ventilation system A works on the basis of mechanical air supply and air exhaust.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">Het ventilatiesysteem D werkt op basis van een mechanische luchttoevoer en luchtafvoer.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ventilation system D works on the basis of mechanical air supply and air exhaust.</rdfs:comment>
         <rdfs:label xml:lang="nl">ventilatiesysteem D</rdfs:label>
         <rdfs:label xml:lang="en">ventilation system D</rdfs:label>
         <rdfs:seeAlso xml:lang="nl">https://www.vlaanderen.be/bouwen-wonen-en-energie/veilig-gezond-en-kwaliteitsvol-wonen/verluchting-en-ventilatie/ventilatiesystemen</rdfs:seeAlso>
@@ -4517,7 +4503,7 @@
     <owl:Class rdf:about="https://w3id.org/reno#WindowFrameMaterial">
         <rdfs:comment xml:lang="nl">Het materiaal waaruit het raamkader vervaardigd is.</rdfs:comment>
         <rdfs:comment xml:lang="en">The material from which the window frame is made.</rdfs:comment>
-        <rdfs:label xml:lang="nl">raamkader materiaal</rdfs:label>
+        <rdfs:label xml:lang="nl">raamkadermateriaal</rdfs:label>
         <rdfs:label xml:lang="en">window frame material</rdfs:label>
     </owl:Class>
     
@@ -4541,7 +4527,7 @@
         </rdfs:subClassOf>
         <rdfs:comment xml:lang="nl">De beglazing is het (vaak transparante) deel van een raam dat vervat zit in het raamkader.</rdfs:comment>
         <rdfs:comment xml:lang="en">The glazing is the (often transparent) part of a window contained within the window frame.</rdfs:comment>
-        <rdfs:label xml:lang="nl">raam beglazing</rdfs:label>
+        <rdfs:label xml:lang="nl">raambeglazing</rdfs:label>
         <rdfs:label xml:lang="en">window glazing</rdfs:label>
     </owl:Class>
     
@@ -4573,6 +4559,124 @@
         <rdfs:seeAlso xml:lang="en">https://en.wikipedia.org/wiki/Wood</rdfs:seeAlso>
         <rdfs:seeAlso xml:lang="nl">https://nl.wikipedia.org/wiki/Hout</rdfs:seeAlso>
     </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotations
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    <rdf:Description rdf:about="https://w3id.org/reno#hasCertificateNumber">
+        <rdfs:comment xml:lang="en">Links the energy performance certificate to the corresponding certificate number.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">Linkt het energieprestatiecertificaat aan het bijhorende certificaatnummer.</rdfs:comment>
+        <rdfs:label xml:lang="en">has certificate number</rdfs:label>
+        <rdfs:label xml:lang="nl">heeft certificaatnummer</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://w3id.org/reno#hasCity">
+        <rdfs:comment xml:lang="en">Links an address to the corresponding city.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">Linkt een adres aan de bijhorende stad.</rdfs:comment>
+        <rdfs:label xml:lang="en">has city</rdfs:label>
+        <rdfs:label xml:lang="nl">heeft stad</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://w3id.org/reno#hasCountry">
+        <rdfs:comment xml:lang="en">Links an address to the corresponding country.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">Linkt een adres aan het bijhorende land.</rdfs:comment>
+        <rdfs:label xml:lang="en">has country</rdfs:label>
+        <rdfs:label xml:lang="nl">heeft land</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://w3id.org/reno#hasCreationDate">
+        <rdfs:comment xml:lang="en">Links the energy performance certificate to the date it was created.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">Linkt het energieprestatiecertificaat aan de dag waarop het opgesteld is.</rdfs:comment>
+        <rdfs:label xml:lang="en">has creation date</rdfs:label>
+        <rdfs:label xml:lang="nl">heeft creatiedatum</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://w3id.org/reno#hasDesiredEPCLabel">
+        <rdfs:comment xml:lang="en">Links a person to the EPC label they desire for their property.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">Linkt een persoon aan het EPC-label dat ze wensen voor hun eigendom.</rdfs:comment>
+        <rdfs:label xml:lang="en">has desired EPC label</rdfs:label>
+        <rdfs:label xml:lang="nl">heeft gewenst EPC-label</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://w3id.org/reno#hasEndDate">
+        <rdfs:comment xml:lang="en">Links a renovation to its end date.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">Linkt een renovatie aan zijn einddatum.</rdfs:comment>
+        <rdfs:label xml:lang="en">has end date</rdfs:label>
+        <rdfs:label xml:lang="nl">heeft einddatum</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://w3id.org/reno#hasHouseNumber">
+        <rdfs:comment xml:lang="en">Links an address to the corresponding house number.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">Linkt een adres aan het bijhorende huisnummer.</rdfs:comment>
+        <rdfs:label xml:lang="en">has house number</rdfs:label>
+        <rdfs:label xml:lang="nl">heeft huisnummer</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://w3id.org/reno#hasPostalCode">
+        <rdfs:comment xml:lang="en">Links an address to the corresponding postal code.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">Linkt een adres aan de bijhorende postcode.</rdfs:comment>
+        <rdfs:label xml:lang="en">has postal code</rdfs:label>
+        <rdfs:label xml:lang="nl">heeft postcode</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://w3id.org/reno#hasStartDate">
+        <rdfs:comment xml:lang="en">Links a renovation to its start date. This date can also be in the future to identify a planned renovation.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">Linkt een renovatie aan zijn startdatum. Deze datum kan ook in de toekomst liggen om een geplande renovatie aan te duiden.</rdfs:comment>
+        <rdfs:label xml:lang="en">has start date</rdfs:label>
+        <rdfs:label xml:lang="nl">heeft startdatum</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://w3id.org/reno#hasStateDate">
+        <rdfs:comment xml:lang="en">Links a state to the date the state was observed.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">Linkt een staat aan de dag waarop deze is waargenomen.</rdfs:comment>
+        <rdfs:label xml:lang="en">has state date</rdfs:label>
+        <rdfs:label xml:lang="nl">heeft staatdatum</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://w3id.org/reno#hasStreet">
+        <rdfs:comment xml:lang="en">Links an address to the corresponding street.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">Linkt een adres aan de bijhorende straat.</rdfs:comment>
+        <rdfs:label xml:lang="en">has street</rdfs:label>
+        <rdfs:label xml:lang="nl">heeft straat</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://w3id.org/reno#isValidUntil">
+        <rdfs:comment xml:lang="en">Links the energy performance certificate to the date until which it is valid.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">Linkt het energieprestatiecertificaat aan de dag tot wanneer het geldig is.</rdfs:comment>
+        <rdfs:label xml:lang="nl">is geldig tot</rdfs:label>
+        <rdfs:label xml:lang="en">is valid until</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://w3id.org/reno#ownerSince">
+        <rdfs:comment xml:lang="en">Links a person to the year in which they became owner of the building.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">Linkt een persoon aan het jaar waarin ze eigenaar van het gebouw werden.</rdfs:comment>
+        <rdfs:label xml:lang="nl">eigenaar sinds</rdfs:label>
+        <rdfs:label xml:lang="en">owner since</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://w3id.org/reno#residentSince">
+        <rdfs:comment xml:lang="en">Links a person to the year in which they started inhabiting the building.</rdfs:comment>
+        <rdfs:comment xml:lang="nl">Linkt een persoon aan het jaar waarin ze het gebouw zijn gaan bewonen.</rdfs:comment>
+        <rdfs:label xml:lang="nl">bewoner sinds</rdfs:label>
+        <rdfs:label xml:lang="en">resident since</rdfs:label>
+    </rdf:Description>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    <owl:Restriction>
+        <owl:onProperty rdf:resource="https://w3id.org/reno#hasHistoricalProtection"/>
+        <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/reno#hasProtection"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Restriction>
 </rdf:RDF>
 
 

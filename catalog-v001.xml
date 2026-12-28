@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<catalog prefer="public" xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog">
+    <group id="Folder Repository, directory=, recursive=true, Auto-Update=true, version=2" prefer="public" xml:base="">
+        <uri id="Automatically generated entry, Timestamp=1797949877721" name="https://w3id.org/reno" uri="V1.1.0/ontology.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1797949877721" name="shadowed:https://w3id.org/reno" uri="V0.0.1/ontology.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1797949877721" name="shadowed:https://w3id.org/reno" uri="V1.2.0/ontology.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1797949877721" name="shadowed:https://w3id.org/reno" uri="V1.0.0/ontology.owl"/>
+    </group>
+</catalog>

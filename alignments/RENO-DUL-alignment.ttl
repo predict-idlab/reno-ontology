@@ -1,0 +1,127 @@
+@prefix : <https://w3id.org/reno/dul-alignment#> .
+@prefix reno: <https://w3id.org/reno#> .
+@prefix dul: <http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#> .
+@prefix bot: <https://w3id.org/bot#> .
+@prefix beo: <https://pi.pauwel.be/voc/buildingelement#> .
+@prefix mat: <http://bimerr.iot.linkeddata.es/def/material-properties#> .
+@prefix saref: <https://saref.etsi.org/core/> .
+@prefix process: <http://www.daml.org/services/owl-s/1.1/Process.owl#> .
+@prefix qudt: <http://qudt.org/schema/qudt/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/reno/alignments/reno-dul-alignment> a owl:Ontology ;
+ dcterms:title "Alignment of the RENO ontology (V1.3.0) to DOLCE+DnS Ultralite (4.6)"@en ;
+ dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+ vann:preferredNamespacePrefix "reno-dul" ;
+ owl:versionInfo "0.0.1" ;
+ owl:imports <https://w3id.org/reno/1.3.0> ,
+ <http://www.ontologydesignpatterns.org/ont/dul/DUL.owl> ,
+ <https://raw.githubusercontent.com/w3c-lbd-cg/bot/master/DULAlignment.ttl> . # Official BOT -> DUL alignment (W3C LBD CG)
+
+#################################
+# Axioms for imported ontologies
+#################################
+
+# FOAF
+foaf:Person rdfs:subClassOf dul:Person .
+
+# SAREF Core
+saref:Device rdfs:subClassOf dul:DesignedArtifact .
+saref:Task rdfs:subClassOf dul:Task . 
+saref:Commodity rdfs:subClassOf dul:Object . 
+
+# OWL-S Process, following Mika, Oberle, Gangemi & Sabou (WWW 2004). DOI: 10.1145/988672.988748
+process:Process rdfs:subClassOf dul:Task .
+
+# QUDT
+qudt:Unit rdfs:subClassOf dul:UnitOfMeasure .
+
+# Building Element Ontology
+beo:BuildingElement rdfs:subClassOf bot:Element .
+
+# BIMERR material properties
+mat:Material rdfs:subClassOf dul:Substance .
+mat:MaterialLayerSet rdfs:subClassOf dul:DesignedArtifact .
+
+##########################
+# Axioms for RENO classes
+##########################
+
+# Information objects and descriptions
+reno:Address rdfs:subClassOf dul:InformationObject .
+reno:EnergyPerformanceCertificate rdfs:subClassOf dul:InformationObject .
+reno:Tender rdfs:subClassOf dul:InformationObject .
+reno:HeatingPeriod rdfs:subClassOf dul:Plan .
+reno:Motivation rdfs:subClassOf dul:Goal .
+
+# Actions
+reno:Renovation rdfs:subClassOf dul:Action .
+reno:RenovationIntervention rdfs:subClassOf dul:Action .
+
+# Roles
+reno:Persona rdfs:subClassOf dul:Role .
+reno:SpaceUsage rdfs:subClassOf dul:Role .
+reno:WindowGlazingType rdfs:subClassOf dul:Role .
+
+# Qualities and regions
+reno:State rdfs:subClassOf dul:Quality .
+reno:InsulationGrade rdfs:subClassOf dul:Region .
+reno:SoundLevel rdfs:subClassOf dul:Region .
+reno:Orientation rdfs:subClassOf dul:Region .
+
+# Physical things
+reno:WindowFrame rdfs:subClassOf dul:DesignedArtifact .
+reno:WindowGlazing rdfs:subClassOf dul:DesignedArtifact .
+reno:PowerConnection rdfs:subClassOf dul:DesignedArtifact .
+reno:WindowFrameMaterial rdfs:subClassOf dul:Substance .
+
+####################################
+# Axioms for RENO object properties
+####################################
+
+# Parthood/composition
+reno:hasRenovationIntervention rdfs:subPropertyOf dul:hasPart .
+reno:hasFrame rdfs:subPropertyOf dul:hasComponent .
+reno:hasGlazing rdfs:subPropertyOf dul:hasComponent .
+reno:hasFrameMaterial rdfs:subPropertyOf dul:hasConstituent .
+
+# Participation in events
+reno:hasRenovation rdfs:subPropertyOf dul:isParticipantIn .
+reno:changedDuring rdfs:subPropertyOf dul:isParticipantIn .
+
+# Qualities and regions
+reno:hasState rdfs:subPropertyOf dul:hasQuality .
+reno:hasInsulationGrade rdfs:subPropertyOf dul:hasRegion .
+reno:hasOrientation rdfs:subPropertyOf dul:hasRegion .
+
+# Roles
+reno:hasSpaceUsage rdfs:subPropertyOf dul:hasRole .
+reno:hasGlazingType rdfs:subPropertyOf dul:hasRole .
+reno:clustering rdfs:subPropertyOf dul:hasRole .
+
+# Descriptions and information objects
+reno:hasAffectedElement rdfs:subPropertyOf dul:isAbout .
+reno:forRenovationIntervention rdfs:subPropertyOf dul:isAbout .
+reno:hasHeatingPeriod rdfs:subPropertyOf dul:isDescribedBy .
+reno:hasEnergyPerformanceCertificate rdfs:subPropertyOf dul:isReferenceOf .
+
+# Agents
+reno:hasMotivation rdfs:subPropertyOf dul:conceptualizes .
+
+# Generic associations (no more specific DUL relation fits)
+reno:hasOwner rdfs:subPropertyOf dul:associatedWith .
+reno:hasResident rdfs:subPropertyOf dul:associatedWith .
+reno:hasCreator rdfs:subPropertyOf dul:associatedWith .
+reno:hasSigned rdfs:subPropertyOf dul:associatedWith .
+reno:hasAddress rdfs:subPropertyOf dul:associatedWith .
+reno:hasPowerConnection rdfs:subPropertyOf dul:associatedWith .
+reno:hasDesiredSoundLevel rdfs:subPropertyOf dul:associatedWith .
+reno:hasPlannedSpaceUsage rdfs:subPropertyOf dul:associatedWith .
+reno:changedInto rdfs:subPropertyOf dul:associatedWith .
+reno:recommendation rdfs:subPropertyOf dul:associatedWith .
+reno:wantsToExecute rdfs:subPropertyOf dul:associatedWith .
+reno:commodityAccomplishes rdfs:subPropertyOf dul:associatedWith .
